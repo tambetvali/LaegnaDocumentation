@@ -1,0 +1,2608 @@
+{
+  "_documentation": {
+    "format": "Traffic values use '<count>u<unique>'; for example, '1u1' means 1 total event and 1 unique visitor or cloner. dailyviews and dailyclones are arrays of these values in the order returned by GitHub, with up to 14 daily entries.",
+    "scope": "GitHub traffic API values cover its rolling 14-day reporting window.",
+    "unique_counts": "Unique counts are reported independently for each repository or breakdown; summing them does not deduplicate people across entries.",
+    "breakdowns": "Referrers and paths contain only the popular entries returned by GitHub, so their totals are partial rather than repository-wide totals.",
+    "statistics": "Statistics summarize each reported repository metric or returned referrer/path entry. Quartiles use the median-of-halves method; sample variance and standard deviation are null when fewer than two observations exist. Modes are empty when no value repeats."
+  },
+  "_statistics": {
+    "views": {
+      "count": {
+        "n": 27,
+        "total": 592,
+        "mean": 21.925925925925927,
+        "median": 4,
+        "mode": [
+          3,
+          5
+        ],
+        "min": 1,
+        "max": 291,
+        "range": 290,
+        "q1": 2,
+        "q3": 9,
+        "iqr": 7,
+        "sum_squares": 104348,
+        "mean_absolute_deviation": 30.683127572016463,
+        "population_variance": 3383.99451303155,
+        "population_stddev": 58.17211112751152,
+        "sample_variance": 3514.1481481481483,
+        "sample_stddev": 59.28025091164972,
+        "standard_error": 11.408489607156508,
+        "coefficient_of_variation": 2.653119933180424,
+        "skewness": 3.820664451863457,
+        "excess_kurtosis": 14.237592596327886
+      },
+      "unique": {
+        "n": 27,
+        "total": 66,
+        "mean": 2.4444444444444446,
+        "median": 2,
+        "mode": [
+          1
+        ],
+        "min": 1,
+        "max": 9,
+        "range": 8,
+        "q1": 1,
+        "q3": 3,
+        "iqr": 2,
+        "sum_squares": 276,
+        "mean_absolute_deviation": 1.4732510288065845,
+        "population_variance": 4.246913580246914,
+        "population_stddev": 2.060804110110156,
+        "sample_variance": 4.410256410256411,
+        "sample_stddev": 2.100061049173669,
+        "standard_error": 0.4041569373516885,
+        "coefficient_of_variation": 0.8430562268632457,
+        "skewness": 1.9328397661988412,
+        "excess_kurtosis": 3.035289345592213
+      }
+    },
+    "clones": {
+      "count": {
+        "n": 90,
+        "total": 1163,
+        "mean": 12.922222222222222,
+        "median": 6.0,
+        "mode": [
+          2
+        ],
+        "min": 1,
+        "max": 482,
+        "range": 481,
+        "q1": 3,
+        "q3": 9,
+        "iqr": 6,
+        "sum_squares": 246253,
+        "mean_absolute_deviation": 13.617283950617285,
+        "population_variance": 2569.1606172839506,
+        "population_stddev": 50.686888021301435,
+        "sample_variance": 2598.02759051186,
+        "sample_stddev": 50.970850400124384,
+        "standard_error": 5.372799384669928,
+        "coefficient_of_variation": 3.922459090212493,
+        "skewness": 8.825134901466475,
+        "excess_kurtosis": 78.52359907318055
+      },
+      "unique": {
+        "n": 90,
+        "total": 750,
+        "mean": 8.333333333333334,
+        "median": 5.0,
+        "mode": [
+          2,
+          7
+        ],
+        "min": 1,
+        "max": 184,
+        "range": 183,
+        "q1": 3,
+        "q3": 7,
+        "iqr": 4,
+        "sum_squares": 41118,
+        "mean_absolute_deviation": 6.644444444444445,
+        "population_variance": 387.4222222222222,
+        "population_stddev": 19.683044028356544,
+        "sample_variance": 391.7752808988764,
+        "sample_stddev": 19.79331404537594,
+        "standard_error": 2.086398494212978,
+        "coefficient_of_variation": 2.3619652834027853,
+        "skewness": 7.972489966096931,
+        "excess_kurtosis": 67.61591757275464
+      }
+    },
+    "referrers": {
+      "count": {
+        "n": 18,
+        "total": 89,
+        "mean": 4.944444444444445,
+        "median": 1.0,
+        "mode": [
+          1
+        ],
+        "min": 1,
+        "max": 42,
+        "range": 41,
+        "q1": 1,
+        "q3": 4,
+        "iqr": 3,
+        "sum_squares": 2107,
+        "mean_absolute_deviation": 5.574074074074074,
+        "population_variance": 92.60802469135803,
+        "population_stddev": 9.623306328458947,
+        "sample_variance": 98.05555555555556,
+        "sample_stddev": 9.902300518341965,
+        "standard_error": 2.3339946152888897,
+        "coefficient_of_variation": 1.9462866731714723,
+        "skewness": 3.1938891497672715,
+        "excess_kurtosis": 9.297543154016912
+      },
+      "unique": {
+        "n": 18,
+        "total": 24,
+        "mean": 1.3333333333333333,
+        "median": 1.0,
+        "mode": [
+          1
+        ],
+        "min": 1,
+        "max": 3,
+        "range": 2,
+        "q1": 1,
+        "q3": 2,
+        "iqr": 1,
+        "sum_squares": 38,
+        "mean_absolute_deviation": 0.48148148148148145,
+        "population_variance": 0.3333333333333333,
+        "population_stddev": 0.5773502691896257,
+        "sample_variance": 0.35294117647058826,
+        "sample_stddev": 0.5940885257860046,
+        "standard_error": 0.140028008402801,
+        "coefficient_of_variation": 0.4330127018922193,
+        "skewness": 1.5396007178390028,
+        "excess_kurtosis": 1.3333333333333348
+      }
+    },
+    "paths": {
+      "count": {
+        "n": 114,
+        "total": 422,
+        "mean": 3.7017543859649122,
+        "median": 1.0,
+        "mode": [
+          1
+        ],
+        "min": 1,
+        "max": 45,
+        "range": 44,
+        "q1": 1,
+        "q3": 3,
+        "iqr": 2,
+        "sum_squares": 6052,
+        "mean_absolute_deviation": 3.7097568482610033,
+        "population_variance": 39.38473376423515,
+        "population_stddev": 6.275725755977164,
+        "sample_variance": 39.73327123117528,
+        "sample_stddev": 6.303433289182593,
+        "standard_error": 0.5903706182900145,
+        "coefficient_of_variation": 1.6953382373966746,
+        "skewness": 3.774844184275037,
+        "excess_kurtosis": 17.41738511518233
+      },
+      "unique": {
+        "n": 114,
+        "total": 148,
+        "mean": 1.2982456140350878,
+        "median": 1.0,
+        "mode": [
+          1
+        ],
+        "min": 1,
+        "max": 6,
+        "range": 5,
+        "q1": 1,
+        "q3": 1,
+        "iqr": 0,
+        "sum_squares": 246,
+        "mean_absolute_deviation": 0.4604493690366267,
+        "population_variance": 0.4724530624807633,
+        "population_stddev": 0.6873522113740257,
+        "sample_variance": 0.47663406303369044,
+        "sample_stddev": 0.6903868937296611,
+        "standard_error": 0.06466065691691593,
+        "coefficient_of_variation": 0.5294469736259387,
+        "skewness": 3.7488766771534827,
+        "excess_kurtosis": 19.195271249562342
+      }
+    }
+  },
+  "tambetvali/ai-jungle-viz": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/BinaryThinkingForMakingEnemies": {
+    "clones": "8u7",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "2u2",
+      "0u0",
+      "1u1",
+      "2u1",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/bind": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/Blamers": {
+    "clones": "2u2",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/BulkLoad": {
+    "clones": "6u5",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "2u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/call-to-cooperate": {
+    "clones": "4u4",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/chem-visions-ai": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/confident-ai-craft": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/ConjecturesWithTheorems": {
+    "clones": "7u6",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "4u3",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/docs": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/docu-deploy-ai": {
+    "clones": "4u4",
+    "dailyclones": [
+      "1u1",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/embrace-data-whispers": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/exponential-whispers": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/exponometer.app": {
+    "views": "1u1",
+    "clones": "3u3",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "referrers": {
+      "spireason.neocities.org": "1u1"
+    },
+    "paths": {
+      "Overview": "1u1"
+    }
+  },
+  "tambetvali/FrequencyCalculator": {
+    "clones": "30u30",
+    "dailyclones": [
+      "3u3",
+      "0u0",
+      "2u2",
+      "4u4",
+      "3u3",
+      "4u4",
+      "1u1",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "3u3",
+      "4u4",
+      "4u4"
+    ]
+  },
+  "tambetvali/FuzzyLogecs": {
+    "clones": "10u9",
+    "dailyclones": [
+      "1u1",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "2u2",
+      "2u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1"
+    ]
+  },
+  "tambetvali/guide-to-ai-bloom": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/IlluminationSimulatorCapable": {
+    "clones": "6u5",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "2u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/Immortalitesimal": {
+    "clones": "7u6",
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "2u1",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/ImperativeLogical.lang": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/ImplementationBinaryLaegna": {
+    "clones": "6u5",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "2u1"
+    ]
+  },
+  "tambetvali/LaeAI4Axiomator-YamaGotchi": {
+    "clones": "11u10",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "2u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaeArve": {
+    "views": "16u8",
+    "clones": "8u7",
+    "dailyviews": [
+      "0u0",
+      "2u1",
+      "1u1",
+      "4u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "3u2",
+      "3u1",
+      "0u0",
+      "1u1"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "3u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "referrers": {
+      "spireason.neocities.org": "4u2",
+      "github.com": "2u1"
+    },
+    "paths": {
+      "/blob/main/index.md": "2u2",
+      "/tree/main/Books/DaisyElise": "2u2",
+      "/tree/main/Books/LaegnaFerry": "2u2",
+      "Overview": "2u1",
+      "/blob/main/Books/LaegnaNumber/Preliminary/LaegnaFantasy/index.md": "1u1",
+      "/blob/main/README3.md": "1u1",
+      "/blob/main/READMEX.md": "1u1",
+      "/blob/main/fractaloftheories.md": "1u1",
+      "/commits/main/Books/LaegnaNumber/Preliminary/LaegnaFantasy/index.md": "1u1",
+      "/commits/main/index.md": "1u1"
+    }
+  },
+  "tambetvali/LaeChing": {
+    "clones": "2u2",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaeCombenator": {
+    "clones": "3u3",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaeComplex": {
+    "clones": "2u2",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/laegna-cosmic-void": {
+    "clones": "2u2",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/laegna-octave-lab": {
+    "clones": "1u1",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/laegna-spibody-path": {
+    "clones": "3u3",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/laegna-visionary-haven": {
+    "clones": "5u5",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/Laegna18": {
+    "clones": "7u6",
+    "dailyclones": [
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "3u2"
+    ]
+  },
+  "tambetvali/LaegnaAIBasics": {
+    "views": "3u2",
+    "clones": "14u14",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "3u3",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "3u3",
+      "2u2",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/about.md": "1u1",
+      "/graphs/traffic": "1u1",
+      "/pulse": "1u1"
+    }
+  },
+  "tambetvali/LaegnaAIExperiments": {
+    "views": "1u1",
+    "clones": "10u8",
+    "dailyviews": [
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0",
+      "0u0",
+      "4u3",
+      "2u2",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/complexitycontrol.md": "1u1"
+    }
+  },
+  "tambetvali/LaegnaAIHDvisualization": {
+    "views": "3u3",
+    "clones": "4u4",
+    "dailyviews": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ],
+    "referrers": {
+      "spireason.neocities.org": "1u1"
+    },
+    "paths": {
+      "Overview": "2u2",
+      "/blob/main/Geneticar.md": "1u1"
+    }
+  },
+  "tambetvali/LaegnaAIHooksAndBones": {
+    "clones": "7u7",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaegnaAIMLBasics": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaegnaAITrainer": {
+    "clones": "3u3",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaegnaAITraining": {
+    "views": "7u5",
+    "clones": "4u4",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "2u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/Patterns/compression.md": "2u2",
+      "/blob/main/Agnostic/QnA.md": "1u1",
+      "/blob/main/Agnostic/combinationsprogramming.md": "1u1",
+      "/blob/main/Patterns/rhythym.md": "1u1",
+      "/commits/main/Patterns/compression.md": "1u1",
+      "/commits/main/Patterns/rhythym.md": "1u1"
+    }
+  },
+  "tambetvali/LaegnaBaseAlphabet": {
+    "views": "5u1",
+    "clones": "12u10",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u1",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "4u3",
+      "1u1",
+      "0u0",
+      "2u2",
+      "0u0",
+      "3u2"
+    ],
+    "referrers": {
+      "github.com": "1u1"
+    },
+    "paths": {
+      "/graphs/traffic": "2u1",
+      "/pulse": "2u1",
+      "Overview": "1u1"
+    }
+  },
+  "tambetvali/LaegnaDiscreteBinaryIntegrals": {
+    "clones": "4u4",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaegnaDocumentation": {
+    "views": "73u9",
+    "clones": "59u34",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "3u1",
+      "12u4",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "30u3",
+      "0u0",
+      "3u1",
+      "23u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "6u5",
+      "17u10",
+      "18u8",
+      "8u5",
+      "5u3",
+      "2u2"
+    ],
+    "referrers": {
+      "github.com": "8u2"
+    },
+    "paths": {
+      "Overview": "16u6",
+      "/tree/main/BusinessHeadlines": "12u3",
+      "/tree/main/Docs": "8u1",
+      "/blob/main/BusinessHeadlines/2026-11-26.md": "4u2",
+      "/blob/main/BusinessHeadlines/2026-11-26.csv": "4u1",
+      "/upload": "4u1",
+      "/blob/main/BusinessHeadlines/2026-11-10.md": "3u3",
+      "/blob/main/BusinessHeadlines/2026-05-26.md": "2u2",
+      "/tree/main/Docs/OpenCode-LaGOS": "2u1",
+      "/blob/main/BusinessHeadlines/2026-08-04.md": "1u1"
+    }
+  },
+  "tambetvali/LaeGNAfantasy123": {
+    "views": "2u1",
+    "clones": "4u4",
+    "dailyviews": [
+      "2u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/README.md": "1u1",
+      "/commits/main/README.md": "1u1"
+    }
+  },
+  "tambetvali/LaegnaFS": {
+    "clones": "3u3",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaegnaioTaeEvolution": {
+    "clones": "12u10",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "3u3",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "3u2",
+      "0u0",
+      "2u2",
+      "2u1"
+    ]
+  },
+  "tambetvali/LaegnaMythos": {
+    "clones": "5u5",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaegnaNumberSystems": {
+    "clones": "9u7",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "7u5",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaegnaPDFSources": {
+    "views": "11u2",
+    "clones": "7u5",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "8u1",
+      "3u1"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "5u3",
+      "1u1"
+    ],
+    "referrers": {
+      "github.com": "4u2"
+    },
+    "paths": {
+      "Overview": "4u2",
+      "/blob/main/SpiReason.pdf": "3u2",
+      "/compare": "1u1",
+      "/pulls": "1u1",
+      "/upload": "1u1",
+      "/upload/main": "1u1"
+    }
+  },
+  "tambetvali/LaegnaPhysics": {
+    "views": "5u1",
+    "clones": "14u13",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "5u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "5u4",
+      "1u1",
+      "0u0",
+      "0u0",
+      "6u6",
+      "1u1"
+    ],
+    "referrers": {
+      "github.com": "2u1"
+    },
+    "paths": {
+      "Overview": "2u1",
+      "/blob/main/ProgrammingMatters/Laegna-Data-and-Physics.md": "1u1",
+      "/tree/main": "1u1",
+      "/tree/main/ProgrammingMatters": "1u1"
+    }
+  },
+  "tambetvali/LaegnaPracticalAI": {
+    "views": "2u2",
+    "clones": "6u6",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "4u4",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "paths": {
+      "Overview": "2u2"
+    }
+  },
+  "tambetvali/LaegnaSpider": {
+    "clones": "3u3",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaegnaSpireasonAtlasByCoPilot": {
+    "clones": "7u6",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaegnaWebsite": {
+    "clones": "3u3",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaeGOS": {
+    "clones": "8u7",
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "2u1",
+      "1u1",
+      "1u1"
+    ]
+  },
+  "tambetvali/LaeGOS-Alpha": {
+    "views": "291u4",
+    "clones": "482u184",
+    "dailyviews": [
+      "112u2",
+      "27u1",
+      "2u1",
+      "4u1",
+      "16u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "16u2",
+      "101u2",
+      "13u2"
+    ],
+    "dailyclones": [
+      "58u29",
+      "142u61",
+      "47u23",
+      "8u1",
+      "5u2",
+      "5u2",
+      "2u2",
+      "1u1",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "38u15",
+      "174u70"
+    ],
+    "referrers": {
+      "github.com": "42u3",
+      "mastodon.social": "1u1"
+    },
+    "paths": {
+      "Overview": "45u4",
+      "/tree/main": "27u2",
+      "/tree/main/LaeGOS-Skydrive": "21u2",
+      "/tree/main/LaeGOS-Skydrive/DataCore": "15u1",
+      "/tree/main/Metronomics/Futhark": "11u2",
+      "/tree/main/LaeGOS-Skydrive/Examples": "11u1",
+      "/tree/main/Metronomics": "8u2",
+      "/blob/main/linlogexp_conventions.md": "7u2",
+      "/blob/main/Metronomics/LaZeroCurve.md": "7u1",
+      "/blob/main/Number System History.md": "7u1"
+    }
+  },
+  "tambetvali/LaeGOS-Drivers-LaeAutomate": {
+    "views": "3u1",
+    "clones": "25u24",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "4u4",
+      "3u3",
+      "2u2",
+      "3u3",
+      "0u0",
+      "1u1",
+      "1u1",
+      "1u1",
+      "0u0",
+      "3u2",
+      "4u4",
+      "3u3"
+    ],
+    "referrers": {
+      "github.com": "2u1"
+    },
+    "paths": {
+      "/tree/main/gosdb-mini": "2u1",
+      "Overview": "1u1"
+    }
+  },
+  "tambetvali/LaeGOS-Widgets": {
+    "views": "2u2",
+    "clones": "9u8",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "3u2",
+      "0u0",
+      "1u1"
+    ],
+    "paths": {
+      "Overview": "1u1",
+      "/activity": "1u1"
+    }
+  },
+  "tambetvali/LaeLane": {
+    "views": "5u1",
+    "clones": "17u13",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "5u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "3u3",
+      "0u0",
+      "2u1",
+      "1u1",
+      "7u4",
+      "2u2"
+    ],
+    "referrers": {
+      "github.com": "1u1"
+    },
+    "paths": {
+      "Overview": "1u1",
+      "/blob/main/LaneDatums/LaneCounterSC5N/Number-Lane-Bridge.md": "1u1",
+      "/blob/main/LaneDatums/README.md": "1u1",
+      "/tree/main/LaneDatums": "1u1",
+      "/tree/main/LaneDatums/LaneCounterSC5N": "1u1"
+    }
+  },
+  "tambetvali/LaeLogecsLogex": {
+    "clones": "8u7",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "4u4",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaeMath": {
+    "views": "5u2",
+    "clones": "12u10",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "4u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "8u6",
+      "0u0"
+    ],
+    "referrers": {
+      "github.com": "1u1"
+    },
+    "paths": {
+      "Overview": "2u2",
+      "/blob/main/MathFuncs/Docs/Canonical-Data-and-Math.md": "1u1",
+      "/tree/main/MathFuncs": "1u1",
+      "/tree/main/MathFuncs/Docs": "1u1"
+    }
+  },
+  "tambetvali/LaeMathArt": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/LaeSpiEssentialTheorems": {
+    "views": "13u5",
+    "clones": "7u7",
+    "dailyviews": [
+      "10u3",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u2",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "3u3",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/cpaiintro.md": "2u2",
+      "Overview": "1u1",
+      "/blob/main/LaegnaTheorems/InfinityAndZero/FunctionInfinities/discreteinfinities.md": "1u1",
+      "/blob/main/LaegnaTheorems/index.md": "1u1",
+      "/blob/main/gpt_fiction_math_added.md": "1u1",
+      "/commits/main/gpt_fiction_math_added.md": "1u1",
+      "/tree/main/LaegnaTheorems": "1u1",
+      "/tree/main/LaegnaTheorems/InfinityAndZero": "1u1",
+      "/tree/main/LaegnaTheorems/InfinityAndZero/FunctionInfinities": "1u1",
+      "/tree/main/LaegnaTheorems/InfinityAndZero/OctaveSymmetry": "1u1"
+    }
+  },
+  "tambetvali/LaeStaDesc": {
+    "clones": "8u7",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "2u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "2u1",
+      "1u1"
+    ]
+  },
+  "tambetvali/laGEOsis": {
+    "clones": "10u9",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u2",
+      "2u2"
+    ]
+  },
+  "tambetvali/LaGOS-Physics-Laegna": {
+    "clones": "9u8",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "8u7",
+      "1u1"
+    ]
+  },
+  "tambetvali/Landscopes": {
+    "views": "2u2",
+    "clones": "11u10",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "4u3",
+      "0u0",
+      "1u1",
+      "1u1",
+      "2u2",
+      "0u0"
+    ],
+    "referrers": {
+      "spireason.neocities.org": "1u1"
+    },
+    "paths": {
+      "/blob/main/Landscapes/infinitecircle.md": "2u2"
+    }
+  },
+  "tambetvali/LaTecimalSystem": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/laTHERMOSis": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/logecs-pathways-unfold": {
+    "clones": "4u4",
+    "dailyclones": [
+      "1u1",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/MDCode": {
+    "views": "5u3",
+    "clones": "4u4",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "2u1",
+      "2u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/task5_server.md": "2u2",
+      "/blob/main/task2_gettomarkdown.md": "1u1",
+      "/commits/main/task2_gettomarkdown.md": "1u1",
+      "/commits/main/task5_server.md": "1u1"
+    }
+  },
+  "tambetvali/mind-sculptor-engine": {
+    "clones": "5u5",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/mind-spark-visions": {
+    "clones": "2u2",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/nexus-warp": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/ObsidianLaegna31122025": {
+    "views": "4u1",
+    "clones": "4u4",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "4u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1"
+    ],
+    "paths": {
+      "/blob/main/README.md": "3u1",
+      "/blame/main/README.md": "1u1"
+    }
+  },
+  "tambetvali/OceanReflectedInTeardrop.intuition": {
+    "clones": "8u7",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "2u1"
+    ]
+  },
+  "tambetvali/PersonalPage": {
+    "clones": "1u1",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/RedParser.dev": {
+    "clones": "3u3",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1"
+    ]
+  },
+  "tambetvali/RedRebol.lang": {
+    "clones": "8u7",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/SimplyAboutInfinities": {
+    "clones": "10u9",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "5u4",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "0u0"
+    ]
+  },
+  "tambetvali/soma-material-path": {
+    "clones": "5u5",
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/SpiBody": {
+    "views": "3u2",
+    "clones": "10u8",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "4u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "referrers": {
+      "github.com": "1u1"
+    },
+    "paths": {
+      "Overview": "2u2",
+      "/blob/main/ReferencesBooksAndMovies/readingbooksandauthors.md": "1u1"
+    }
+  },
+  "tambetvali/SpireasonWebsite14072026-Art": {
+    "clones": "9u6",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "3u2",
+      "0u0",
+      "0u0",
+      "5u3"
+    ]
+  },
+  "tambetvali/SpireasonWebsite17052026": {
+    "clones": "9u7",
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "2u2",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u2",
+      "0u0",
+      "2u1",
+      "1u1",
+      "0u0",
+      "0u0"
+    ]
+  },
+  "tambetvali/SpireasonWebsite31122025": {
+    "views": "9u2",
+    "clones": "6u6",
+    "dailyviews": [
+      "2u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "7u1",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "referrers": {
+      "github.com": "1u1"
+    },
+    "paths": {
+      "/tree/main": "2u1",
+      "Overview": "1u1",
+      "/blob/main/Additional/Ponegatetables.pdf": "1u1",
+      "/blob/main/Programming/mission.pdf": "1u1",
+      "/blob/main/The Power of Negative Thinking.pdf": "1u1",
+      "/commits/main/The Power of Negative Thinking.pdf": "1u1",
+      "/tree/main/Additional": "1u1",
+      "/tree/main/Programming": "1u1"
+    }
+  },
+  "tambetvali/SpiritualReasoningLogecs": {
+    "clones": "5u4",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "2u2",
+      "1u1",
+      "0u0",
+      "0u0",
+      "2u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/SpiZenTao": {
+    "clones": "13u11",
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "5u4",
+      "1u1",
+      "2u1",
+      "0u0",
+      "1u1",
+      "1u1"
+    ]
+  },
+  "tambetvali/TalesAndStoriesOfMeAndAnAI": {
+    "views": "3u1",
+    "clones": "20u10",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u1",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "2u1",
+      "0u0",
+      "4u2",
+      "2u1",
+      "1u1",
+      "3u3",
+      "2u1",
+      "1u1",
+      "0u0",
+      "3u2",
+      "1u1"
+    ],
+    "referrers": {
+      "github.com": "1u1"
+    },
+    "paths": {
+      "Overview": "1u1",
+      "/graphs/traffic": "1u1",
+      "/pulse": "1u1"
+    }
+  },
+  "tambetvali/TalesAndStoriesOfMeAndAnAI2": {
+    "clones": "8u7",
+    "dailyclones": [
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "4u3",
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1",
+      "0u0"
+    ]
+  },
+  "tambetvali/tambetvali": {
+    "views": "116u2",
+    "clones": "68u39",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "1u1",
+      "3u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u1",
+      "0u0",
+      "45u1",
+      "52u2",
+      "11u2"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "3u3",
+      "2u1",
+      "0u0",
+      "0u0",
+      "6u4",
+      "3u3",
+      "0u0",
+      "21u12",
+      "2u2",
+      "31u16"
+    ],
+    "referrers": {
+      "github.com": "15u2"
+    },
+    "paths": {
+      "/blob/main/README.md": "25u2",
+      "Overview": "16u2",
+      "/edit/main/README.md": "16u1",
+      "/tree/main": "14u1",
+      "/tree/main/Valla": "8u1",
+      "/upload": "6u1",
+      "/pulse": "4u1",
+      "/tree/main/SlangComics": "4u1",
+      "/graphs/traffic": "3u1",
+      "/upload/main/Valla": "3u1"
+    }
+  },
+  "tambetvali/theorem-theater": {
+    "views": "1u1",
+    "clones": "1u1",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "paths": {
+      "/blob/main/README.md": "1u1"
+    }
+  },
+  "tambetvali/Vikingers": {
+    "views": "1u1",
+    "clones": "6u5",
+    "dailyviews": [
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0"
+    ],
+    "dailyclones": [
+      "1u1",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "0u0",
+      "1u1",
+      "0u0",
+      "1u1",
+      "2u1",
+      "1u1"
+    ],
+    "paths": {
+      "Overview": "1u1"
+    }
+  }
+}
