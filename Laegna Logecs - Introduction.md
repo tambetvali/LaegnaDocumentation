@@ -1,3 +1,9 @@
+![ClosedBoxFreeLaegna](Rooted/Gfx/ClosedBoxFreeLaegna.png)
+
+<br>
+
+---
+
 # Laegna Logecs - an introduction
 
 Laegna Logecs is multi-branching logical system, which is made of several important parts or domains; it has several aspects:
