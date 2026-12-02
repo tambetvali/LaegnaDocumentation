@@ -270,14 +270,7 @@ It does not claim that spirit and matter are the same substance. Instead, it cla
 A formal representation is:
 
 $$
-\text{Reality}
-=
-\langle
-\text{Matter},
-\text{Mind},
-\text{Structure},
-\text{Spirit}
-\rangle
+\text{Reality} = \langle \text{Matter}, \text{Mind}, \text{Structure}, \text{Spirit} \rangle
 $$
 
 where:
@@ -348,14 +341,7 @@ The branching ecosystem can be modeled as an agent-based or network-based system
 A basic agent update rule is:
 
 $$
-s_{i,t+1}
-=
-U
-\left(
-s_{i,t},
-a_{i,t},
-E_t
-\right)
+s_{i,t+1} = U \left( s_{i,t}, a_{i,t}, E_t \right )
 $$
 
 where:
@@ -368,14 +354,7 @@ where:
 A value-sensitive extension is:
 
 $$
-a_{i,t}^*
-=
-\arg\max_{a \in A_i}
-\left[
-V_i(a)
-+
-\lambda C_{\text{ecosystem}}(a, E_t)
-\right]
+a_{i,t}^* = \arg\max_{a \in A_i} \left[V_i(a) + \lambda C_{\text{ecosystem}}(a, E_t) \right]
 $$
 
 where:
