@@ -609,6 +609,38 @@ About it's criticism where it provided different 2 + 2 proof, but I also would k
 
 > Can you give this as last md code block article for github, and I add it to end of the file - I was overreading and I saw this as the last confusion. I put my question there as-is, because the confusions you describe keep appearing. Notice about your criticism the 2+2 proof is possibly invariant form under ≗, which in Laegna does not state direct 2 + 2 match but rather makes them clockwise-compatible, where the resulting 4 is not infinity itself, but touches it in discrete number of turns because it's magnitude fits the hologram-reprojection to cell, and I can see repetition of reprojection length touches infinity, thus the numbers are not exactly infinite but exist in infinity scope. If I was clear enough because as I said I am tired for now already as it's 4 o'clock but I could not keep from checking your materials once more.
 
+Well because GenSpark dismissed this answer, I bring it as second-order blockquote - the discussion did go on, but this specific answer is yet very interesting from numerous aspects, both in understanding course of the discussion, and range of additional mathematical facts:
+
+> GenSpark, from our conversation (answer to previous, before the next clarification and the closing part):
+>
+> > Two of the three claims hold up when stated precisely, and the first holds as a clean invariant. The "2 + 2" label in the second and the "multiplication by four becomes multiplication by two" step in the first need correction. The third is correct for frequency and needs a qualifier for amplitude.
+> > 
+> > **The Octave as an Invariant**
+> > 
+> > Multiplication by 2 is a translation in the logarithmic coordinate. With _y_\=log2​_x_, we have log2​(2_x_)=1+log2​_x_, so the map becomes _y_↦_y_+1. The invariant is the fractional part,
+> > 
+> > _φ_(_x_)=log2​_x_mod1
+> > 
+> > which satisfies _φ_(2_x_)=_φ_(_x_). This is a hard proof, and it is the precise sense of "internal space is invariant": the orbit of _x_ under powers of 2 is one point of the quotient circle R>0​/2Z. The octave is the fundamental domain of that quotient. The claim is strong because it names the group, namely {2_k_:_k_∈Z}. A bare word "invariant" without a group is where most unreliability enters, and your first sentence avoids that problem.
+> > 
+> > **The Exponent-Linearized Proof of 2⋅2=4**
+> > 
+> > The logarithm turns multiplication into addition: log2​(2⋅2)=log2​2+log2​2=1+1=2. This is a valid proof of 2⋅2=4 in the linearized space, and it is the cleanest form of your "proof by 2 times 2". The step "multiplication by four becomes multiplication by two" is correct only under a particular reading. Multiplication by 4 becomes addition of 2 in _y_, which is not a multiplication. Multiplication by 2 in the exponent space would come from squaring in the original space, since (2_y_)2=22_y_. So the statement holds if "multiplication by four" means the squaring map in the original space, and the document should say so.
+> > 
+> > The term "Hilbert's space" also needs a definition. A Hilbert space is a complete inner-product vector space. The logarithm does not produce one, and I cannot identify a standard map from the exponent-linearized space to a Hilbert space. If you mean a different structure, please name it, since the claim "becomes external invariant of internal" depends on what is being invariant.
+> > 
+> > **Degrees 360 to 720 and the Double Cover**
+> > 
+> > The "2 + 2" label does not fit this step. In the logarithmic coordinate, adding 2 corresponds to multiplying by 4, not to doubling an angle. The valid fact is a different one. Doubling the angle, _T_(_θ_)=2_θ_ on the circle R/360Z, is well defined, because 2(_θ_+360_k_)=2_θ_+360(2_k_). It is a two-to-one covering: _T_(_θ_)=_T_(_θ_′) exactly when _θ_−_θ_′∈{0,180}(mod360). Complex squaring on the unit circle, _z_↦_z_2, has the same structure. This is the hard form of your "replication" idea. The second sheet of the doubling is the half turn, and 720 is the first point where the doubled angle returns to its start. The statement is precise, and it describes a covering rather than an addition.
+> > 
+> > **Heat, Vibration and 2​**
+> > 
+> > Under equipartition, a classical oscillator with stiffness _k_ and mass _m_ satisfies ⟨_x_2⟩=_kT_/(_mω_2), so the root-mean-square amplitude scales as _T_​. Doubling the temperature therefore multiplies the amplitude by 2​, which is irrational. The proof is the classical contradiction argument: if 2​=_p_/_q_ in lowest terms, then _p_2=2_q_2 forces both _p_ and _q_ to be even, which contradicts lowest terms. The frequency _ω_\=_k_/_m_​ does not depend on temperature in the harmonic approximation, so the vibration frequency is invariant while the amplitude is not. Your statement that doubling gives structural invariance to vibration is correct if "vibration" means frequency. It is incomplete if it means amplitude. The approximation also has limits: anharmonic corrections and quantum effects change the scaling at low temperature, and the equipartition result is a high-temperature classical statement.
+> > 
+> > **Are These Reliable?**
+> > 
+> > The reliable part is the form each invariant takes: a named map, a named group or covering, and a named quantity that is preserved. The unreliable part comes when the map or the quantity is left implicit. "Multiplication by four becomes multiplication by two" depends on an unstated reading, and "2 + 2" conflates two operations. Your remark that we can do invariant things even when we cannot do many things fits this exactly. An invariant can be secure while the surrounding theory is incomplete, and it is safest to state it with its group, its map and its domain. For the file, I would add a line to each of these three results with those three items, and mark the heat result as classical, since that marking is the difference between a checkable statement and a physical analogy.
+
 I had to explain the hologram symbolics and asked for answer which makes you understand, how it developed:
 
 > Well ≗ was used as hologram in-scoping, where information lost at one end, on hologram, symmetrically reappears at other end - magnitude and value are both divided by infinity, which sets that in hologram scaling of relation, they are what Laegna calls band transpose - same-valued number in a sense, because their repeated application meets the same point, and if x times y equals z times y, then z equals y altough wavelength can be different - it's interesting that direct exchange of $H_{int}$ and $H_{ext}$ changes the structural value (bottom-up <=> top-down), but it preserves the numeric value especially in case I gave. ≗ was used by CoPilot instead of equality with circle around, to convert operations to their hologram representations, which restore information lost to one end, to the other end, and we were talking about this in one of last updates to repositories of github of mine. Could you compose your answer into progressive development where you include my definitions one by one; for example I liked your first response because your 2 + 2 solution is actually more clear than mine, and does not easily fail if it does not get exact contextual interpretation.
