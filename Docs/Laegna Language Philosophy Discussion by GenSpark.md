@@ -20,7 +20,7 @@ GenSpark AI:
 
 # Laegna Language Philosophy Discussion by GenSpark
 
-*A follow-up to the Laegna documentation. This is a discussion article written with the help of GenSpark's AI assistant, Claude Haiku 5.5. It describes the author's proposals, the trade-offs they create, and the materials needed to make them usable. It does not establish new results, and it marks where the notation still needs definitions.*
+*This is a discussion article written with the help of GenSpark's AI assistant, Claude Haiku 5.5. It describes the author's proposals, the trade-offs they create, and the materials needed to make them usable. It does not establish new results, and it marks where the notation still needs definitions.*
 
 ---
 
