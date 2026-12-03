@@ -587,3 +587,144 @@ The file would be stronger with a glossary of symbols, each with one role or a n
 The file now does what it set out to do. It keeps the author's questions, follows each attempt at an answer with a check, and records the residue. Its strongest result is the separation of known from defined from open, which lets a reader see where the framework is checkable and where it depends on a choice. The paradoxes that appear anyway are not a defect of the framework. They mark the points where one reading stops preserving a relation another reading keeps, and they are the places where the next documentation work should begin.
 
 *This closing note is written from the articles in this conversation. The statements about the GitHub file are not verified by a re-read in this turn.*
+
+---
+
+Last follow-up:
+
+> I found the last argument of you about 2D octave of 4 and actually I would settle this one as well.
+> 
+> Recursive multiplication of 2 leaves internal space invariant called an octave.
+> 
+> Recursive multiplication with 2 is at the same time, double-multiplication with 2, but it leaves external space structural invariance.
+>
+> Proofs up to my current power of understanding and defining:
+> - Exponent-linearize the space; hilbert's space becomes external invariant of internal, where multiplication by four becomes multiplication by two. This is proof by 2 * 2. It behaves like matrix.
+> - Second: the exponent-linearized space is actual replication of it's innermost, i.e. the degrees 360 to 720. This is proof by 2 + 2, to show that ranked semantics provides invariant proofs. It behaves like double-vector in terms of Laegna.
+> - Heat could be external, heat vibration internal, scoped in time and space and energy. Multiply the system with mere 2 and it does not give structural invariant to heat, but only to vibration, because in external space it equals to square root of two, which is irrational number.
+>
+> Do these satisfy you to find also the actual hard proofs and also, are those unreliable? For me, I see unreliability here in this complex structure even in fact of thinking that something is very reliable, because in actuality - I have seen, as I explained in mock numbers before, that we cannot do many things but we can, still, do invariant things.
+
+About it's criticism where it provided different 2 + 2 proof, but I also would keep both as invariants:
+
+> Can you give this as last md code block article for github, and I add it to end of the file - I was overreading and I saw this as the last confusion. I put my question there as-is, because the confusions you describe keep appearing. Notice about your criticism the 2+2 proof is possibly invariant form under ≗, which in Laegna does not state direct 2 + 2 match but rather makes them clockwise-compatible, where the resulting 4 is not infinity itself, but touches it in discrete number of turns because it's magnitude fits the hologram-reprojection to cell, and I can see repetition of reprojection length touches infinity, thus the numbers are not exactly infinite but exist in infinity scope. If I was clear enough because as I said I am tired for now already as it's 4 o'clock but I could not keep from checking your materials once more.
+
+I had to explain the hologram symbolics and asked for answer which makes you understand, how it developed:
+
+> Well ≗ was used as hologram in-scoping, where information lost at one end, on hologram, symmetrically reappears at other end - magnitude and value are both divided by infinity, which sets that in hologram scaling of relation, they are what Laegna calls band transpose - same-valued number in a sense, because their repeated application meets the same point, and if x times y equals z times y, then z equals y altough wavelength can be different - it's interesting that direct exchange of $H_{int}$ and $H_{ext}$ changes the structural value (bottom-up <=> top-down), but it preserves the numeric value especially in case I gave. ≗ was used by CoPilot instead of equality with circle around, to convert operations to their hologram representations, which restore information lost to one end, to the other end, and we were talking about this in one of last updates to repositories of github of mine. Could you compose your answer into progressive development where you include my definitions one by one; for example I liked your first response because your 2 + 2 solution is actually more clear than mine, and does not easily fail if it does not get exact contextual interpretation.
+
+# Progressive Development of the Relation ≗: Cell, Band Transpose, Horizon Exchange and Cancellation
+
+*A progressive section for the Laegna language-philosophy file. Each definition is introduced by the author, stated as precisely as possible, and then checked. Where a definition is still a convention, it is marked as one. The section was written with the assistance of GenSpark's AI assistant, Claude Haiku 5.5. The author's claims are reported as his own.*
+
+---
+
+**Step 0: What Is Already Checked**
+
+Plain equality is the reference. The logarithm $y = \log_2 x$ turns multiplication into addition, so $\log_2(2 \cdot 2) = 1 + 1 = 2$, which gives $2 \cdot 2 = 4$. This proof uses only that the logarithm is a homomorphism from positive reals under multiplication to reals under addition. It does not depend on any contextual reading, and it holds under ordinary equality. Multiplication by $2$ is a translation $y \mapsto y + 1$, and the fractional part $\log_2 x \bmod 1$ is invariant under doubling. This is the octave. Doubling an angle is a two-to-one covering of the circle, and its second sheet is the half turn.
+
+These statements are checked. Every later step in this section either uses them or is marked as a new definition.
+
+---
+
+**Step 1: Definition D1, the Cell and the In-Scope Map**
+
+The author's idea of hologram in-scoping is that information lost at one end of a cell reappears symmetrically at the other end. The simplest precise form of this is an identification of the two ends of a cell, which is exactly the structure of the circle. Fix a cell length $L > 0$ and define the in-scope map by reducing a value into the cell:
+
+$$ \rho_L(x) = x - L \left\lfloor \frac{x}{L} \right\rfloor $$
+
+Information that leaves the cell at the upper end returns at the lower end. The map $\rho_L$ is idempotent, meaning $\rho_L(\rho_L(x)) = \rho_L(x)$, so one application is enough to place a value in its cell.
+
+This definition is a convention until the cell length and the boundary behaviour are chosen. The author's description of symmetric reappearance is matched by the choice of endpoints. The choice of $[0, L)$ rather than $(0, L]$ is a convention that affects only the boundary points.
+
+---
+
+**Step 2: Definition D2, Band Transpose**
+
+The author uses the term band transpose for two numbers that have the same value in a sense, because their repeated application meets the same point. A precise version is the following. Given an in-scope map $\rho$, two values $a$ and $b$ are band transposes when some iterate of $\rho$ sends them to the same point:
+
+$$ a \sim_\rho b \iff \exists\, n, m \in \mathbb{N} : \rho^n(a) = \rho^m(b) $$
+
+This relation is an equivalence relation. It is reflexive, taking $n = m = 0$. It is symmetric, by exchanging $n$ and $m$. It is transitive. Suppose $\rho^n(a) = \rho^m(b)$ and $\rho^p(b) = \rho^q(c)$. Applying $\rho^p$ to the first equation and using the second gives
+
+$$ \rho^{n+p}(a) = \rho^{m+p}(b) = \rho^{m}(\rho^p(b)) = \rho^{m}(\rho^q(c)) = \rho^{m+q}(c), $$
+
+so $a \sim_\rho c$.
+
+The transitivity matters because it answers an open item from the previous section. A relation defined by a finite number of turns is not transitive in general, but the orbit form above is, because the exponents add. This is the first point where the author's band transpose gains a checkable algebraic status.
+
+---
+
+**Step 3: Definition D3, ≗ as Band Transpose under the In-Scope Map**
+
+The author used ≗ in place of equality, to convert an operation to its hologram representation, where lost information is restored at the other end. Using D1 and D2, a precise proposal is:
+
+$$ a \eqsim b \iff a \sim_{\rho_L} b $$
+
+Under this definition, ≗ is an equivalence relation whenever $\rho_L$ is a fixed map. Its meaning is that two values belong to the same hologram cell after in-scoping. This is a convention, because the choice of $\rho_L$ and of the cell length $L$ is not yet fixed by the author. It is a precise one, and its properties can be tested.
+
+---
+
+**Step 4: A Worked Case, the Octave**
+
+Take the logarithmic octave reprojection, $L = 1$ in the coordinate $y = \log_2 x$. In the value form this is the map
+
+$$ \rho(x) = x \cdot 2^{-\lfloor \log_2 x \rfloor} \in [1, 2) $$
+
+Then $\rho(1) = 1$, $\rho(2) = 1$, and $\rho(4) = 1$, because $4 \cdot 2^{-2} = 1$. So $1$, $2$ and $4$ are band transposes of one another under this map. The number of turns needed to reach the cell representative is the exponent $k = \lfloor \log_2 x \rfloor$, which is $0$ for $1$, $1$ for $2$, and $2$ for $4$.
+
+This gives a precise meaning to the author's statement that $4$ touches the starting value after a discrete number of turns. The count of turns is $2$ for the move from $1$ to $4$, and the counts add along any chain of moves, which is consistent with the transitivity in Step 2. The value is checked, and it is limited in one respect. This particular $\rho$ is idempotent, so the orbit is a single point and the dynamics are trivial. The richer claims about repeated reprojection and about infinity scope need a map that is not idempotent, or a topology on the set of cells, and neither is given here.
+
+---
+
+**Step 5: Definition D4, Horizon Exchange**
+
+The author notes that exchanging $H_{\text{int}}$ and $H_{\text{ext}}$ changes the structural direction, from bottom-up to top-down, but preserves the numeric value in the case he gave. To formalize this, the horizons are taken as the pair $H_{\pm} = X^2 \pm t^2$, which is the horizon map in the coordinate-field README. The identification of $H_{\text{int}}$ with $H_+$ and $H_{\text{ext}}$ with $H_-$ is an assumption made here, and the author should confirm it.
+
+Let $\sigma$ be the swap that exchanges the two horizon values. A function $f$ of the pair preserves its value under the swap exactly when it is symmetric, $f(H_+, H_-) = f(H_-, H_+)$. For the two natural examples:
+
+$$ H_+ + H_- = 2X^2, \qquad H_+ \cdot H_- = X^4 - t^4 $$
+
+Both are symmetric, so both are unchanged by the swap. The difference
+
+$$ H_+ - H_- = 2t^2 $$
+
+is antisymmetric and changes sign under the swap. A numerical check with $X = 2$ and $t = 1$ gives $H_+ = 5$ and $H_- = 3$. The sum is $8$ and the product is $15$ in both orders. The difference is $2$ in one order and $-2$ in the other.
+
+So the author's claim holds precisely for symmetric functions, and the direction he describes corresponds to the sign of an antisymmetric quantity. This is a checked statement under the stated assumption about the horizons.
+
+---
+
+**Step 6: Cancellation and the Wavelength Remark**
+
+The author writes that if $x \cdot y = z \cdot y$, then $z = y$, although a wavelength can differ. The correct cancellation law is this. If $y \neq 0$ and $x \cdot y = z \cdot y$, then
+
+$$ x = z $$
+
+The conclusion is $x = z$, not $z = y$. Under plain multiplication there is no room for the two sides to differ in wavelength, because cancellation forces equality. Any difference therefore has to come from the reprojection $\rho_L$, which is not ordinary multiplication. The correct statement in the author's sense is:
+
+$$ x \cdot y = z \cdot y \implies x = z, \qquad \text{and} \qquad \rho_L(x) \eqsim \rho_L(z) \text{ for all } L $$
+
+The second line is a claim about the reprojection, and it holds when $\rho_L$ is well defined on classes. The difference in wavelength is then a difference in the representatives of the same class, not a difference in the values under plain equality. This is the form that the author's remark can take without contradiction.
+
+---
+
+**Step 7: The Division by Infinity**
+
+The author's account of hologram scaling uses the phrase that magnitude and value are both divided by infinity. In standard real arithmetic, division by $\infty$ is not defined, because $\infty$ is not an element of $\mathbb{R}$, and in the hyperreals division by an infinite number is defined only as an operation on the hyperreal field, not as a limit of finite divisions. The author's operation can be read as the reprojection $\rho_L$ with a cell length $L$ that is treated as a scope, which is a legitimate choice. If the author means a limit, then $x/L$ as $L \to \infty$ tends to $0$ for each fixed $x$, and that limit is standard. The two readings give different results, and the file should state which one is used.
+
+---
+
+**Step 8: What Is Checked and What Remains Open**
+
+The following statements are checked in this section. The logarithmic proof of $2 \cdot 2 = 4$ holds under plain equality, and it does not depend on contextual interpretation. The relation of band transpose under a fixed in-scope map is an equivalence relation, and the proof is given in Step 2. The octave reprojection places $1$, $2$ and $4$ in one cell with turn counts $0$, $1$ and $2$. The horizon swap preserves symmetric functions, such as the sum and the product of the horizons, and reverses the sign of the difference. The cancellation law gives $x = z$.
+
+The following remain conventions or open items. The cell length $L$ and the in-scope map $\rho_L$ must be chosen and written. The boundary convention for the cell must be stated. The identification of $H_{\text{int}}$ with $H_+$ must be confirmed. The meaning of division by infinity must be given as either the reprojection or the standard limit. The claims that repeated reprojection touches infinity, and that numbers exist in an infinity scope, need a non-idempotent map or a topology on the cells, and the author's framing of scope remains a framing.
+
+---
+
+**Closing Note**
+
+The progressive development separates three levels of the author's relation. Plain equality is checked and is the reference. The band transpose under an in-scope map is a precise equivalence relation, and ≗ can be identified with it as a convention. The richer claims about horizon exchange, wavelength difference and infinity scope are either checked under stated assumptions or are open. The result is that the author's ideas can be read as checkable statements once each definition is placed at its step, and the file can say which step each claim has reached.
+
+*This section was written with the assistance of GenSpark's AI assistant. The checked results are those derived in Steps 0 to 6. The identification of the horizons, the choice of cell length and the meaning of division by infinity are reported as the author's conventions, pending his confirmation.*
