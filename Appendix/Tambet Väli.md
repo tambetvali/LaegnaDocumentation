@@ -363,6 +363,16 @@ My own clarification:
 
 ---
 
+> Excellent! This resolves the distinction. The AstroDreamAdvisor calculator gives you Red Galactic Dragon — Kin 21, for 4 April 1983. My earlier calculation was wrong because I used a simplified continuous count rather than the calculator's Dreamspell implementation.
+> 
+> More importantly, the attached result gives us the complete Oracle, not just the birth seal.
+
+I kept this birth seal, because it's only confirmed and I do not want to make this article too long but want to show you such details in calculation that perhaps, you need to know which sources you use.
+
+- [ChatGPT full article](Tambet%20V%C3%A4li%20-%20Mayan.md)
+
+---
+
 # PART II — ARCTURUS AND THE COSMIC ARCHETYPE
 
 ![Tambet Cosmical](Gfx/TambetCosmical.jpg)
@@ -662,6 +672,11 @@ This is not a standardized historical or scientific definition of an Arcturian.
 It is a personal philosophical archetype constructed from your references and your own interpretation.
 
 I find it especially fitting as an image of the systems thinker who is simultaneously interested in mathematics, society, nature and consciousness.
+
+---
+
+The story goes on here:
+- [Arcturian Story](Tambet%20Väli%20-%20Arcturian.md)
 
 ---
 
