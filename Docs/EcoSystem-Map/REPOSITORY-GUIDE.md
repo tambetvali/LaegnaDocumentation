@@ -19,6 +19,11 @@ Do not conflate:
 
 The LaeLane root README contains historical/future plans about Red and REBOL. Current checked-in generators are Python. A future language plan is not evidence that the present data pipeline has been ported.
 
+## Website and export snapshots
+
+- **SpireasonWebsite31122025**: dated static HTML/PDF/link archive. Its README calls it the source for the Neocities site, but deployment parity is not verified; treat it as a historical snapshot until current live source identity is confirmed.
+- **ObsidianLaegna31122025**: static Markdown/CSV export of the Notion Laegna workspace. Useful for portable offline reading and source comparison, not an automatically synchronized or current mirror.
+
 ## Notation and theory sources
 
 - **LaeArve**: broad research and source-collection hub for Laegna mathematics, infinity, programming and AI-oriented study materials. Its README2 describes an iterative modular philosophy and warns that some code/examples may be illustrative or non-working; inspect the exact subproject before treating it as implementation.
@@ -32,6 +37,10 @@ The LaeLane root README contains historical/future plans about Red and REBOL. Cu
 - **LaegnaPhysics** and **LaGOS-Physics-Laegna**: exploratory interpretation/model branches. Their prose can be useful for understanding the author's proposal, but is not independent empirical validation. Preserve units, assumptions, derivations and comparisons as separate evidence.
 
 ## SpiReason, body and AI material
+
+- **LaeGNAfantasy123**: small concept note for a decimal-based, intentionally imprecise Laegna/Fantasy introduction and AI study cards; no executable implementation was verified.
+- **LaegnaAIExperiments**: draft-level companion to LaegnaAITraining for Copilot-assisted programming and AI-development ideas; no complete running service or test suite was verified.
+
 
 - **LaegnaPracticalAI**: practical guide to document collections and document-driven AI workflows. Treat it as educational workflow material, not proof of a complete hosted AI service. Provider feature descriptions can become stale.
 
@@ -47,7 +56,7 @@ The following repositories currently contain only README plus licence (two track
 
 **LaeGOS** contains 11 files and says development is starting; it is primarily documentation/tasks/specification. **LaeGOS-Widgets** contains 19 files on default branch `master`, describes itself as starting development, and is the source repository for the PythonAnywhere LaeGOS deployment according to its README. Its GitHub license metadata is Other/NOASSERTION; inspect LICENCE.md before reuse. The deployment was not runtime-tested.
 
-The current detailed profile set covers 22 of the 94 inventoried repositories. Root tree hashes and complete file counts are intentionally left unset for the four newly profiled repositories where the connector did not expose a complete tree; the recorded file paths and blob SHAs are pinned to inspected commits.
+The current detailed profile set covers 26 of the 94 inventoried repositories. Root tree hashes and complete file counts are intentionally left unset for the four newly profiled repositories where the connector did not expose a complete tree; the recorded file paths and blob SHAs are pinned to inspected commits.
 
 ## Epistemic discipline
 
