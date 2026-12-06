@@ -1,5 +1,5 @@
 {
-  "catalogue_version": "1.1.0",
+  "catalogue_version": "1.2.0",
   "generated_at": "2026-12-06",
   "description": "Explicit cross-system relationships between catalogue records. Relationships are evidence-scoped and do not imply byte-identical copies or complete implementation.",
   "records": [
@@ -805,6 +805,31 @@
       "type": "classifies",
       "to": "data:generator:extensions-python",
       "evidence": "Workbench domain record: software_architecture; validation=documented_by_source_tests."
+    },
+    {
+      "from": "gh:repo:1034504279",
+      "type": "documents",
+      "to": "gh:repo:954093212",
+      "evidence": "LaeSpiEssentialTheorems/connections.md identifies LaeArve as a broad source collection and links to its infinity and Ponegation materials."
+    },
+    {
+      "from": "gh:repo:1034504279",
+      "type": "documents",
+      "to": "gh:repo:1250066684",
+      "evidence": "LaeSpiEssentialTheorems/connections.md explicitly identifies Simply About Infinities as a deeper infinity-framework source and links its axiomatic and simulation materials."
+    },
+    {
+      "from": "gh:repo:1155233169",
+      "type": "documents",
+      "to": "gh:repo:1434176214",
+      "evidence": "LaeMath MathFuncs/Docs/Canonical-Data-and-Math.md connects its vocabulary to LaeGOS-Alpha canonical decoder, number data and tested implementation; it explicitly limits this to a reference/implementation bridge."
+    },
+    {
+      "from": "app:universe:docu",
+      "type": "possible_source_repository",
+      "to": "gh:repo:963440711",
+      "evidence": "LaegnaAIBasics repository description links to https://docu-deploy-ai.lovable.app/; no deployment provenance or source export has been verified.",
+      "confidence": "candidate"
     }
   ]
-}
+}\n
