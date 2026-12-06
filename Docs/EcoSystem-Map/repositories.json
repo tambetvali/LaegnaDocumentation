@@ -1,11 +1,12 @@
 {
-  "catalogue_version": "1.1.0",
+  "catalogue_version": "1.2.0",
   "generated_at": "2026-12-06",
   "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
   "limitations": [
     "94 GitHub repositories returned; inventory is not a deep audit.",
     "Notion entries are selected discovery results, not full workspace export.",
-    "Firecrawl mapped/scraped key Neocities pages; apps not all runtime-tested."
+    "Firecrawl mapped/scraped key Neocities pages; apps not all runtime-tested.",
+    "22 of 94 repositories have detailed source-backed profiles; the remaining 72 are inventory records only."
   ],
   "source": {
     "system": "GitHub installed-repository search",
@@ -24,11 +25,12 @@
       "archived": false,
       "description": "This is made in part of introducing my new math and logic, to make an AI to understand it.",
       "group": "core_math",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Profiled from selected source files; mathematical_research_collection. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "325862e4b1bf54612eaaa0187f127e3d98ad852a",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -469,11 +471,12 @@
       "archived": false,
       "description": "How to make practice of Artificial Intelligence.",
       "group": "ai_knowledge",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Profiled from selected source files; ai_workflow_education. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "1eaf3824a1a2e9d27fe1a7a02905bfa15bf8b114",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -641,11 +644,12 @@
       "archived": false,
       "description": "Laegna mathematical primitives",
       "group": "core_math",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Profiled from selected source files; mathematical_documentation_and_primitives. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
         "commit_sha": "284c732d0a0cdfd30e9fde44e1509be0d1d187f6",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -944,12 +948,13 @@
       "visibility": "public",
       "archived": false,
       "description": "I always get into this moment: I think I wrote this essential text of Laegna in short and long version; but there is *only one version*. Here, we start work to create long, complete pdf which can be added to Laegna main PDF's, years later. Illustration-visionary page of Laegna fiction: https://app-c2bp101xkow1.appmedo.com/.",
-      "group": "other_or_unclassified",
-      "classification_note": "Not individually classified.",
+      "group": "core_math",
+      "classification_note": "Profiled from selected source files; conceptual_framework_and_simulation_data. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "c95c45a27dd848e527bca36fdc4b88846efe7a3f",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -1818,4 +1823,4 @@
       }
     }
   ]
-}
+}\n
