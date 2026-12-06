@@ -7,11 +7,11 @@
 | Letter, glyph, alphabet, number representation | Notion Base Alphabet; `LaegnaBaseAlphabet` repo | LaeGOS-Alpha DataCore docs and JSON |
 | Exact generated number rows | LaeGOS-Alpha canonical JSON | Python generators, JS implementation, tests |
 | Lane/radius/coordinate data | LaeGOS-Alpha LaneDatabase; LaeLane | Number-system bridge docs |
-| Theorem or proof | LaeSpiEssentialTheorems; LaeMath | Explicit definitions, proof files, counterexamples |
-| Physics model or physical claim | LaegnaPhysics; LaGOS-Physics-Laegna | Theorem/data repositories and independent science references |
+| Theorem or proof | LaeSpiEssentialTheorems; LaeMath | Explicit definitions, proof files, counterexamples; use `connections.md` as a reading map, not cross-proof |
+| Infinity model or conceptual framework | SimplyAboutInfinities; LaeArve | LaeSpiEssentialTheorems connections maps; then inspect exact definitions, data and proof status |\n| Physics model or physical claim | LaegnaPhysics; LaGOS-Physics-Laegna | Theorem/data repositories and independent science references |
 | Laegna programming language | Notion programming pages | Language/parser/driver repositories and executable tests |
 | Calculator, visualizer, app behavior | Relevant source repository | Neocities manual and deployed app |
-| AI, training, RAG, knowledge portal | LaegnaAIBasics; LaegnaPracticalAI; LaegnaAITraining | LaegnaAITrainer; LaegnaSpider; LaegnaFS; LaegnaWebsite; HF dataset |
+| AI, training, RAG, knowledge portal | LaegnaAIBasics; LaegnaPracticalAI; LaegnaAITraining | Distinguish AI learning material, document-collection workflow guides, training education and actual service implementations; then inspect LaegnaAITrainer/Spider/FS/Website and HF dataset |
 | Books, essays, PDF edition | Neocities `/books` | LaegnaPDFSources and dated source exports |
 | SpiBody practice | SpiBody repo | SpiZenTao and public intro pages |
 | I Ching / Dao / Vi Ching | LaeChing repo | Source tradition, Laegna adaptation and app |
