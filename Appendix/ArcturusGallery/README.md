@@ -2,6 +2,8 @@
 
 A short visual tour in English, from far view to close-up, with the pulsation cycle and the Sun for scale.
 
+***AI-generated images.***
+
 ## 1. Far From Earth
 
 Arcturus in Bootes at twilight, seen from Earth as a bright orange-gold point above the horizon, with colorful twilight sky and dust, not empty black.
