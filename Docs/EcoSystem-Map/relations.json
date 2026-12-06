@@ -1,5 +1,5 @@
 {
-  "catalogue_version": "1.0.0",
+  "catalogue_version": "1.1.0",
   "generated_at": "2026-12-06",
   "description": "Explicit cross-system relationships between catalogue records. Relationships are evidence-scoped and do not imply byte-identical copies or complete implementation.",
   "records": [
@@ -107,99 +107,115 @@
     },
     {
       "from": "app:home:mind-sculptor",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1131048996",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:robot-lab",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1159281464",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:quantum",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1159284044",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:spibody",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1018027176",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:deep-learning",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:963440711",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:letters",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1305014551",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:pure-lane",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1264910606",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:infinity",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1250066684",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:atlas",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1282814034",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:geosis",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1284802290",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:apples:viching",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1413124171",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:universe:spibody",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1061643383",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:universe:soma",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1061644175",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:universe:logecs",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1061644403",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:universe:docu",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1061644542",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:universe:vision",
-      "type": "has_source_repository",
+      "type": "possible_source_repository",
       "to": "gh:repo:1061644702",
-      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+      "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance.",
+      "confidence": "candidate"
     },
     {
       "from": "app:home:mind-sculptor",
@@ -518,6 +534,241 @@
       "type": "listed_on",
       "to": "site:spireason:universe",
       "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "data:dataset:numbers",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/numbers.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:numbers",
+      "type": "generated_by",
+      "to": "data:generator:decoder-python",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:numbers-bin",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/numbers.bin.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:numbers-bin",
+      "type": "generated_by",
+      "to": "data:generator:decoder-python",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:complete",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/complete.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:complete",
+      "type": "generated_by",
+      "to": "data:generator:extensions-python",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:lanes-local",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/lanes.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:lanes-local",
+      "type": "generated_by",
+      "to": "data:generator:extensions-python",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:octaves",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/octaves.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:octaves",
+      "type": "generated_by",
+      "to": "data:generator:extensions-python",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:animation",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/animation.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:animation",
+      "type": "generated_by",
+      "to": "data:generator:extensions-python",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:laegna-rfx",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataRfx/laegna.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:lacustics-rfx",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataRfx/lacustics.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:laebuddhism-rfx",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataRfx/laebuddhism.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:physecs-rfx",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataRfx/physecs.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:colors",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/ColorCoding/colors.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:shapes",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/ColorCoding/shapes.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:dataset:lanes-upstream",
+      "type": "stored_in",
+      "to": "gh:repo:1264910606",
+      "evidence": "Exact source path CanvasMode/lanedatabase/lanes.json; blob SHA verified against current LaeLane tree."
+    },
+    {
+      "from": "data:dataset:lanes-upstream",
+      "type": "generated_by",
+      "to": "data:generator:lane-generator",
+      "evidence": "Generator association recorded in the workbench technical registry; inspect generator output contract."
+    },
+    {
+      "from": "data:dataset:laegna-draft-rfx",
+      "type": "stored_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataRfx/draft.json; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:generator:decoder-python",
+      "type": "implemented_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/decoder.py; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:generator:extensions-python",
+      "type": "implemented_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/extensions.py; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:generator:sheepcounter-js",
+      "type": "implemented_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/Examples/sheepcounter.js; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:generator:datafiles-js",
+      "type": "implemented_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataServer/src/datafiles.js; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:generator:databases-js",
+      "type": "implemented_in",
+      "to": "gh:repo:1434176214",
+      "evidence": "Exact source path LaeGOS-Skydrive/DataServer/src/databases.js; blob SHA verified against current LaeGOS-Alpha tree."
+    },
+    {
+      "from": "data:generator:lane-generator",
+      "type": "implemented_in",
+      "to": "gh:repo:1264910606",
+      "evidence": "Exact source path CanvasMode/generator.py; blob SHA verified against current LaeLane tree."
+    },
+    {
+      "from": "data:generator:lane-sc5n-generator",
+      "type": "implemented_in",
+      "to": "gh:repo:1264910606",
+      "evidence": "Exact source path LaneDatums/LaneCounterSC5N/generator.py; blob SHA verified against current LaeLane tree."
+    },
+    {
+      "from": "epistemic:canonical-number-enumeration",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Canonical Laegna number enumeration; validation=software_behavior."
+    },
+    {
+      "from": "epistemic:laegna-number-symbols",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Laegna symbolic number systems; validation=project_definition."
+    },
+    {
+      "from": "epistemic:octave-selector",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Laegna octave selector; validation=project_definition."
+    },
+    {
+      "from": "epistemic:lane-coordinate-system",
+      "type": "classifies",
+      "evidence": "Workbench domain record: SC5N lane coordinate system; validation=project_definition."
+    },
+    {
+      "from": "epistemic:physical-alphabet",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Laegna physical alphabet and scale associations; validation=project_interpretation."
+    },
+    {
+      "from": "epistemic:scale-model-hypotheses",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Exploratory scale models; validation=hypothesis."
+    },
+    {
+      "from": "epistemic:music-acoustics",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Laegna acoustics and musical systems; validation=mixed_reference."
+    },
+    {
+      "from": "epistemic:symbolic-body-mappings",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Body and contemplative symbolic mappings; validation=philosophical_interpretation."
+    },
+    {
+      "from": "epistemic:sheepcounter-demonstration",
+      "type": "classifies",
+      "evidence": "Workbench domain record: SheepCounter Laegna enumeration example; validation=software_example."
+    },
+    {
+      "from": "epistemic:colour-symbol-lookup",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Colour coding lookup; validation=presentation_metadata."
+    },
+    {
+      "from": "epistemic:shape-symbol-lookup",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Shape coding lookup; validation=presentation_metadata."
+    },
+    {
+      "from": "epistemic:generator-contract",
+      "type": "classifies",
+      "evidence": "Workbench domain record: Canonical generator contract; validation=software_architecture."
+    },
+    {
+      "from": "app:laegos:pythonanywhere",
+      "type": "source_repository",
+      "to": "gh:repo:1271184548",
+      "evidence": "LaeGOS-Widgets README explicitly identifies the PythonAnywhere URL as its deployment.",
+      "confidence": "confirmed_by_repository_readme"
     }
   ]
 }
