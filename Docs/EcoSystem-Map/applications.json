@@ -1,5 +1,5 @@
 {
-  "catalogue_version": "1.0.0",
+  "catalogue_version": "1.1.0",
   "generated_at": "2026-12-06",
   "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
   "limitations": [
@@ -768,6 +768,19 @@
         "gh:repo:1061644702"
       ],
       "deployment_revision": null
+    },
+    {
+      "id": "app:laegos:pythonanywhere",
+      "title": "LaeGOS Calculator OS",
+      "url": "https://laegna.pythonanywhere.com/",
+      "description": "Public deployment URL referenced by the LaeGOS-Widgets source repository README.",
+      "listed_on": "repository_readme",
+      "host_provider": "pythonanywhere.com",
+      "status": "source_linked; runtime not checked",
+      "source_repository_id": "gh:repo:1271184548",
+      "source_mapping_confidence": "confirmed_by_repository_readme",
+      "deployment_revision": null,
+      "continuity": "Keep URL unless evidence confirms move or outage; source repo default branch is master."
     }
   ]
 }
