@@ -1,12 +1,12 @@
 {
-  "catalogue_version": "1.2.0",
+  "catalogue_version": "1.3.0",
   "generated_at": "2026-12-06",
   "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
   "limitations": [
     "94 GitHub repositories returned; inventory is not a deep audit.",
     "Notion entries are selected discovery results, not full workspace export.",
     "Firecrawl mapped/scraped key Neocities pages; apps not all runtime-tested.",
-    "22 of 94 repositories have detailed source-backed profiles; the remaining 72 are inventory records only."
+    "26 of 94 repositories have detailed source-backed profiles; the remaining 68 are inventory records only."
   ],
   "source": {
     "system": "GitHub installed-repository search",
@@ -83,12 +83,13 @@
       "visibility": "public",
       "archived": false,
       "description": null,
-      "group": "other_or_unclassified",
-      "classification_note": "Not individually classified.",
+      "group": "core_math",
+      "classification_note": "Profiled from selected source files; prototype_concept_note. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "88ad36aed5e611503528251266b8e3d528cea6bf",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -433,11 +434,12 @@
       "archived": false,
       "description": "This is the complete backup of my website containing pdf files and links to other pages - it contains all files and folders so that you can make clear what is contained there.",
       "group": "publication",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Profiled from selected source files; historical_website_source_snapshot. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "3ae2d59a527ae442c57399bf1c81c911a242c2d0",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -452,11 +454,12 @@
       "archived": false,
       "description": "This is the export from Notion.so into Obsidian-like filesystem of md files and folders, similar to other repositories here rather than access through Notion.so interface and APIs. This might be simpler for open source users.",
       "group": "publication",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Profiled from selected source files; knowledge_base_export_snapshot. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "e615e4485657b44fcec424988fe071daabca2aaa",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
@@ -549,11 +552,12 @@
       "archived": false,
       "description": "You will learn a strong capability of Artificial Intelligence: it's love of creation of other Artificial Intelligences. It's more than self-reflection.",
       "group": "ai_knowledge",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Profiled from selected source files; ai_development_experiments_and_notes. See repository-profiles.json for scope and evidence limits.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "86cb7dde694fbddfad38428feacfff036f2ccbb2",
+        "tree_sha": null,
         "observed_at": "2026-12-06"
       }
     },
