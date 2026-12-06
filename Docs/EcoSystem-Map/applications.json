@@ -19,7 +19,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1131048996"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:city-mapper",
@@ -29,7 +34,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "blink.new",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:robot-lab",
@@ -39,7 +48,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1159281464"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:symbol-nexus",
@@ -49,7 +63,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "vercel.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:quantum",
@@ -59,7 +77,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1159284044"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:spiritual-code",
@@ -69,7 +92,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:symbiotic",
@@ -79,7 +106,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:quantum-meku",
@@ -89,7 +120,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "meku.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:simplex",
@@ -99,7 +134,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:connecti",
@@ -109,7 +148,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "bolt.host",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:royal",
@@ -119,7 +162,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:minimialize",
@@ -129,7 +176,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "gamma.site",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:spibody",
@@ -139,7 +190,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "gamma.site",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1018027176"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:deep-learning",
@@ -149,7 +205,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "gamma.site",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:963440711"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:yin-yang",
@@ -159,7 +220,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "vercel.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:letters",
@@ -169,7 +234,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1305014551"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:letters-alt",
@@ -179,7 +249,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "youware.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:logecs",
@@ -189,7 +263,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:pure-lane",
@@ -199,7 +277,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "bolt.host",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1264910606"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:infinity",
@@ -209,7 +292,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1250066684"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:core",
@@ -219,7 +307,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:science",
@@ -229,7 +321,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "bolt.host",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:spirit",
@@ -239,7 +335,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "base44.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:spirit-logecs",
@@ -249,7 +349,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "happyseeds.space",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:enemies",
@@ -259,7 +363,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "vercel.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:tens",
@@ -269,7 +377,11 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "catdoes.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:atlas",
@@ -279,7 +391,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "neocities.org",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1282814034"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:home:geosis",
@@ -289,7 +406,12 @@
       "listed_on": "homepage",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "neocities.org",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:home",
+        "gh:repo:1284802290"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:nexus",
@@ -299,7 +421,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "bolt.host",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:seed",
@@ -309,7 +435,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:tapestry",
@@ -319,7 +449,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:resonance",
@@ -329,7 +463,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "emergentagent.com",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:vibe",
@@ -339,7 +477,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "emergentagent.com",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:viching",
@@ -349,7 +491,12 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps",
+        "gh:repo:1413124171"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:staging",
@@ -359,7 +506,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "encr.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:sync",
@@ -369,7 +520,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "buildaispace.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:runes",
@@ -379,7 +534,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "vercel.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:apples:spiral",
@@ -389,7 +548,11 @@
       "listed_on": "apples",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "netlify.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:apps"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:ethereal",
@@ -399,7 +562,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:portal",
@@ -409,7 +576,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "bolt.host",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:archive",
@@ -419,7 +590,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:spibody",
@@ -429,7 +604,12 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe",
+        "gh:repo:1061643383"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:soma",
@@ -439,7 +619,12 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe",
+        "gh:repo:1061644175"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:blink",
@@ -449,7 +634,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "blink.new",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:logecs",
@@ -459,7 +648,12 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe",
+        "gh:repo:1061644403"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:docu",
@@ -469,7 +663,12 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe",
+        "gh:repo:1061644542"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:barbarian",
@@ -479,7 +678,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "bolt.host",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:base44",
@@ -489,7 +692,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "base44.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:hearth",
@@ -499,7 +706,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:figma",
@@ -509,7 +720,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "figma.site",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:mgx",
@@ -519,7 +734,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "mgx.dev",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:blink-ai",
@@ -529,7 +748,11 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "blink.new",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe"
+      ],
+      "deployment_revision": null
     },
     {
       "id": "app:universe:vision",
@@ -539,7 +762,12 @@
       "listed_on": "universe",
       "status": "listed_on_public_site; runtime not individually checked",
       "host_provider": "lovable.app",
-      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
+      "related_ids": [
+        "site:spireason:universe",
+        "gh:repo:1061644702"
+      ],
+      "deployment_revision": null
     }
   ]
 }
