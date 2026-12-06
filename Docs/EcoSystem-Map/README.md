@@ -1,6 +1,6 @@
 # Laegna–SpiReason Ecosystem Map
 
-Version 1.0.0 · 2026-12-06
+Version 1.1.0 · 2026-12-06
 
 This directory extends [../Ecosystem-Map.md](../Ecosystem-Map.md) into a cross-system catalogue linking repositories, Notion pages, publications, website pages, apps and platforms through stable IDs.
 
@@ -16,7 +16,11 @@ This directory extends [../Ecosystem-Map.md](../Ecosystem-Map.md) into a cross-s
 - [applications.json](applications.json): app/prototype URLs listed on public pages.
 - [website-pages.json](website-pages.json): key Neocities pages.
 - [systems.json](systems.json): platform roles and source authority.
-- [relations.json](relations.json): 86 explicit relationship edges connecting records by stable ID.
+- [relations.json](relations.json): explicit relationship graph connecting records by stable ID
+- [repository-profiles.json](repository-profiles.json): detailed profiles for 18 important repositories
+- [technical-sources.json](technical-sources.json): exact 14 datasets and 7 generator files with blob SHA checks
+- [epistemic-map.json](epistemic-map.json): 12 source-backed epistemic classifications
+- [REPOSITORY-GUIDE.md](REPOSITORY-GUIDE.md): human/AI guide to important repository paths
 
 ## Identity and continuity
 Use `id`, not title or URL, as identity. GitHub IDs are `gh:repo:<numeric-id>`; Notion IDs are `notion:page:<page-id>`; catalogue objects use `pub:`, `app:`, `site:`, `sys:`. URLs may move. Preserve old records and link confirmed replacements instead of deleting history.
@@ -25,6 +29,6 @@ Use `id`, not title or URL, as identity. GitHub IDs are `gh:repo:<numeric-id>`; 
 
 GitHub is authoritative for repo contents/code/tests; Notion for authored pages; Notaku is the public presentation; Neocities for public navigation and served files; PDFs for exact reading copies; external apps for current demonstrations only.
 
-Coverage: 94 repositories, 20 selected Notion pages, 5 publications, 53 app links and 12 key website pages. Inventory does not mean every item was deeply inspected or runtime-tested.
+Coverage: 94 repositories, 20 selected Notion pages, 5 publications, 54 app links and 12 key website pages. Inventory does not mean every item was deeply inspected or runtime-tested.
 
 See [../Ecosystem-Audit-2026-12-06.md](../Ecosystem-Audit-2026-12-06.md) and [../Publication-Architecture-and-Roadmap.md](../Publication-Architecture-and-Roadmap.md).
