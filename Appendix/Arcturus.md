@@ -1,3 +1,7 @@
+![Far From Earth](ArcturusGallery/FarFromEarth.jpg)
+
+<br>
+
 ```
 ╔═════════════════════════════════════════════════════════════════════════════╗
 ║                         ARCTURUS — THE COSMIC STAR                          ║
@@ -112,6 +116,10 @@
 
 ---
 
+![Close Up Real Color](ArcturusGallery/CloseUpRealColor.jpg)
+
+<br>
+
 # ARCTURUS
 ## The Star, the Sky and the Human Imagination
 
@@ -134,6 +142,10 @@ Its central proposition is simple: **the physical universe and the human imagina
 The task is not to collapse these dimensions into one explanation, but to understand how they relate.
 
 ---
+
+![Arcturus And Sun](ArcturusGallery/ArcturusAndSun.jpg)
+
+<br>
 
 # Part I — The physical star
 
@@ -241,6 +253,10 @@ The experience is nevertheless meaningful: a distant star gradually appearing as
 Arcturus was not only a bright object. It was a marker in the transition between light and darkness, day and night, one season and another.
 
 ---
+
+![Non Human View](ArcturusGallery/NonHumanView.jpg)
+
+<br>
 
 # Part II — The star in human history
 
@@ -392,6 +408,14 @@ A person may sincerely experience communication, dreams, visions or a strong sen
 The same standard should apply to every alleged extraterrestrial group, whether benevolent, hostile, human-like or radically different from humanity.
 
 ---
+
+![Vibrational Cycle Phase 1](ArcturusGallery/VibrationalCyclePhase1.jpg)
+
+![Vibrational Cycle Phase 2](ArcturusGallery/VibrationalCyclePhase2.jpg)
+
+![Vibrational Cycle Phase 3](ArcturusGallery/VibrationalCyclePhase3.jpg)
+
+<br>
 
 # Part IV — The psychology of the star
 
