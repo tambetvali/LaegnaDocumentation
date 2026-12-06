@@ -1,0 +1,545 @@
+{
+  "catalogue_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
+  "limitations": [
+    "94 GitHub repositories returned; inventory is not a deep audit.",
+    "Notion entries are selected discovery results, not full workspace export.",
+    "Firecrawl mapped/scraped key Neocities pages; apps not all runtime-tested."
+  ],
+  "source": {
+    "system": "Neocities homepage, /apples, /Additional/webpages via Firecrawl"
+  },
+  "records": [
+    {
+      "id": "app:home:mind-sculptor",
+      "title": "Mind Sculptor Engine",
+      "url": "https://mind-sculptor-engine.lovable.app/",
+      "description": "reasoning/creative tool",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:city-mapper",
+      "title": "Laegna-Spireason Content Mapper",
+      "url": "https://laegna-spireason-content-mapper-efbgdrv4.sites.blink.new/",
+      "description": "content mapping prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "blink.new",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:robot-lab",
+      "title": "Robot Lab",
+      "url": "https://exponential-whispers.lovable.app/",
+      "description": "AI-themed prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:symbol-nexus",
+      "title": "Symbol Nexus",
+      "url": "https://v0-laegna-theorems-and-infinities.vercel.app/",
+      "description": "theorem/infinity visualization",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "vercel.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:quantum",
+      "title": "Quantum Lab",
+      "url": "https://nexus-warp.lovable.app/",
+      "description": "quantum-themed prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:spiritual-code",
+      "title": "Laegna spiritual code",
+      "url": "https://laespi-spiritual-code.lovable.app/",
+      "description": "code/philosophy prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:symbiotic",
+      "title": "Laegna Symbiotic Systems",
+      "url": "https://laegna-symbiotic-systems.lovable.app/",
+      "description": "systems prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:quantum-meku",
+      "title": "Laegna Quantum",
+      "url": "https://laegna-quantum.meku.app/",
+      "description": "quantum prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "meku.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:simplex",
+      "title": "Laegna-Spireason Palace / Simplex",
+      "url": "https://laegna-spireason-palace.lovable.app/",
+      "description": "conceptual portal",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:connecti",
+      "title": "Personal Connecti Profile",
+      "url": "https://tambet-v-li-connecti-6u4a.bolt.host/",
+      "description": "profile portal",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "bolt.host",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:royal",
+      "title": "Royal Queen Fantasy Realm",
+      "url": "https://royal-queen-game.lovable.app/",
+      "description": "game prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:minimialize",
+      "title": "Minimialize",
+      "url": "https://laegna-spireason-where-a-z4ayiiu.gamma.site/",
+      "description": "presentation",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "gamma.site",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:spibody",
+      "title": "SpiBody Gamma introduction",
+      "url": "https://spibody-98ubdi0.gamma.site/",
+      "description": "SpiBody introduction",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "gamma.site",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:deep-learning",
+      "title": "Deep Learning AI Basics",
+      "url": "https://deep-learning-ai-basics-3twpigp.gamma.site/",
+      "description": "AI education",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "gamma.site",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:yin-yang",
+      "title": "Yin-Yang Mapping",
+      "url": "https://v0-yin-yang-mapping.vercel.app/",
+      "description": "symbolic mapping",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "vercel.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:letters",
+      "title": "Laegna Symbol Nexus",
+      "url": "https://laegna-symbol-nexus.lovable.app/",
+      "description": "letter learning",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:letters-alt",
+      "title": "Learn Letters",
+      "url": "https://youware.app/project/kbdd6o28z2?enter_from=share&invite_code=BD2Z02PMA3",
+      "description": "letter learning prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "youware.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:logecs",
+      "title": "Logecs Laegna Synthesis",
+      "url": "https://logecs-laegna-synthesis.lovable.app/",
+      "description": "AI-oriented introduction",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:pure-lane",
+      "title": "Pure Lane Geometry",
+      "url": "https://pure-lane-infinity-w-q3n4.bolt.host/",
+      "description": "lane geometry visualization",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "bolt.host",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:infinity",
+      "title": "Infinity to Zero Voyage",
+      "url": "https://pure-lane-voyage.lovable.app/",
+      "description": "infinity/zero exploration",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:core",
+      "title": "Laegna Core Universe",
+      "url": "https://laegna-core-universe.lovable.app/",
+      "description": "ecosystem presentation",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:science",
+      "title": "Laegna Sciences 7LSJ",
+      "url": "https://laegna-sciences-over-7lsj.bolt.host/",
+      "description": "science introductions",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "bolt.host",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:spirit",
+      "title": "Spirit Overview",
+      "url": "https://synaptic-logic-dome.base44.app/",
+      "description": "spiritual reasoning overview",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "base44.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:spirit-logecs",
+      "title": "Spirit Logecs",
+      "url": "https://app-6f7194f187.happyseeds.space/",
+      "description": "spiritual logecs prototype",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "happyseeds.space",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:enemies",
+      "title": "For Enemies",
+      "url": "https://bind-kappa.vercel.app/",
+      "description": "social reasoning experiment",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "vercel.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:tens",
+      "title": "Tens / Logex Life",
+      "url": "https://logex-life.catdoes.app/",
+      "description": "number/logex visualization",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "catdoes.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:atlas",
+      "title": "Laegna Atlas Gallery",
+      "url": "https://spireason.neocities.org/Atlas/",
+      "description": "atlas gallery",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "neocities.org",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:home:geosis",
+      "title": "laGEOsis",
+      "url": "https://spireason.neocities.org/Atlas/laGEOsis/",
+      "description": "geometry/geography",
+      "listed_on": "homepage",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "neocities.org",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:nexus",
+      "title": "Laegna Spireason Nexus",
+      "url": "https://laegna-spireason-amu-8uur.bolt.host/",
+      "description": "interactive exploration",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "bolt.host",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:seed",
+      "title": "Spirit Seed Canvas",
+      "url": "https://spirit-seed-canvas.lovable.app/",
+      "description": "symbolic creativity",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:tapestry",
+      "title": "Tale Tapestry Quest",
+      "url": "https://tale-tapestry-quest.lovable.app/",
+      "description": "narrative micro-adventure",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:resonance",
+      "title": "Resonance Field Generator",
+      "url": "https://laegna-hub.preview.emergentagent.com/",
+      "description": "agent behaviour demo",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "emergentagent.com",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:vibe",
+      "title": "Laegna Vibe Explorer",
+      "url": "https://laegna-vibe.preview.emergentagent.com/",
+      "description": "inspirational game prototype",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "emergentagent.com",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:viching",
+      "title": "Vi Ching Oracle Deck",
+      "url": "https://viking-oracle-flow.lovable.app/",
+      "description": "I Ching-inspired oracle",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:staging",
+      "title": "Laegna Spireason Platform staging",
+      "url": "https://staging-laegna-spireason-platform-wxei.frontend.encr.app/",
+      "description": "staging platform",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "encr.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:sync",
+      "title": "Spirit Sync Hub",
+      "url": "https://spirit-sync-the-practical-philosophy-hub-a91d5db5.buildaispace.app/",
+      "description": "philosophy hub",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "buildaispace.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:runes",
+      "title": "Runescript Study Portal",
+      "url": "https://v0-laegna-spireason-study.vercel.app/",
+      "description": "runes study portal",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "vercel.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:apples:spiral",
+      "title": "Same Spiral Visualizer",
+      "url": "https://same-x5jo4lz9ca7-latest.netlify.app/",
+      "description": "spiral visualizer",
+      "listed_on": "apples",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "netlify.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:ethereal",
+      "title": "Laegna Ethereal Weave",
+      "url": "https://laegna-ethereal-weave.lovable.app/",
+      "description": "ecosystem portal",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:portal",
+      "title": "LaeSpi Portal",
+      "url": "https://laespi-portal-62bw.bolt.host/",
+      "description": "ecosystem portal prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "bolt.host",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:archive",
+      "title": "Tvali Archives Insight",
+      "url": "https://tvali-archives-insight.lovable.app/",
+      "description": "archive explorer",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:spibody",
+      "title": "Laegna SpiBody Path",
+      "url": "https://laegna-spibody-path.lovable.app/",
+      "description": "SpiBody introduction",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:soma",
+      "title": "Soma Material Path",
+      "url": "https://soma-material-path.lovable.app/",
+      "description": "somatic practice pathway",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:blink",
+      "title": "Chakra Society",
+      "url": "https://chakrasociety-qfu86ve8.sites.blink.new/",
+      "description": "community prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "blink.new",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:logecs",
+      "title": "Logecs Pathways Unfold",
+      "url": "https://logecs-pathways-unfold.lovable.app/",
+      "description": "math/theory introduction",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:docu",
+      "title": "Docu Deploy AI",
+      "url": "https://docu-deploy-ai.lovable.app/",
+      "description": "AI documentation deployment",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:barbarian",
+      "title": "Love for Barbarian",
+      "url": "https://love-for-barbarian-p-rhug.bolt.host/",
+      "description": "creative prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "bolt.host",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:base44",
+      "title": "Base44 project",
+      "url": "https://app-4f68d035-8fdb-4087-bb38-54dbdd922692.base44.app/Home",
+      "description": "creative prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "base44.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:hearth",
+      "title": "Hearth Rhyme Lore",
+      "url": "https://hearth-rhyme-lore.lovable.app/",
+      "description": "story/lore prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:figma",
+      "title": "Figma prototype",
+      "url": "https://flute-spend-53519695.figma.site/",
+      "description": "prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "figma.site",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:mgx",
+      "title": "MGX prototype",
+      "url": "https://421697-62de77355b694645876f9cd83db2e151-6-v4.app.mgx.dev/",
+      "description": "prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "mgx.dev",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:blink-ai",
+      "title": "LaegnaAI Integrative Platform",
+      "url": "https://laegnaai-integrative-platform-jwmcih9l.sites.blink.new/",
+      "description": "integrative AI prototype",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "blink.new",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    },
+    {
+      "id": "app:universe:vision",
+      "title": "Laegna Visionary Haven",
+      "url": "https://laegna-visionary-haven.lovable.app/",
+      "description": "symbolic introduction",
+      "listed_on": "universe",
+      "status": "listed_on_public_site; runtime not individually checked",
+      "host_provider": "lovable.app",
+      "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available."
+    }
+  ]
+}
