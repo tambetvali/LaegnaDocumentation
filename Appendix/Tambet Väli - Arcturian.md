@@ -797,8 +797,9 @@ The two can be studied together without confusing their epistemological status.
 
 ## 17. A Voyage to Arcturus — The Other Great Journey
 
-![A Voyage to Arcturus](https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/A_Voyage_to_Arcturus_first_edition.jpg/440px-A_Voyage_to_Arcturus_first_edition.jpg)
+![Cover of the first edition of A Voyage to Arcturus (1920)](https://commons.wikimedia.org/wiki/Special:FilePath/A_Voyage_to_Arcturus_first_edition_cover.jpg?width=440)
 
+*First edition cover, 1920. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Voyage_to_Arcturus_first_edition_cover.jpg).*
 Before Argüelles, another author had already used Arcturus as the destination of an extraordinary philosophical journey.
 
 David Lindsay published *A Voyage to Arcturus* in 1920.
