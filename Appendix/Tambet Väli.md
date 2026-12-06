@@ -1,7 +1,7 @@
 # THE COSMIC, PSYCHOLOGICAL AND MATERIAL PORTRAIT
 ## Tambet Väli — Tartu, Estonia · 4 April 1983
 
-![Tambet Cover](Appendix/Gfx/TambetCover.png)
+![Tambet Cover](Gfx/TambetCover.png)
 
 <br>
 
@@ -11,7 +11,7 @@
 
 # PART I — THE COSMIC IDENTITY
 
-![Tambet Mythological](Appendix/Gfx/TambetMythological.jpg)
+![Tambet Mythological](Gfx/TambetMythological.jpg)
 
 <br>
 
@@ -358,7 +358,7 @@ That distinction actually makes the interpretation more interesting: a symbolic 
 
 # PART II — ARCTURUS AND THE COSMIC ARCHETYPE
 
-![Tambet Cosmical](Appendix/Gfx/TambetCosmical.jpg)
+![Tambet Cosmical](Gfx/TambetCosmical.jpg)
 
 <br>
 
