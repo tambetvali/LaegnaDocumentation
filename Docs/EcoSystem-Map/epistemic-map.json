@@ -1,0 +1,153 @@
+{
+  "catalogue_version": "1.1.0",
+  "generated_at": "2026-12-06",
+  "purpose": "Prevent confusion between project definitions, tested software behavior, mathematical proof, empirical physics and philosophical interpretation.",
+  "classes": [
+    "project_definition",
+    "software_behavior",
+    "software_architecture",
+    "software_example",
+    "presentation_metadata",
+    "mathematical_proof",
+    "conjecture",
+    "hypothesis",
+    "project_interpretation",
+    "philosophical_interpretation",
+    "mixed_reference",
+    "empirical_claim"
+  ],
+  "records": [
+    {
+      "id": "epistemic:canonical-number-enumeration",
+      "slug": "canonical-number-enumeration",
+      "domain": "mathematics",
+      "title": "Canonical Laegna number enumeration",
+      "epistemic_class": "software_behavior",
+      "validation_status": "generator_reproducibility_documented",
+      "dataset_id": "data:dataset:numbers",
+      "generator_id": "data:generator:decoder-python",
+      "summary": "Canonical JSON stores base-4 Laegna/Waveweaver rows for R=1..4 and a minimal base-2 R=0.5 example. This record describes the data contract and reproducible implementation, not a claim that every symbolic interpretation is standard mathematics."
+    },
+    {
+      "id": "epistemic:laegna-number-symbols",
+      "slug": "laegna-number-symbols",
+      "domain": "mathematics",
+      "title": "Laegna symbolic number systems",
+      "epistemic_class": "project_definition",
+      "validation_status": "source_imported_not_independently_proved",
+      "dataset_id": "data:dataset:laegna-rfx",
+      "generator_id": null,
+      "summary": "The Laegna reference data contains alphabet, digit, number-system and operator definitions. These are project-defined conventions and should be evaluated by their explicit rules and internal consistency."
+    },
+    {
+      "id": "epistemic:octave-selector",
+      "slug": "octave-selector",
+      "domain": "mathematics",
+      "title": "Laegna octave selector",
+      "epistemic_class": "project_definition",
+      "validation_status": "source_imported_not_independently_proved",
+      "dataset_id": "data:dataset:octaves",
+      "generator_id": "data:generator:extensions-python",
+      "summary": "The octave dataset stores selector values and associated expression, property and visual representations across chapters. Its semantics are defined by the project and source documentation."
+    },
+    {
+      "id": "epistemic:lane-coordinate-system",
+      "slug": "lane-coordinate-system",
+      "domain": "mathematics",
+      "title": "SC5N lane coordinate system",
+      "epistemic_class": "project_definition",
+      "validation_status": "source_imported_not_independently_proved",
+      "dataset_id": "data:dataset:lanes-local",
+      "generator_id": "data:generator:extensions-python",
+      "summary": "The lane dataset stores four axis families and radius-keyed glyph positions. Local LaeGOS and upstream LaeLane snapshots are distinct datasets and must not be silently merged."
+    },
+    {
+      "id": "epistemic:physical-alphabet",
+      "slug": "physical-alphabet",
+      "domain": "physics",
+      "title": "Laegna physical alphabet and scale associations",
+      "epistemic_class": "project_interpretation",
+      "validation_status": "symbolic_correspondence_not_physical_validation",
+      "dataset_id": "data:dataset:physecs-rfx",
+      "generator_id": null,
+      "summary": "The physecs reference associates Laegna symbols with physical concepts and scale units. The source itself distinguishes standard Planck units from symbolic Laegna mappings; only the former are established physical units."
+    },
+    {
+      "id": "epistemic:scale-model-hypotheses",
+      "slug": "scale-model-hypotheses",
+      "domain": "physics",
+      "title": "Exploratory scale models",
+      "epistemic_class": "hypothesis",
+      "validation_status": "not_independently_validated",
+      "dataset_id": "data:dataset:physecs-rfx",
+      "generator_id": null,
+      "summary": "LaeGOS-Alpha contains physical-scale and rank explorations. Each physical claim requires independent dimensional analysis, derivation and/or empirical comparison; the database import alone does not validate the model."
+    },
+    {
+      "id": "epistemic:music-acoustics",
+      "slug": "music-acoustics",
+      "domain": "music_acoustics",
+      "title": "Laegna acoustics and musical systems",
+      "epistemic_class": "mixed_reference",
+      "validation_status": "source_imported_not_independently_validated",
+      "dataset_id": "data:dataset:lacustics-rfx",
+      "generator_id": null,
+      "summary": "The lacustics reference combines musical durations, octave flow, notes, frequencies and symbolic number representations. Standard music theory and project-specific mappings must remain distinguishable."
+    },
+    {
+      "id": "epistemic:symbolic-body-mappings",
+      "slug": "symbolic-body-mappings",
+      "domain": "philosophy",
+      "title": "Body and contemplative symbolic mappings",
+      "epistemic_class": "philosophical_interpretation",
+      "validation_status": "interpretive_reference_only",
+      "dataset_id": "data:dataset:laebuddhism-rfx",
+      "generator_id": null,
+      "summary": "The laebuddhism reference contains correspondences involving body realms, traditions, cognition and symbolic systems. These are interpretive mappings, not clinical or experimentally established claims."
+    },
+    {
+      "id": "epistemic:sheepcounter-demonstration",
+      "slug": "sheepcounter-demonstration",
+      "domain": "computation",
+      "title": "SheepCounter Laegna enumeration example",
+      "epistemic_class": "software_example",
+      "validation_status": "source_imported_not_executed_in_this_database",
+      "dataset_id": null,
+      "generator_id": "data:generator:sheepcounter-js",
+      "summary": "The SheepCounter JavaScript file demonstrates base-4 frequential and base-2 Octavian enumeration, symbolic displays and position-related structures."
+    },
+    {
+      "id": "epistemic:colour-symbol-lookup",
+      "slug": "colour-symbol-lookup",
+      "domain": "computation",
+      "title": "Colour coding lookup",
+      "epistemic_class": "presentation_metadata",
+      "validation_status": "source_imported",
+      "dataset_id": "data:dataset:colors",
+      "generator_id": null,
+      "summary": "The colour dataset is presentational metadata for symbols, operators and shapes. It is not the authoritative semantic source for number-system behavior."
+    },
+    {
+      "id": "epistemic:shape-symbol-lookup",
+      "slug": "shape-symbol-lookup",
+      "domain": "symbolic_systems",
+      "title": "Shape coding lookup",
+      "epistemic_class": "presentation_metadata",
+      "validation_status": "source_imported",
+      "dataset_id": "data:dataset:shapes",
+      "generator_id": null,
+      "summary": "The shape dataset records project-specific shape and scope correspondences. These are presentational and interpretive metadata."
+    },
+    {
+      "id": "epistemic:generator-contract",
+      "slug": "generator-contract",
+      "domain": "computation",
+      "title": "Canonical generator contract",
+      "epistemic_class": "software_architecture",
+      "validation_status": "documented_by_source_tests",
+      "dataset_id": "data:dataset:numbers",
+      "generator_id": "data:generator:extensions-python",
+      "summary": "The decoder produces canonical base rows; extensions add fields while preserving base columns. The Python generator sources and JavaScript ports are stored alongside the datasets."
+    }
+  ]
+}
