@@ -1,7 +1,7 @@
 {
-  "catalogue_version": "1.1.0",
+  "catalogue_version": "1.2.0",
   "generated_at": "2026-12-06",
-  "selection": "18 repositories with source roles or architectural significance; not the full 94-repository inventory.",
+  "selection": "22 repositories with source roles or architectural significance; not the full 94-repository inventory.",
   "status_semantics": "maturity is a qualitative reading of repository files and README, not a test result. Runtime and CI states are separately stated.",
   "records": [
     {
@@ -876,6 +876,189 @@
       "maturity_notes": "121 tracked files. This is the official user-owned documentation repository. Do not put assistant-private operational records here.",
       "evidence_note": "README blob SHA ecc01602f27beb23ab07ac7e3a3a9fe0e6949ab2.",
       "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:954093212",
+      "name": "LaeArve",
+      "repository_url": "https://github.com/tambetvali/LaeArve",
+      "default_branch": "main",
+      "repository_id": 954093212,
+      "branch_head_commit_sha": "325862e4b1bf54612eaaa0187f127e3d98ad852a",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "readme_blob_sha": "44fbe2dac261cd12d58f7b52fb7ea710a0eda39a",
+      "classification": "mathematical_research_collection",
+      "role": "broad_research_and_source_collection",
+      "confidence": "medium",
+      "summary": "Large, evolving source collection for Laegna mathematics, infinities, programming, AI-oriented study material and historical essays. README2 describes an iterative modular project philosophy and explicitly allows illustrative/non-working examples; treat as a research and navigation hub, not a single verified implementation.",
+      "search_order": [
+        "Start with README.md.",
+        "Start with README2.md.",
+        "Start with README3.md.",
+        "Follow cross-repository links to the named canonical sources; inspect primary files before treating claims as established."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "44fbe2dac261cd12d58f7b52fb7ea710a0eda39a",
+          "url": "https://github.com/tambetvali/LaeArve/blob/325862e4b1bf54612eaaa0187f127e3d98ad852a/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeArve/blob/main/README.md"
+        },
+        {
+          "path": "README2.md",
+          "blob_sha": "344da5a6bf9636a46aae5f12ca1fc615d16c757c",
+          "url": "https://github.com/tambetvali/LaeArve/blob/325862e4b1bf54612eaaa0187f127e3d98ad852a/README2.md",
+          "branch_url": "https://github.com/tambetvali/LaeArve/blob/main/README2.md"
+        },
+        {
+          "path": "README3.md",
+          "blob_sha": "fc84c11dc5676d3d498040f928841cd97575d951",
+          "url": "https://github.com/tambetvali/LaeArve/blob/325862e4b1bf54612eaaa0187f127e3d98ad852a/README3.md",
+          "branch_url": "https://github.com/tambetvali/LaeArve/blob/main/README3.md"
+        }
+      ],
+      "maturity_notes": "GitHub reports repository size 254,775 KB. Root README, project-philosophy README2 and licence README3 were fetched at this commit. No complete tree inventory or code/test execution was performed. README3 states CC BY-NC-SA 4.0, but individual assets and third-party material still require separate licence checks.",
+      "evidence_note": "Inspected selected Markdown files at commit 325862e4b1bf54612eaaa0187f127e3d98ad852a. File blob SHAs recorded above. Repository root tree SHA and complete tracked-file count were not captured; no runtime test or complete repository audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1155233169",
+      "name": "LaeMath",
+      "repository_url": "https://github.com/tambetvali/LaeMath",
+      "default_branch": "main",
+      "repository_id": 1155233169,
+      "branch_head_commit_sha": "284c732d0a0cdfd30e9fde44e1509be0d1d187f6",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "readme_blob_sha": "f992d93611bbcc2999b5a5034f93a4b66f9e70fb",
+      "classification": "mathematical_documentation_and_primitives",
+      "role": "math_vocabulary_and_implementation_bridge",
+      "confidence": "high",
+      "summary": "Mathematical framework and documentation for scale, octave, log–linear–exponential transformations and harmonic projections. Its latest documentation explicitly separates conceptual vocabulary from canonical executable representation and points to LaeGOS-Alpha as the checked implementation/data-contract anchor.",
+      "search_order": [
+        "Start with README.md.",
+        "Start with MathFuncs/Docs/README.md.",
+        "Start with MathFuncs/Docs/CALCULATORS.md.",
+        "Start with MathFuncs/Docs/Canonical-Data-and-Math.md.",
+        "Follow cross-repository links to the named canonical sources; inspect primary files before treating claims as established."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "f992d93611bbcc2999b5a5034f93a4b66f9e70fb",
+          "url": "https://github.com/tambetvali/LaeMath/blob/284c732d0a0cdfd30e9fde44e1509be0d1d187f6/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeMath/blob/main/README.md"
+        },
+        {
+          "path": "MathFuncs/Docs/README.md",
+          "blob_sha": "2c59a85c3bb992d61d23fd879a2f5355fe83f72f",
+          "url": "https://github.com/tambetvali/LaeMath/blob/284c732d0a0cdfd30e9fde44e1509be0d1d187f6/MathFuncs/Docs/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeMath/blob/main/MathFuncs/Docs/README.md"
+        },
+        {
+          "path": "MathFuncs/Docs/CALCULATORS.md",
+          "blob_sha": "9d7ffa4a0982d6ffaacb79fbecb15470bcdb997d",
+          "url": "https://github.com/tambetvali/LaeMath/blob/284c732d0a0cdfd30e9fde44e1509be0d1d187f6/MathFuncs/Docs/CALCULATORS.md",
+          "branch_url": "https://github.com/tambetvali/LaeMath/blob/main/MathFuncs/Docs/CALCULATORS.md"
+        },
+        {
+          "path": "MathFuncs/Docs/Canonical-Data-and-Math.md",
+          "blob_sha": "e6396aaa49decb4295e2f70afab210b8d7287cb4",
+          "url": "https://github.com/tambetvali/LaeMath/blob/284c732d0a0cdfd30e9fde44e1509be0d1d187f6/MathFuncs/Docs/Canonical-Data-and-Math.md",
+          "branch_url": "https://github.com/tambetvali/LaeMath/blob/main/MathFuncs/Docs/Canonical-Data-and-Math.md"
+        }
+      ],
+      "maturity_notes": "The calculator document links to externally hosted demos; it does not establish their source/build provenance. Canonical-Data-and-Math.md explicitly says its role is a navigation guide and that conceptual prose does not automatically become an axiom or theorem. Verify implementation against LaeGOS-Alpha, not by assuming LaeMath's explanatory text is executable.",
+      "evidence_note": "Inspected selected Markdown files at commit 284c732d0a0cdfd30e9fde44e1509be0d1d187f6. File blob SHAs recorded above. Repository root tree SHA and complete tracked-file count were not captured; no runtime test or complete repository audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1129583942",
+      "name": "LaegnaPracticalAI",
+      "repository_url": "https://github.com/tambetvali/LaegnaPracticalAI",
+      "default_branch": "main",
+      "repository_id": 1129583942,
+      "branch_head_commit_sha": "1eaf3824a1a2e9d27fe1a7a02905bfa15bf8b114",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "readme_blob_sha": "11d5de7ba1c0d6e4e7401f4e2347b5f6576bb9f3",
+      "classification": "ai_workflow_education",
+      "role": "document_collection_and_ai_workflow_guide",
+      "confidence": "high",
+      "summary": "Practical educational guide to document collections as seed resources for AI-assisted workflows. README organizes material around document authoring, common chat, chat providers and related workflows; it is a knowledge/workflow guide, not evidence of a complete hosted AI platform.",
+      "search_order": [
+        "Start with README.md.",
+        "Start with Doc/README.md.",
+        "Start with CommonChat/README.md.",
+        "Follow cross-repository links to the named canonical sources; inspect primary files before treating claims as established."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "11d5de7ba1c0d6e4e7401f4e2347b5f6576bb9f3",
+          "url": "https://github.com/tambetvali/LaegnaPracticalAI/blob/1eaf3824a1a2e9d27fe1a7a02905bfa15bf8b114/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPracticalAI/blob/main/README.md"
+        },
+        {
+          "path": "Doc/README.md",
+          "blob_sha": "43006bfa2688495584163c189f5b67b81499aa71",
+          "url": "https://github.com/tambetvali/LaegnaPracticalAI/blob/1eaf3824a1a2e9d27fe1a7a02905bfa15bf8b114/Doc/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPracticalAI/blob/main/Doc/README.md"
+        },
+        {
+          "path": "CommonChat/README.md",
+          "blob_sha": "da606e63cb083a600c24711badab37acf3ad4e07",
+          "url": "https://github.com/tambetvali/LaegnaPracticalAI/blob/1eaf3824a1a2e9d27fe1a7a02905bfa15bf8b114/CommonChat/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPracticalAI/blob/main/CommonChat/README.md"
+        }
+      ],
+      "maturity_notes": "README says many documents were written by Copilot and edited/proofread. Treat them as educational material and author-curated experience; provider capabilities and pricing in the docs may become stale. Runtime and hosted backend were not tested.",
+      "evidence_note": "Inspected selected Markdown files at commit 1eaf3824a1a2e9d27fe1a7a02905bfa15bf8b114. File blob SHAs recorded above. Repository root tree SHA and complete tracked-file count were not captured; no runtime test or complete repository audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1250066684",
+      "name": "SimplyAboutInfinities",
+      "repository_url": "https://github.com/tambetvali/SimplyAboutInfinities",
+      "default_branch": "main",
+      "repository_id": 1250066684,
+      "branch_head_commit_sha": "c95c45a27dd848e527bca36fdc4b88846efe7a3f",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "readme_blob_sha": "8b3c25b34f95656694055eee64aa2ff1c62b74ed",
+      "classification": "conceptual_framework_and_simulation_data",
+      "role": "infinity_model_and_simulation_reference",
+      "confidence": "high",
+      "summary": "Version-2 infinity research collection combining conceptual material, an axiomatic overview of measurement units and discrete infinities, and a SimulationMode folder with symbolic number/animation datasets. It is a theory/reference and simulation-data source; the README does not establish that every proposed mapping is a proved mathematical result or a validated physical model.",
+      "search_order": [
+        "Start with README.md.",
+        "Start with SimplyAboutInfinities/Axiomatic.md.",
+        "Start with SimulationMode/README.md.",
+        "Follow cross-repository links to the named canonical sources; inspect primary files before treating claims as established."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "8b3c25b34f95656694055eee64aa2ff1c62b74ed",
+          "url": "https://github.com/tambetvali/SimplyAboutInfinities/blob/c95c45a27dd848e527bca36fdc4b88846efe7a3f/README.md",
+          "branch_url": "https://github.com/tambetvali/SimplyAboutInfinities/blob/main/README.md"
+        },
+        {
+          "path": "SimplyAboutInfinities/Axiomatic.md",
+          "blob_sha": "95186bb34e115295d277958346bc7be9ab7acc2b",
+          "url": "https://github.com/tambetvali/SimplyAboutInfinities/blob/c95c45a27dd848e527bca36fdc4b88846efe7a3f/SimplyAboutInfinities/Axiomatic.md",
+          "branch_url": "https://github.com/tambetvali/SimplyAboutInfinities/blob/main/SimplyAboutInfinities/Axiomatic.md"
+        },
+        {
+          "path": "SimulationMode/README.md",
+          "blob_sha": "8ed8a30475745440d5afbfd3ca3f4fa16a1ed399",
+          "url": "https://github.com/tambetvali/SimplyAboutInfinities/blob/c95c45a27dd848e527bca36fdc4b88846efe7a3f/SimulationMode/README.md",
+          "branch_url": "https://github.com/tambetvali/SimplyAboutInfinities/blob/main/SimulationMode/README.md"
+        }
+      ],
+      "maturity_notes": "README separates a visionary storyworld, conceptual foundation and goal-reasoning engine; it explicitly says the external story site is a symbolic/narrative projection rather than literal Laegna mathematics. Axiomatic and simulation documents contain project definitions and proposed mappings; classify each mathematical claim individually. Simulation JSON data are not by themselves proof or a running engine.",
+      "evidence_note": "Inspected selected Markdown files at commit c95c45a27dd848e527bca36fdc4b88846efe7a3f. File blob SHAs recorded above. Repository root tree SHA and complete tracked-file count were not captured; no runtime test or complete repository audit is claimed.",
+      "observed_at": "2026-12-06"
     }
   ]
-}
+}\n
