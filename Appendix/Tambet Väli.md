@@ -788,6 +788,8 @@ But as mythological and cultural reference points, they form a coherent symbolic
 
 # PART IV — THE MENTAL SELF
 
+![Tambet Psychological](Gfx/TambetPsychological.jpg)
+
 ## 7. INTP and the development toward ESFJ
 
 You identify your original psychological type as INTP.
