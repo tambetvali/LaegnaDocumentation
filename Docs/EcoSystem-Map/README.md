@@ -16,6 +16,7 @@ This directory extends [../Ecosystem-Map.md](../Ecosystem-Map.md) into a cross-s
 - [applications.json](applications.json): app/prototype URLs listed on public pages.
 - [website-pages.json](website-pages.json): key Neocities pages.
 - [systems.json](systems.json): platform roles and source authority.
+- [relations.json](relations.json): 86 explicit relationship edges connecting records by stable ID.
 
 ## Identity and continuity
 Use `id`, not title or URL, as identity. GitHub IDs are `gh:repo:<numeric-id>`; Notion IDs are `notion:page:<page-id>`; catalogue objects use `pub:`, `app:`, `site:`, `sys:`. URLs may move. Preserve old records and link confirmed replacements instead of deleting history.
