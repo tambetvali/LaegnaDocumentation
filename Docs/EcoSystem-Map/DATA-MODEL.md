@@ -20,6 +20,8 @@ URLs are locators, not identity. Titles are display labels, not keys. Keep IDs i
 GitHub: numeric repo ID, branch, commit and blob SHA. Notion: page ID and page_last_edited_at; fetch time is not a revision. Notaku: public URL and export date. Neocities: page URL and scrape time. PDF: exact file URL, checked page count and build/source commit. App: exact URL, host, linked source/export and runtime test date.
 
 ## Relationships
+The explicit graph is stored in [relations.json](relations.json). Its edges connect stable catalogue IDs and include short evidence notes. An edge records a known or useful association, not necessarily a byte-identical mirror or complete implementation.
+
 Optional relation object: `{ "from": "pub:...", "type": "compiled_from", "to": "notion:...", "evidence": "..." }`. Suggested types: `documents`, `implements`, `generates`, `tests`, `compiled_from`, `published_at`, `mirrors`, `deploys`, `demonstrates`, `supersedes`, `related_to`, `hosted_by`.
 
 ## Update procedure
