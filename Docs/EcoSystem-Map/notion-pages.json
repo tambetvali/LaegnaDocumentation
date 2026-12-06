@@ -1,0 +1,215 @@
+{
+  "catalogue_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
+  "limitations": [
+    "94 GitHub repositories returned; inventory is not a deep audit.",
+    "Notion entries are selected discovery results, not full workspace export.",
+    "Firecrawl mapped/scraped key Neocities pages; apps not all runtime-tested."
+  ],
+  "source": {
+    "system": "Notion connector search/fetch"
+  },
+  "records": [
+    {
+      "id": "notion:page:1a575bfc115480a38129e9a9787ab565",
+      "title": "Laegna",
+      "canonical_url": "https://assorted-canopy-961.notion.site/Laegna-1a575bfc115480a38129e9a9787ab565",
+      "public_url": "https://laegna.notaku.site/",
+      "role": "study-book-root",
+      "fetched_at": "2026-06-23",
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1ad75bfc115480f99312f8a4834456f9",
+      "title": "Laegna Base Alphabet",
+      "canonical_url": "https://app.notion.com/p/1ad75bfc115480f99312f8a4834456f9",
+      "public_url": "https://laegna.notaku.site/laegna-base-alphabet",
+      "role": "study-book-book-2",
+      "fetched_at": "2025-03-13",
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1af75bfc1154808b8192fdc3d082e2f0",
+      "title": "Bridging Discrete and Continuous Systems",
+      "canonical_url": "https://app.notion.com/p/1af75bfc1154808b8192fdc3d082e2f0",
+      "public_url": "https://laegna.notaku.site/laegna-base-alphabet/bridging-discrete-and-continuous-systems:-exploring-numbers-geometry-and-infinity",
+      "role": "study-book-book-3",
+      "fetched_at": "2025-03-07",
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b375bfc115480258fe8f0420236e8cf",
+      "title": "Laegna (introspection)",
+      "canonical_url": "https://app.notion.com/p/1b375bfc115480258fe8f0420236e8cf",
+      "public_url": null,
+      "role": "related",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b475bfc115480f8977dc8ad09db5d23",
+      "title": "Programming in Laegna language",
+      "canonical_url": "https://app.notion.com/p/1b475bfc115480f8977dc8ad09db5d23",
+      "public_url": null,
+      "role": "programming",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b975bfc115480ecbeffe1de6f35b314",
+      "title": "Plans to Train an AI for Combinatorics with Laegna System",
+      "canonical_url": "https://app.notion.com/p/1b975bfc115480ecbeffe1de6f35b314",
+      "public_url": null,
+      "role": "AI research",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b275bfc115480a0ad78ec86acc60adb",
+      "title": "The Landing Page of Laegna",
+      "canonical_url": "https://app.notion.com/p/1b275bfc115480a0ad78ec86acc60adb",
+      "public_url": null,
+      "role": "orientation",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1af75bfc115480c8bb7dd524eb3b43b",
+      "title": "Laegna Comparisons: A Dynamic System of Logic and Value Relationships",
+      "canonical_url": "https://app.notion.com/p/1af75bfc115480c8bb7dd524eb3b43b",
+      "public_url": null,
+      "role": "conceptual",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b475bfc1154803ebdd9c3e675514412",
+      "title": "1. Overview: Theory Builder Bot",
+      "canonical_url": "https://app.notion.com/p/1b475bfc1154803ebdd9c3e675514412",
+      "public_url": null,
+      "role": "AI tooling",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b975bfc11548073b246dd4d3d737fdd",
+      "title": "Laegna Number Generation for an AI",
+      "canonical_url": "https://app.notion.com/p/1b975bfc11548073b246dd4d3d737fdd",
+      "public_url": null,
+      "role": "AI data",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1bb75bfc115480cc86e2df274df0e009",
+      "title": "LPE: Concept for Laegna Programming Environment",
+      "canonical_url": "https://app.notion.com/p/1bb75bfc115480cc86e2df274df0e009",
+      "public_url": null,
+      "role": "programming concept",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b975bfc115480cf87a3f5b47f9b6e74",
+      "title": "Multidimensionality, Symmetries, and Meanings in Laegna Framework",
+      "canonical_url": "https://app.notion.com/p/1b975bfc115480cf87a3f5b47f9b6e74",
+      "public_url": null,
+      "role": "conceptual",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1bb75bfc115480f6a351f98c3bb0d282",
+      "title": "Some numbers",
+      "canonical_url": "https://app.notion.com/p/1bb75bfc115480f6a351f98c3bb0d282",
+      "public_url": null,
+      "role": "data/examples",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1af75bfc115480b4a226c1abfec227e3",
+      "title": "Laegna Comparisons",
+      "canonical_url": "https://app.notion.com/p/1af75bfc115480b4a226c1abfec227e3",
+      "public_url": null,
+      "role": "conceptual",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b975bfc115480bca891fa644e4c55aa",
+      "title": "AI Intro",
+      "canonical_url": "https://app.notion.com/p/1b975bfc115480bca891fa644e4c55aa",
+      "public_url": null,
+      "role": "AI orientation",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b475bfc115480ca9f4cc0b4ceeacd45",
+      "title": "Step-by-Step Guide: Creating a Laegna Mode Bot",
+      "canonical_url": "https://app.notion.com/p/1b475bfc115480ca9f4cc0b4ceeacd45",
+      "public_url": null,
+      "role": "AI tooling",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1a875bfc115480a9982feceeb5ea330e",
+      "title": "Art and Myth of Laegna",
+      "canonical_url": "https://app.notion.com/p/1a875bfc115480a9982feceeb5ea330e",
+      "public_url": null,
+      "role": "art/myth",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1bb75bfc1154805eb9a0f275301be187",
+      "title": "Programming Matters (Laegna Programming Book)",
+      "canonical_url": "https://app.notion.com/p/1bb75bfc1154805eb9a0f275301be187",
+      "public_url": null,
+      "role": "programming",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b475bfc1154804a8887c550b14b436b",
+      "title": "Laegna Assembler",
+      "canonical_url": "https://app.notion.com/p/1b475bfc1154804a8887c550b14b436b",
+      "public_url": null,
+      "role": "programming",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    },
+    {
+      "id": "notion:page:1b975bfc115480e49c5fd4573d71ad3a",
+      "title": "Concepts in the Context of Mathematical and Logics Systems",
+      "canonical_url": "https://app.notion.com/p/1b975bfc115480e49c5fd4573d71ad3a",
+      "public_url": null,
+      "role": "conceptual",
+      "fetched_at": null,
+      "revision_id": null,
+      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+    }
+  ]
+}
