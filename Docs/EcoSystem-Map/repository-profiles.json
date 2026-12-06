@@ -1,7 +1,7 @@
 {
-  "catalogue_version": "1.2.0",
+  "catalogue_version": "1.3.0",
   "generated_at": "2026-12-06",
-  "selection": "22 repositories with source roles or architectural significance; not the full 94-repository inventory.",
+  "selection": "26 repositories with source roles or architectural significance; not the full 94-repository inventory.",
   "status_semantics": "maturity is a qualitative reading of repository files and README, not a test result. Runtime and CI states are separately stated.",
   "records": [
     {
@@ -1058,6 +1058,151 @@
       ],
       "maturity_notes": "README separates a visionary storyworld, conceptual foundation and goal-reasoning engine; it explicitly says the external story site is a symbolic/narrative projection rather than literal Laegna mathematics. Axiomatic and simulation documents contain project definitions and proposed mappings; classify each mathematical claim individually. Simulation JSON data are not by themselves proof or a running engine.",
       "evidence_note": "Inspected selected Markdown files at commit c95c45a27dd848e527bca36fdc4b88846efe7a3f. File blob SHAs recorded above. Repository root tree SHA and complete tracked-file count were not captured; no runtime test or complete repository audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1125879772",
+      "name": "SpireasonWebsite31122025",
+      "repository_url": "https://github.com/tambetvali/SpireasonWebsite31122025",
+      "default_branch": "main",
+      "repository_id": 1125879772,
+      "branch_head_commit_sha": "3ae2d59a527ae442c57399bf1c81c911a242c2d0",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "repository_size_kb": 3069,
+      "readme_blob_sha": "acdb6f92937c6ef4f68be16020611055914a0090",
+      "classification": "historical_website_source_snapshot",
+      "role": "dated_static_website_archive",
+      "confidence": "medium",
+      "summary": "A dated static HTML/PDF/link archive intended to mirror spireason.neocities.org. The root index.html is present and the README describes the repository as the website source, but current deployment parity and whether this remains the editable source for the live site are unverified.",
+      "search_order": [
+        "Start with README.md.",
+        "Start with index.html.",
+        "Follow source links and compare dated exports against their current upstream source."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "acdb6f92937c6ef4f68be16020611055914a0090",
+          "url": "https://github.com/tambetvali/SpireasonWebsite31122025/blob/3ae2d59a527ae442c57399bf1c81c911a242c2d0/README.md",
+          "branch_url": "https://github.com/tambetvali/SpireasonWebsite31122025/blob/main/README.md"
+        },
+        {
+          "path": "index.html",
+          "blob_sha": "1ef20ec97bb800a0893c90a3d4efd7364bd33dd7",
+          "url": "https://github.com/tambetvali/SpireasonWebsite31122025/blob/3ae2d59a527ae442c57399bf1c81c911a242c2d0/index.html",
+          "branch_url": "https://github.com/tambetvali/SpireasonWebsite31122025/blob/main/index.html"
+        }
+      ],
+      "maturity_notes": "Repository name dates the snapshot to 31 December 2025. It is a useful historical source/export and may preserve website structure, but it must not be assumed to match the current Neocities deployment. The live site's current editable source remains an open item. The README says the site is static and needs no build framework.",
+      "evidence_note": "Selected Markdown/HTML files inspected at commit 3ae2d59a527ae442c57399bf1c81c911a242c2d0. File blob SHAs recorded above. Complete root tree SHA and tracked-file count were not captured; no runtime or full-tree audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1125898002",
+      "name": "ObsidianLaegna31122025",
+      "repository_url": "https://github.com/tambetvali/ObsidianLaegna31122025",
+      "default_branch": "main",
+      "repository_id": 1125898002,
+      "branch_head_commit_sha": "e615e4485657b44fcec424988fe071daabca2aaa",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "repository_size_kb": 12113,
+      "readme_blob_sha": "85417762b1194afb610c8eaf7afca0e49ebcdc99",
+      "classification": "knowledge_base_export_snapshot",
+      "role": "notion_to_markdown_portable_export",
+      "confidence": "high",
+      "summary": "A static Markdown/CSV export of the Laegna Notion knowledge base, organized as a folder-based vault for Obsidian, VS Code and other Markdown tools. It complements Notion/Notaku with portable files but is not an automatically synchronized or guaranteed-current source.",
+      "search_order": [
+        "Start with README.md.",
+        "Start with Laegna/README.md.",
+        "Start with Laegna 1a575bfc115480a38129e9a9787ab565.md.",
+        "Follow source links and compare dated exports against their current upstream source."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "85417762b1194afb610c8eaf7afca0e49ebcdc99",
+          "url": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/e615e4485657b44fcec424988fe071daabca2aaa/README.md",
+          "branch_url": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/README.md"
+        },
+        {
+          "path": "Laegna/README.md",
+          "blob_sha": "e487b2657b95d6c19586b0c7e19d9a314ce97d6b",
+          "url": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/e615e4485657b44fcec424988fe071daabca2aaa/Laegna/README.md",
+          "branch_url": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna/README.md"
+        },
+        {
+          "path": "Laegna 1a575bfc115480a38129e9a9787ab565.md",
+          "blob_sha": "6ed25ae056ef8dbd93d169f1da5959f0ddd34940",
+          "url": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/e615e4485657b44fcec424988fe071daabca2aaa/Laegna%201a575bfc115480a38129e9a9787ab565.md",
+          "branch_url": "https://github.com/tambetvali/ObsidianLaegna31122025/blob/main/Laegna%201a575bfc115480a38129e9a9787ab565.md"
+        }
+      ],
+      "maturity_notes": "README explicitly describes a static snapshot exported from Notion. It discusses Markdown/CSV, UUID-bearing filenames, and manual link cleanup. Do not infer parity with current Notion or Notaku; compare page IDs, timestamps and content before treating it as a mirror.",
+      "evidence_note": "Selected Markdown/HTML files inspected at commit e615e4485657b44fcec424988fe071daabca2aaa. File blob SHAs recorded above. Complete root tree SHA and tracked-file count were not captured; no runtime or full-tree audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:967999659",
+      "name": "LaeGNAfantasy123",
+      "repository_url": "https://github.com/tambetvali/LaeGNAfantasy123",
+      "default_branch": "main",
+      "repository_id": 967999659,
+      "branch_head_commit_sha": "88ad36aed5e611503528251266b8e3d528cea6bf",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "repository_size_kb": 8,
+      "readme_blob_sha": "34f282bb75e385deddad7d5de70837238e588664",
+      "classification": "prototype_concept_note",
+      "role": "decimal_fantasy_math_and_study_cards_concept",
+      "confidence": "medium",
+      "summary": "A very small repository whose README describes a deliberately imprecise, decimal-system-based introduction to Laegna numbers and AI training cards. No executable implementation, tests or deployed application were verified in this inspection.",
+      "search_order": [
+        "Start with README.md.",
+        "Follow source links and compare dated exports against their current upstream source."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "34f282bb75e385deddad7d5de70837238e588664",
+          "url": "https://github.com/tambetvali/LaeGNAfantasy123/blob/88ad36aed5e611503528251266b8e3d528cea6bf/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGNAfantasy123/blob/main/README.md"
+        }
+      ],
+      "maturity_notes": "GitHub repository metadata reports a very small repository (8 KB). README describes the intended experience as a 'fantasy' introduction with imprecise results. Common guessed entry files (index.html, index.md, main.py) were not found; this is not a complete tree audit, so no claim is made that README is the only file.",
+      "evidence_note": "Selected Markdown/HTML files inspected at commit 88ad36aed5e611503528251266b8e3d528cea6bf. File blob SHAs recorded above. Complete root tree SHA and tracked-file count were not captured; no runtime or full-tree audit is claimed.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1132655480",
+      "name": "LaegnaAIExperiments",
+      "repository_url": "https://github.com/tambetvali/LaegnaAIExperiments",
+      "default_branch": "main",
+      "repository_id": 1132655480,
+      "branch_head_commit_sha": "86cb7dde694fbddfad38428feacfff036f2ccbb2",
+      "branch_tree_sha": null,
+      "tracked_file_count": null,
+      "repository_size_kb": 2950,
+      "readme_blob_sha": "d75d6adacf60de25fbde5d6b5195b503b56d96a5",
+      "classification": "ai_development_experiments_and_notes",
+      "role": "draft_workflow_and_prototype_appendix",
+      "confidence": "high",
+      "summary": "Draft-level appendix for AI development ideas, Copilot-assisted programming workflows, possible lightweight environments and experiments. README says code and tests may be added but characterizes the material as draft-level; no runnable implementation or test suite was verified here.",
+      "search_order": [
+        "Start with README.md.",
+        "Follow source links and compare dated exports against their current upstream source."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "d75d6adacf60de25fbde5d6b5195b503b56d96a5",
+          "url": "https://github.com/tambetvali/LaegnaAIExperiments/blob/86cb7dde694fbddfad38428feacfff036f2ccbb2/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIExperiments/blob/main/README.md"
+        }
+      ],
+      "maturity_notes": "README describes this repository as a less static companion to LaegnaAITraining and points to a separate LaegnaAITestsCoPilot architecture document. The named webappgenerators.md path was not found at the queried lowercase spelling. Do not treat workflow prose as an implemented AI platform or training service.",
+      "evidence_note": "Selected Markdown/HTML files inspected at commit 86cb7dde694fbddfad38428feacfff036f2ccbb2. File blob SHAs recorded above. Complete root tree SHA and tracked-file count were not captured; no runtime or full-tree audit is claimed.",
       "observed_at": "2026-12-06"
     }
   ]
