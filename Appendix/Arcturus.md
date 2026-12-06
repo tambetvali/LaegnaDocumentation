@@ -1,3 +1,115 @@
+╔═════════════════════════════════════════════════════════════════════════════╗
+║                         ARCTURUS — THE COSMIC STAR                          ║
+║             THE STAR · THE SKY · HUMANITY'S IMAGINATION                     ║
+║                                                                             ║
+║                     ✦  ARCTURUS / ALPHA BOÖTIS  ✦                          ║
+║                  Orange giant · K1.5 III · ~36.7 light-years                ║
+║                     ~7.1 billion years old · ~25 Sun radii                  ║
+║             An ancient Galactic witness — not older than the Galaxy         ║
+║                                                                             ║
+║  ┌─────────────────────────────┐       ┌────────────────────────────────┐   ║
+║  │     1. PHYSICAL UNIVERSE    │       │       2. ANCIENT SKY           │   ║
+║  │                             │       │                                │   ║
+║  │  Stellar evolution          │       │  Greek Arktouros               │   ║
+║  │  Spectroscopy & metallicity │       │  "Bear Guardian / Watcher"     │   ║
+║  │  Galactic archaeology       │       │  Boötes · Ursa Major           │   ║
+║  │  Thick-disc stellar history │       │  The Great Bear & the Plough   │   ║
+║  │  Arcturus moving group      │       │  Hesiod · Homer                │   ║
+║  │  Possible accreted ancestry │       │  Heliacal rising and setting   │   ║
+║  │  Twilight & seasonal cycles │       │  Ancient agricultural calendar │   ║
+║  └──────────────┬──────────────┘       └───────────────┬────────────────┘   ║
+║                 │                                      │                    ║
+║                 └──────────────────┬───────────────────┘                    ║
+║                                    │                                        ║
+║                 3. ARTHUR — ARCTURUS — CELESTIAL KING                       ║
+║                                    │                                        ║
+║          King Arthur · Arthur's Plough · Medieval astronomy                 ║
+║          John Lydgate's Troy Book (1412–1420) · Michael Wild                 ║
+║          Round Table as celestial circle · Pole Star as centre               ║
+║          Merlin · Avalon · Sleeping / Returning King                         ║
+║          Raven · Crow · Wild Hunt · Solar and seasonal symbolism             ║
+║          HISTORICAL ASSOCIATION ≠ PROVEN ETYMOLOGICAL ORIGIN                 ║
+║                                    │                                         ║
+║          ┌─────────────────────────┴─────────────────────────┐               ║
+║          │                                                   │               ║
+║  4. SCIENCE FICTION & LITERATURE                  5. SPIRITUAL COSMOLOGY     ║
+║          │                                                   │               ║
+║  David Lindsay (1920)                             José Argüelles (1996)      ║
+║  A Voyage to Arcturus                            The Arcturus Probe          ║
+║  Maskull · Tormance                              Velatropa 24.4 / Mars       ║
+║  Metaphysics · Identity · Suffering              Atlantis · Elysium          ║
+║  Reality · Consciousness · Morality              Maya · Timeship             ║
+║          │                                       Dreamspell / cosmic time    ║
+║          │                                                   │               ║
+║  Norma Milanovich · Betty Rice                    We, the Arcturians         ║
+║  Cynthia Ploski (1990)                            Channeling literature      ║
+║  Claimed Arcturian communication                  Spiritual teachers         ║
+║          │                                                   │               ║
+║          └─────────────────────────┬─────────────────────────┘               ║
+║                                    │                                         ║
+║                     6. MAYAN TIME & COSMIC MEMORY                            ║
+║                                    │                                         ║
+║          José Argüelles · The Mayan Factor · Dreamspell                      ║
+║          Traditional Maya calendar ≠ modern Dreamspell                       ║
+║          13 Moon · 20 solar seals · 13 galactic tones                        ║
+║          Maya as Navigators of Time in Argüelles' cosmology                  ║
+║          Arcturus Probe connects Maya, Mars and cosmic history               ║
+║                                    │                                         ║
+║                                    ▼                                         ║
+║                       7. THE STARSEED TRADITIONS                             ║
+║                                    │                                         ║
+║     ┌──────────────┬───────────────┼──────────────┬────────────────┐         ║
+║     │              │               │              │                │         ║
+║   ARCTURUS      PLEIADES          LYRA         ANDROMEDA          SIRIUS     ║
+║     │              │               │              │                │         ║
+║  Intelligence   Kinship        Ancestry       Perspective       Guidance     ║
+║  Observation    Creativity     Migration      Diplomacy         Wisdom       ║
+║  Healing        Connection     Origins        Cosmic observer   Ancient      ║
+║  Civilization   Awakening      Vega           Alex Collier      knowledge    ║
+║     │              │               │              │                │         ║
+║     └──────────────┴───────────────┼──────────────┴────────────────┘         ║
+║                                    │                                         ║
+║                     OTHER COSMIC DESTINATIONS                                ║
+║                                    │                                         ║
+║              VEGA · ORION · ZETA RETICULI · M31                              ║
+║              The Prism of Lyra — Lyssa Royal & Keith Priest                  ║
+║              Bringers of the Dawn — Barbara Marciniak                        ║
+║              Andromedan contact narratives — Alex Collier                    ║
+║              Claimed Galactic councils, migrations and alliances             ║
+║              Modern extraterrestrial mythology — not verified astronomy      ║
+║                                    │                                         ║
+║                                    ▼                                         ║
+║                    8. THE PSYCHOLOGY OF THE COSMOS                           ║
+║                                    │                                         ║
+║              Starseed identity · Origin · Belonging                          ║
+║              Archetypes · Symbolic projection · Dreams                       ║
+║              Awe · Transcendence · Collective imagination                    ║
+║              The Returning King · The Bear Guardian                          ║
+║              The Cosmic Teacher · The Distant Observer                       ║
+║              The Navigator · The Ancient Witness                             ║
+║              Shadow: superiority · detachment · escapism                     ║
+║              Integration: wisdom · responsibility · compassion               ║
+║                                    │                                         ║
+║                                    ▼                                         ║
+║                       9. THE HUMAN NAVIGATOR                                 ║
+║                                    │                                         ║
+║               SCIENCE  +  HISTORY  +  MYTH  +  SPIRIT                        ║
+║                                    │                                         ║
+║              Physical observation meets inner experience                     ║
+║              Astronomy meets cultural memory                                 ║
+║              Fiction meets philosophical exploration                         ║
+║              Spiritual identity meets psychological inquiry                  ║
+║              The real star remains distinct from imagined beings             ║
+║                                    │                                         ║
+║                         THE CENTRAL QUESTION                                 ║
+║                                    │                                         ║
+║             HOW DOES HUMANITY FIND ITS PLACE IN THE COSMOS?                  ║
+║                                                                              ║
+║       A REAL STAR · AN ANCIENT SKY · A CELESTIAL KING · A COSMIC DREAM       ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+---
+
 # ARCTURUS
 ## The Star, the Sky and the Human Imagination
 
