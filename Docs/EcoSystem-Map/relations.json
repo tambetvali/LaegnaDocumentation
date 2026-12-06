@@ -1,0 +1,523 @@
+{
+  "catalogue_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "description": "Explicit cross-system relationships between catalogue records. Relationships are evidence-scoped and do not imply byte-identical copies or complete implementation.",
+  "records": [
+    {
+      "from": "site:spireason:books",
+      "type": "indexes",
+      "to": "pub:spireason:first-edition",
+      "evidence": "Firecrawl scrape of the public Books page"
+    },
+    {
+      "from": "site:spireason:books",
+      "type": "indexes",
+      "to": "pub:spireason:studies-prototype",
+      "evidence": "Firecrawl scrape of the public Books page"
+    },
+    {
+      "from": "site:spireason:books",
+      "type": "indexes",
+      "to": "pub:spireason:kybalion-en",
+      "evidence": "Firecrawl scrape of the public Books page"
+    },
+    {
+      "from": "pub:spireason:first-edition",
+      "type": "archived_in",
+      "to": "gh:repo:1323903756",
+      "evidence": "LaegnaPDFSources archive identified in ecosystem audit"
+    },
+    {
+      "from": "pub:spireason:studies-prototype",
+      "type": "compiled_from",
+      "to": "notion:page:1a575bfc115480a38129e9a9787ab565",
+      "evidence": "Public Books page describes three source texts"
+    },
+    {
+      "from": "pub:spireason:studies-prototype",
+      "type": "compiled_from",
+      "to": "notion:page:1ad75bfc115480f99312f8a4834456f9",
+      "evidence": "Public Books page describes three source texts"
+    },
+    {
+      "from": "pub:spireason:studies-prototype",
+      "type": "compiled_from",
+      "to": "notion:page:1af75bfc1154808b8192fdc3d082e2f0",
+      "evidence": "Public Books page describes three source texts"
+    },
+    {
+      "from": "pub:spireason:studies-prototype",
+      "type": "archived_in",
+      "to": "gh:repo:1323903756",
+      "evidence": "LaegnaPDFSources archive identified in ecosystem audit"
+    },
+    {
+      "from": "pub:spireason:kybalion-en",
+      "type": "archived_in",
+      "to": "gh:repo:1323903756",
+      "evidence": "LaegnaPDFSources archive identified in ecosystem audit"
+    },
+    {
+      "from": "notion:page:1a575bfc115480a38129e9a9787ab565",
+      "type": "publicly_presented_at",
+      "to": "sys:notaku",
+      "evidence": "Notaku study-book root"
+    },
+    {
+      "from": "notion:page:1ad75bfc115480f99312f8a4834456f9",
+      "type": "publicly_presented_at",
+      "to": "sys:notaku",
+      "evidence": "Notaku Base Alphabet page"
+    },
+    {
+      "from": "notion:page:1af75bfc1154808b8192fdc3d082e2f0",
+      "type": "publicly_presented_at",
+      "to": "sys:notaku",
+      "evidence": "Notaku Bridging page"
+    },
+    {
+      "from": "gh:repo:1305014551",
+      "type": "documents",
+      "to": "notion:page:1ad75bfc115480f99312f8a4834456f9",
+      "evidence": "Repository purpose and Notion page title align; detailed parity not asserted"
+    },
+    {
+      "from": "gh:repo:1434176214",
+      "type": "implements",
+      "to": "gh:repo:1264910606",
+      "evidence": "LaeGOS-Alpha lane database links to LaeLane"
+    },
+    {
+      "from": "gh:repo:1323903756",
+      "type": "contains_sources_for",
+      "to": "pub:spireason:first-edition",
+      "evidence": "Publication source archive role"
+    },
+    {
+      "from": "gh:repo:1323903756",
+      "type": "contains_sources_for",
+      "to": "pub:spireason:studies-prototype",
+      "evidence": "Publication source archive role"
+    },
+    {
+      "from": "gh:repo:1323903756",
+      "type": "contains_sources_for",
+      "to": "pub:spireason:kybalion-en",
+      "evidence": "Publication source archive role"
+    },
+    {
+      "from": "app:home:mind-sculptor",
+      "type": "has_source_repository",
+      "to": "gh:repo:1131048996",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:robot-lab",
+      "type": "has_source_repository",
+      "to": "gh:repo:1159281464",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:quantum",
+      "type": "has_source_repository",
+      "to": "gh:repo:1159284044",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:spibody",
+      "type": "has_source_repository",
+      "to": "gh:repo:1018027176",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:deep-learning",
+      "type": "has_source_repository",
+      "to": "gh:repo:963440711",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:letters",
+      "type": "has_source_repository",
+      "to": "gh:repo:1305014551",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:pure-lane",
+      "type": "has_source_repository",
+      "to": "gh:repo:1264910606",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:infinity",
+      "type": "has_source_repository",
+      "to": "gh:repo:1250066684",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:atlas",
+      "type": "has_source_repository",
+      "to": "gh:repo:1282814034",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:geosis",
+      "type": "has_source_repository",
+      "to": "gh:repo:1284802290",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:apples:viching",
+      "type": "has_source_repository",
+      "to": "gh:repo:1413124171",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:universe:spibody",
+      "type": "has_source_repository",
+      "to": "gh:repo:1061643383",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:universe:soma",
+      "type": "has_source_repository",
+      "to": "gh:repo:1061644175",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:universe:logecs",
+      "type": "has_source_repository",
+      "to": "gh:repo:1061644403",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:universe:docu",
+      "type": "has_source_repository",
+      "to": "gh:repo:1061644542",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:universe:vision",
+      "type": "has_source_repository",
+      "to": "gh:repo:1061644702",
+      "evidence": "App name/description and repository name align; inspect repo before assuming exact build provenance"
+    },
+    {
+      "from": "app:home:mind-sculptor",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:city-mapper",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:robot-lab",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:symbol-nexus",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:quantum",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:spiritual-code",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:symbiotic",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:quantum-meku",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:simplex",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:connecti",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:royal",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:minimialize",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:spibody",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:deep-learning",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:yin-yang",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:letters",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:letters-alt",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:logecs",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:pure-lane",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:infinity",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:core",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:science",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:spirit",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:spirit-logecs",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:enemies",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:tens",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:atlas",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:home:geosis",
+      "type": "listed_on",
+      "to": "site:spireason:home",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:nexus",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:seed",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:tapestry",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:resonance",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:vibe",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:viching",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:staging",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:sync",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:runes",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:apples:spiral",
+      "type": "listed_on",
+      "to": "site:spireason:apps",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:ethereal",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:portal",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:archive",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:spibody",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:soma",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:blink",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:logecs",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:docu",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:barbarian",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:base44",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:hearth",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:figma",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:mgx",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:blink-ai",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    },
+    {
+      "from": "app:universe:vision",
+      "type": "listed_on",
+      "to": "site:spireason:universe",
+      "evidence": "Firecrawl scrape of source directory"
+    }
+  ]
+}
