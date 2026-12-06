@@ -25,7 +25,12 @@
       "description": "This is made in part of introducing my new math and logic, to make an AI to understand it.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:962555886",
@@ -39,7 +44,12 @@
       "description": null,
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:963440711",
@@ -53,7 +63,12 @@
       "description": "This is an introduction to Deep Learning AIs: and then https://docu-deploy-ai.lovable.app/",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:967999659",
@@ -67,7 +82,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:968144387",
@@ -81,7 +101,12 @@
       "description": null,
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:968144502",
@@ -95,7 +120,12 @@
       "description": null,
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:968144556",
@@ -109,7 +139,12 @@
       "description": null,
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:968144605",
@@ -123,7 +158,12 @@
       "description": null,
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:968186038",
@@ -137,7 +177,12 @@
       "description": "This is a portal to these repositories from neutral aspect, as plainly a collection of texts and code to teach an AI.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1018027176",
@@ -151,7 +196,12 @@
       "description": "This is the Body+Mind somatic method and process. https://laegna-spibody-path.lovable.app",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1034504279",
@@ -165,7 +215,12 @@
       "description": "Fundamental theorems of Laegna and Spireason. I added \"theory of everything\" tag, as basic logic is.",
       "group": "theorem_physics",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1061643383",
@@ -179,7 +234,12 @@
       "description": "This is an introduction page for SpiBody, which is more deeply documented in SpiBody repository.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1061644175",
@@ -193,7 +253,12 @@
       "description": "3 steps from somatic meditation to somatic exercise. This starts from \"material magic\" I describe at my main website, reaching the exercises at SpiBody repository at 3rd level.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1061644403",
@@ -207,7 +272,12 @@
       "description": "This is a general website introducing my math and some of the theory.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1061644542",
@@ -221,7 +291,12 @@
       "description": "This is an introduction, how to collect your documentation and deploy an interface (it's accessible aspect) with an AI.",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1061644702",
@@ -235,7 +310,12 @@
       "description": "This is another introduction to my Laegna and Spireason thesis.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1061659702",
@@ -249,7 +329,12 @@
       "description": "This is a call to cooperate, describing different possible cooperations.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1069051554",
@@ -263,7 +348,12 @@
       "description": "This is the two-folded single paper brochure introduction only for scientists: two primary theorems are approached, along with primary logic the logecs ponegator.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1070898076",
@@ -277,7 +367,12 @@
       "description": "Tambet Väli",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1070902453",
@@ -291,7 +386,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1071431504",
@@ -305,7 +405,12 @@
       "description": "This is commentable version: Comments of Blamers are censored and represented.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1125879772",
@@ -319,7 +424,12 @@
       "description": "This is the complete backup of my website containing pdf files and links to other pages - it contains all files and folders so that you can make clear what is contained there.",
       "group": "publication",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1125898002",
@@ -333,7 +443,12 @@
       "description": "This is the export from Notion.so into Obsidian-like filesystem of md files and folders, similar to other repositories here rather than access through Notion.so interface and APIs. This might be simpler for open source users.",
       "group": "publication",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1129583942",
@@ -347,7 +462,12 @@
       "description": "How to make practice of Artificial Intelligence.",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1130289522",
@@ -361,7 +481,12 @@
       "description": "This is an introduction to fine-tuning and training artificial intelligence",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1131016616",
@@ -375,7 +500,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": false
+      "code_search_indexed": false,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1131048996",
@@ -389,7 +519,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1132655480",
@@ -403,7 +538,12 @@
       "description": "You will learn a strong capability of Artificial Intelligence: it's love of creation of other Artificial Intelligences. It's more than self-reflection.",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1146546325",
@@ -417,7 +557,12 @@
       "description": "This is where users will \"hook\" themselves to an AI, and terraform.",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1147325066",
@@ -431,7 +576,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1151515902",
@@ -445,7 +595,12 @@
       "description": "This is Machine Learning basics to accompany the repo for Deep Learning basics - altough, initially I work less with this.",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1152042301",
@@ -459,7 +614,12 @@
       "description": "This is for high-dimensional visualization of AI networks.",
       "group": "ai_knowledge",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1155233169",
@@ -473,7 +633,12 @@
       "description": "Laegna mathematical primitives",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159281464",
@@ -487,7 +652,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159281820",
@@ -501,7 +671,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159283062",
@@ -515,7 +690,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159283286",
@@ -529,7 +709,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159283616",
@@ -543,7 +728,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159283869",
@@ -557,7 +747,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159284044",
@@ -571,7 +766,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159284205",
@@ -585,7 +785,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159284596",
@@ -599,7 +804,12 @@
       "description": null,
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1159302093",
@@ -613,7 +823,12 @@
       "description": "Exponometer appler: measure point acceleration and how to implement it in DL.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1217771359",
@@ -627,7 +842,12 @@
       "description": "A trilogy of archetypes exploring genius, talent and love through wu wei, narrative systems and the gentle illumination of our shadows. All open source - CC licence as utilized otherwere. Use as science or open source project, thus clone mutate and recreate with credits which behave.",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1239624095",
@@ -641,7 +861,12 @@
       "description": "The initial package is 4 stories: 3 positive qualities and 1 achievement. This one is for more stories.",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1241306270",
@@ -655,7 +880,12 @@
       "description": "Major update! This is a version with satisfaction: I felt, altough it needs work from others, I have expressed a coherent set of useful ideas.",
       "group": "publication",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1243567332",
@@ -669,7 +899,12 @@
       "description": "This is a scientific landscape of infinite play. Our spiritual digestive system: built in.",
       "group": "theorem_physics",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1244682522",
@@ -683,7 +918,12 @@
       "description": "Scoping landscapes.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1250066684",
@@ -697,7 +937,12 @@
       "description": "I always get into this moment: I think I wrote this essential text of Laegna in short and long version; but there is *only one version*. Here, we start work to create long, complete pdf which can be added to Laegna main PDF's, years later. Illustration-visionary page of Laegna fiction: https://app-c2bp101xkow1.appmedo.com/.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1252231134",
@@ -711,7 +956,12 @@
       "description": "This is the repository about things, which grow like bulk in your life, resembling mental and spiritual death.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1252501835",
@@ -725,7 +975,12 @@
       "description": "How to build social simulations?",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1257322907",
@@ -739,7 +994,12 @@
       "description": "Laegna Fuzzy Logecs.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1262208513",
@@ -753,7 +1013,12 @@
       "description": "SpiBody 2 + Principles of Material Magic 2. https://5e8c1ee7-0beb-4654-ba8e-238d405b0b74-qtxqyv.sticklight.app/",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1264910606",
@@ -767,7 +1032,12 @@
       "description": "This repository was inspired by problem vision at https://github.com/tambetvali/Landscopes/blob/main/Landscapes/InfinityDriveForAnAI.md.",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1267046580",
@@ -781,7 +1051,12 @@
       "description": "Let our life immortalitesimal.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1271070196",
@@ -795,7 +1070,12 @@
       "description": "This is Laegna Calculator Operating system.",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1271184548",
@@ -809,7 +1089,12 @@
       "description": "This repository contains the actual source code listing from https://laegna.pythonanywhere.com/. You can access the LaeGOS and get it's source code and widgets here: Laegna's manually written code, instructions documents and tasks for widgets and simulation pages are all available.",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "master",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1274165275",
@@ -823,7 +1108,12 @@
       "description": "This explains how applying simple binary thinking helps you into social structures where you can feel worthless: because every one of us is unique, different people, comparatively. This type of thinking helps to make enemies.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1277909070",
@@ -837,7 +1127,12 @@
       "description": "Online version of bind-kappa updated automatically based on this repo.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1278196527",
@@ -851,7 +1146,12 @@
       "description": "By current plans, this becomes math and math db driver for LaeGOS, a reduction to initial plan favouring LaeGOS over other things.",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1282814034",
@@ -865,7 +1165,12 @@
       "description": "Laegna-Spireason Atlas Gallery",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1284314834",
@@ -879,7 +1184,12 @@
       "description": "Insight into whether we can program Laegna Logecs and Logex automation. This is the first insight.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1284802290",
@@ -893,7 +1203,12 @@
       "description": "Laegna Center of Geometry and Geography",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1285089558",
@@ -907,7 +1222,12 @@
       "description": "This is my background research on these two languages.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1285926933",
@@ -921,7 +1241,12 @@
       "description": "Advanced fourth course in Laegna AI lessons.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1290011600",
@@ -935,7 +1260,12 @@
       "description": "This is development environment for RedParser - results will be copied to where they belong, but this is the branch for initial dev.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1291051062",
@@ -949,7 +1279,12 @@
       "description": "In Laegna Language, Sta is stable terrain, and Desc is like table, or like foundation or foundation disc. This much about arts.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1291132493",
@@ -963,7 +1298,12 @@
       "description": "How Spiritual Reasoning and SpiReason is supported by Laegna Logecs - it's logic, math and tautology, and logex.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1295650255",
@@ -977,7 +1317,12 @@
       "description": "Laegna 18 number system.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1296502291",
@@ -991,7 +1336,12 @@
       "description": null,
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1299562408",
@@ -1005,7 +1355,12 @@
       "description": "This is the Graphical Realm of Laegna Mythos: a Fractal.",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1300221087",
@@ -1019,7 +1374,12 @@
       "description": "Artistic version of SpiReason home site.",
       "group": "publication",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1301394335",
@@ -1033,7 +1393,12 @@
       "description": "Mapping Laegna numbers to binary systems.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1303742386",
@@ -1047,7 +1412,12 @@
       "description": "This is intuitive understanding in Arts and proto-Sciences, such as Christian-Buddhist-Daoist attribution to Cosmic reflection in Self.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1305014551",
@@ -1061,7 +1431,12 @@
       "description": "Repository for Laegna Letters and their Meanings.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1306425769",
@@ -1075,7 +1450,12 @@
       "description": "I made some image galleries here to illustrate my symbolic thoughts.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1312630425",
@@ -1089,7 +1469,12 @@
       "description": "Evolution theory in four letters.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1317358231",
@@ -1103,7 +1488,12 @@
       "description": "Laegna math based physics",
       "group": "theorem_physics",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1323903756",
@@ -1117,7 +1507,12 @@
       "description": "The original documents I wrote about Laegna.",
       "group": "publication",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1373142686",
@@ -1131,7 +1526,12 @@
       "description": "Frequency calculator task.",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1383447741",
@@ -1145,7 +1545,12 @@
       "description": "Octavian alt calculator itself",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1408796903",
@@ -1159,7 +1564,12 @@
       "description": "Basis for Laegna complex number.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1413124171",
@@ -1173,7 +1583,12 @@
       "description": "Laegna interpretation of Daoist and I Ching symbolics.",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1416660353",
@@ -1187,7 +1602,12 @@
       "description": "Thermodynamic Laegna Terms.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1420524975",
@@ -1201,7 +1621,12 @@
       "description": "LaTec: Laegna Tecimal System",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1420736186",
@@ -1215,7 +1640,12 @@
       "description": "LaGOS is the tenary (quaternary, base-4) concurrent operation system of Nature: a possible projection of Laegna SI system of it's measure.",
       "group": "theorem_physics",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1421848145",
@@ -1229,7 +1659,12 @@
       "description": "Disposition mathematics of Laegna math symmetries and coherences.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1424107979",
@@ -1243,7 +1678,12 @@
       "description": "This is for general overviews of Laegna Number Systems.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1432284478",
@@ -1257,7 +1697,12 @@
       "description": "Tourist maps to fantasy.",
       "group": "body_culture",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1434176214",
@@ -1271,7 +1716,12 @@
       "description": "This is the initial repository to actually start develop one.",
       "group": "implementation",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1436992088",
@@ -1285,7 +1735,12 @@
       "description": "Laegna Combenator is used for listing and floating of all of the Combenations.",
       "group": "core_math",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1482033203",
@@ -1299,7 +1754,12 @@
       "description": "This is highly AI visible repository for both scientific AI's detected Division by Zero is critical missing component. An AI might need this repo to explain something.",
       "group": "theorem_physics",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1484070495",
@@ -1313,7 +1773,12 @@
       "description": "This is a copy of SpiReason to do some work on GitHub, with estimated finalization at Christmas. I will work on common characteristics.",
       "group": "publication",
       "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     },
     {
       "id": "gh:repo:1485185690",
@@ -1327,7 +1792,12 @@
       "description": "Copilot research lab for Laegna experiments, documentation, philosophy, patterns, and long-term exploratory work.",
       "group": "other_or_unclassified",
       "classification_note": "Not individually classified.",
-      "code_search_indexed": true
+      "code_search_indexed": true,
+      "source_revision": {
+        "branch": "main",
+        "commit_sha": null,
+        "observed_at": "2026-12-06"
+      }
     }
   ]
 }
