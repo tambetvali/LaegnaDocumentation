@@ -1,5 +1,5 @@
 {
-  "catalogue_version": "1.0.0",
+  "catalogue_version": "1.1.0",
   "generated_at": "2026-12-06",
   "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
   "limitations": [
@@ -66,7 +66,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "87c255711b007b609d31904186c717cea88810fc",
+        "tree_sha": "c486684c1fb772b3bad57672f6c87531f2a019ff",
         "observed_at": "2026-12-06"
       }
     },
@@ -104,7 +105,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "4eda5f4d60cc519c8b3716c7b1b82b4e3bb752f5",
+        "tree_sha": "8eccdee6e5980b62965e752c0bd446e365cafd1a",
         "observed_at": "2026-12-06"
       }
     },
@@ -123,7 +125,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "db8b4b3d589202951ab72912f438a66f5ba957e1",
+        "tree_sha": "cb350f96e7f536e26106f856e1f25f680eb4026e",
         "observed_at": "2026-12-06"
       }
     },
@@ -142,7 +145,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "365a2a0ad9256f1f4518384a92005f7c8de6d346",
+        "tree_sha": "484efd9b70ffab423d69407032b5eba2b64755e1",
         "observed_at": "2026-12-06"
       }
     },
@@ -161,7 +165,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "7ba33858fb489a8713d8e756f3a620504b8c4d1a",
+        "tree_sha": "c7f35f76a54cc3392d05f86109bdc6dfccbfb75b",
         "observed_at": "2026-12-06"
       }
     },
@@ -180,7 +185,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "82818cfd45b1e1a19e93752ab2fc687e443043dd",
+        "tree_sha": "6a2ae5bf3b3526606576a4e610284e2b5dc04a65",
         "observed_at": "2026-12-06"
       }
     },
@@ -200,6 +206,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "84dce0fddda238a7be52f2c0e292baa477e9c895",
+        "tree_sha": "6c81fbb6865dda7d90749da9b6aec33629f93bac",
         "observed_at": "2026-12-06"
       }
     },
@@ -219,6 +226,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56",
+        "tree_sha": "13a0669bf183d4958a6cb8fd2eaded4143a528fa",
         "observed_at": "2026-12-06"
       }
     },
@@ -485,6 +493,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "3255784724a6c306020ff2d695cbb2bd5b49da02",
+        "tree_sha": "b71909391b65615a5583f17b257b1e491358fbb9",
         "observed_at": "2026-12-06"
       }
     },
@@ -1036,6 +1045,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "23ec515a051ee64557b33961c30ca65c13b357ef",
+        "tree_sha": "5f6a905d24119d33816ecd9eff9d9051197cdba9",
         "observed_at": "2026-12-06"
       }
     },
@@ -1073,7 +1083,8 @@
       "code_search_indexed": true,
       "source_revision": {
         "branch": "main",
-        "commit_sha": null,
+        "commit_sha": "f59c7250dc03e951c5d9b4b7b416ec843ffe2532",
+        "tree_sha": "ae662c70242d2f1c431182f8d582a5257b13f56a",
         "observed_at": "2026-12-06"
       }
     },
@@ -1088,11 +1099,12 @@
       "archived": false,
       "description": "This repository contains the actual source code listing from https://laegna.pythonanywhere.com/. You can access the LaeGOS and get it's source code and widgets here: Laegna's manually written code, instructions documents and tasks for widgets and simulation pages are all available.",
       "group": "implementation",
-      "classification_note": "Broad grouping; inspect README/source before asserting maturity.",
+      "classification_note": "Detailed profile in repository-profiles.json; default branch master; early source-code repository.",
       "code_search_indexed": true,
       "source_revision": {
         "branch": "master",
-        "commit_sha": null,
+        "commit_sha": "debc870a5488f3a8493f6832efe30d2d48f09faf",
+        "tree_sha": "746242d258d1601170ce3e633f6d7736dbee2150",
         "observed_at": "2026-12-06"
       }
     },
@@ -1435,6 +1447,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "c55c6d16824baf0c73223815e70e5848b3aa18e9",
+        "tree_sha": "1afb58fcad2b41e8ca91cab0694c9a8d4d8f4ee4",
         "observed_at": "2026-12-06"
       }
     },
@@ -1492,6 +1505,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "4f8e093d3badbc3c19bf9b429ca412ce215f029d",
+        "tree_sha": "30a9e71b3aa6fbe4b8ec0fd385c750dc410fed44",
         "observed_at": "2026-12-06"
       }
     },
@@ -1511,6 +1525,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "875ea802f5d5b90d35572c57e0f615f57743a198",
+        "tree_sha": "cd91115fd1d202a6beac3f593f769910a40af579",
         "observed_at": "2026-12-06"
       }
     },
@@ -1644,6 +1659,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "da63813922b1dfcc84b1aa65b7276fe72e7b4836",
+        "tree_sha": "2e4413cda4d5f71e9e885f8504f10a2fca128425",
         "observed_at": "2026-12-06"
       }
     },
@@ -1682,6 +1698,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "0bf91554d288e728b663d749c1d7e24e5e4a6f06",
+        "tree_sha": "09844b8ebab6dd80f20273ece99c4dd480e545d1",
         "observed_at": "2026-12-06"
       }
     },
@@ -1720,6 +1737,7 @@
       "source_revision": {
         "branch": "main",
         "commit_sha": "90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea",
+        "tree_sha": "652b443ee9474019a3419c3ce52168bef67785a0",
         "observed_at": "2026-12-06"
       }
     },
