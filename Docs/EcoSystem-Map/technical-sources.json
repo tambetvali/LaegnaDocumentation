@@ -25,7 +25,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/numbers.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/numbers.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/numbers.json",
       "git_blob_sha": "88b913ee153c1c5225b430e7021888bda1355273",
       "current_tree_blob_sha": "88b913ee153c1c5225b430e7021888bda1355273",
       "verified": true,
@@ -35,7 +35,8 @@
       "parse_status": "valid",
       "canonical": true,
       "generator_id": "data:generator:decoder-python",
-      "notes": "Canonical base-4 Laegna/Waveweaver rows, R=1..4."
+      "notes": "Canonical base-4 Laegna/Waveweaver rows, R=1..4.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/numbers.json"
     },
     {
       "id": "data:dataset:numbers-bin",
@@ -44,7 +45,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/numbers.bin.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/numbers.bin.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/numbers.bin.json",
       "git_blob_sha": "6500f92e1e28b78c77b8d840ed69568e37587010",
       "current_tree_blob_sha": "6500f92e1e28b78c77b8d840ed69568e37587010",
       "verified": true,
@@ -54,7 +55,8 @@
       "parse_status": "valid",
       "canonical": true,
       "generator_id": "data:generator:decoder-python",
-      "notes": "Minimal binary example, R=0.5 and base 2."
+      "notes": "Minimal binary example, R=0.5 and base 2.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/numbers.bin.json"
     },
     {
       "id": "data:dataset:complete",
@@ -63,7 +65,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/complete.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/complete.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/complete.json",
       "git_blob_sha": "3c65d98a9869aa2ca0595791b8b02742136698cf",
       "current_tree_blob_sha": "3c65d98a9869aa2ca0595791b8b02742136698cf",
       "verified": true,
@@ -73,7 +75,8 @@
       "parse_status": "valid",
       "canonical": true,
       "generator_id": "data:generator:extensions-python",
-      "notes": "Extended number database; base rows plus bounds, float and octave fields."
+      "notes": "Extended number database; base rows plus bounds, float and octave fields.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/complete.json"
     },
     {
       "id": "data:dataset:lanes-local",
@@ -82,7 +85,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/lanes.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/lanes.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/lanes.json",
       "git_blob_sha": "963872919cd089219485c0894271f629e0e97200",
       "current_tree_blob_sha": "963872919cd089219485c0894271f629e0e97200",
       "verified": true,
@@ -92,7 +95,8 @@
       "parse_status": "valid",
       "canonical": true,
       "generator_id": "data:generator:extensions-python",
-      "notes": "Local, smaller SC5N lane copy; do not overwrite with upstream LaeLane data."
+      "notes": "Local, smaller SC5N lane copy; do not overwrite with upstream LaeLane data.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/lanes.json"
     },
     {
       "id": "data:dataset:octaves",
@@ -101,7 +105,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/octaves.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/octaves.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/octaves.json",
       "git_blob_sha": "17e3df216160c587901b4d84fa1e6dcd789920a3",
       "current_tree_blob_sha": "17e3df216160c587901b4d84fa1e6dcd789920a3",
       "verified": true,
@@ -111,7 +115,8 @@
       "parse_status": "valid",
       "canonical": true,
       "generator_id": "data:generator:extensions-python",
-      "notes": "Octave selector dataset for Laegna Z/X/Y representations."
+      "notes": "Octave selector dataset for Laegna Z/X/Y representations.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/octaves.json"
     },
     {
       "id": "data:dataset:animation",
@@ -120,7 +125,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/animation.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/animation.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/animation.json",
       "git_blob_sha": "8068c8304c3349cd292d40be039a332f9ddcfd0c",
       "current_tree_blob_sha": "8068c8304c3349cd292d40be039a332f9ddcfd0c",
       "verified": true,
@@ -130,7 +135,8 @@
       "parse_status": "valid",
       "canonical": true,
       "generator_id": "data:generator:extensions-python",
-      "notes": "Animation chapters derived from number records and extensions."
+      "notes": "Animation chapters derived from number records and extensions.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/animation.json"
     },
     {
       "id": "data:dataset:laegna-rfx",
@@ -139,7 +145,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataRfx/laegna.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/laegna.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataRfx/laegna.json",
       "git_blob_sha": "17b824ff39cdcb06eabce0e7d1e0cefda862835b",
       "current_tree_blob_sha": "17b824ff39cdcb06eabce0e7d1e0cefda862835b",
       "verified": true,
@@ -149,7 +155,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": null,
-      "notes": "Hand-authored alphabet, I Ching, logic variants, number systems and operators."
+      "notes": "Hand-authored alphabet, I Ching, logic variants, number systems and operators.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/laegna.json"
     },
     {
       "id": "data:dataset:lacustics-rfx",
@@ -158,7 +165,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataRfx/lacustics.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/lacustics.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataRfx/lacustics.json",
       "git_blob_sha": "d87daf33648d0676ae15e72621260e2dac824a62",
       "current_tree_blob_sha": "d87daf33648d0676ae15e72621260e2dac824a62",
       "verified": true,
@@ -168,7 +175,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": null,
-      "notes": "Hand-authored acoustics/music reference: durations, octaves, notes and frequencies."
+      "notes": "Hand-authored acoustics/music reference: durations, octaves, notes and frequencies.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/lacustics.json"
     },
     {
       "id": "data:dataset:laebuddhism-rfx",
@@ -177,7 +185,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataRfx/laebuddhism.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/laebuddhism.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataRfx/laebuddhism.json",
       "git_blob_sha": "5223fcdebf2b4def1f1719e1d74118b81d58cc10",
       "current_tree_blob_sha": "5223fcdebf2b4def1f1719e1d74118b81d58cc10",
       "verified": true,
@@ -187,7 +195,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": null,
-      "notes": "Interpretive Buddhist/Daoist/Viking and body mappings; not empirical evidence."
+      "notes": "Interpretive Buddhist/Daoist/Viking and body mappings; not empirical evidence.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/laebuddhism.json"
     },
     {
       "id": "data:dataset:physecs-rfx",
@@ -196,7 +205,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataRfx/physecs.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/physecs.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataRfx/physecs.json",
       "git_blob_sha": "95cbd21d1ebf6d8384da0c048dab452144b045bd",
       "current_tree_blob_sha": "95cbd21d1ebf6d8384da0c048dab452144b045bd",
       "verified": true,
@@ -206,7 +215,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": null,
-      "notes": "Physical alphabet/scale reference; symbolic correspondences are not physical validation."
+      "notes": "Physical alphabet/scale reference; symbolic correspondences are not physical validation.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/physecs.json"
     },
     {
       "id": "data:dataset:colors",
@@ -215,7 +225,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/ColorCoding/colors.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/ColorCoding/colors.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/ColorCoding/colors.json",
       "git_blob_sha": "4e6d07b3733fab58cb840220813b409b1ae72cff",
       "current_tree_blob_sha": "4e6d07b3733fab58cb840220813b409b1ae72cff",
       "verified": true,
@@ -225,7 +235,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": null,
-      "notes": "Presentational colour/operator mapping, not semantic authority."
+      "notes": "Presentational colour/operator mapping, not semantic authority.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/ColorCoding/colors.json"
     },
     {
       "id": "data:dataset:shapes",
@@ -234,7 +245,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/ColorCoding/shapes.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/ColorCoding/shapes.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/ColorCoding/shapes.json",
       "git_blob_sha": "f60dcec4cecdd36f709a2d31292f47a01eb10c41",
       "current_tree_blob_sha": "f60dcec4cecdd36f709a2d31292f47a01eb10c41",
       "verified": true,
@@ -244,7 +255,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": null,
-      "notes": "Presentational shape/scope mapping."
+      "notes": "Presentational shape/scope mapping.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/ColorCoding/shapes.json"
     },
     {
       "id": "data:dataset:lanes-upstream",
@@ -253,7 +265,7 @@
       "repository": "LaeLane",
       "branch": "main",
       "path": "CanvasMode/lanedatabase/lanes.json",
-      "source_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/lanes.json",
+      "source_url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/CanvasMode/lanedatabase/lanes.json",
       "git_blob_sha": "49c29b0b0fc78db7ea564ee6353e798387e278e7",
       "current_tree_blob_sha": "49c29b0b0fc78db7ea564ee6353e798387e278e7",
       "verified": true,
@@ -263,7 +275,8 @@
       "parse_status": "valid",
       "canonical": false,
       "generator_id": "data:generator:lane-generator",
-      "notes": "Larger upstream SC5N lane snapshot; distinct source role from local LaeGOS copy."
+      "notes": "Larger upstream SC5N lane snapshot; distinct source role from local LaeGOS copy.",
+      "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/lanes.json"
     },
     {
       "id": "data:dataset:laegna-draft-rfx",
@@ -272,7 +285,7 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataRfx/draft.json",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/draft.json",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataRfx/draft.json",
       "git_blob_sha": "7887dd68e3be7168fa78e199c27d005fd2ecf181",
       "current_tree_blob_sha": "7887dd68e3be7168fa78e199c27d005fd2ecf181",
       "verified": true,
@@ -282,7 +295,8 @@
       "parse_status": "relaxed_json",
       "canonical": false,
       "generator_id": null,
-      "notes": "Intentional author comment line means not strict JSON; preserve raw text, never silently normalize."
+      "notes": "Intentional author comment line means not strict JSON; preserve raw text, never silently normalize.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataRfx/draft.json"
     }
   ],
   "generators": [
@@ -293,14 +307,15 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/decoder.py",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/decoder.py",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/decoder.py",
       "git_blob_sha": "662ba541fb125d458f935aab7a1b424ae7b4fb41",
       "current_tree_blob_sha": "662ba541fb125d458f935aab7a1b424ae7b4fb41",
       "verified": true,
       "tree_reported_size_bytes": 22452,
       "language": "python",
       "role": "canonical-generator",
-      "notes": "Defines canonical base number rows; preserve contract."
+      "notes": "Defines canonical base number rows; preserve contract.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/decoder.py"
     },
     {
       "id": "data:generator:extensions-python",
@@ -309,14 +324,15 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/extensions.py",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/extensions.py",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/extensions.py",
       "git_blob_sha": "d03ebbedf0823fdd70021ad1c1878a6116094963",
       "current_tree_blob_sha": "d03ebbedf0823fdd70021ad1c1878a6116094963",
       "verified": true,
       "tree_reported_size_bytes": 27585,
       "language": "python",
       "role": "canonical-generator",
-      "notes": "Adds complete, lane, octave and animation fields while preserving base rows."
+      "notes": "Adds complete, lane, octave and animation fields while preserving base rows.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/extensions.py"
     },
     {
       "id": "data:generator:sheepcounter-js",
@@ -325,14 +341,15 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/Examples/sheepcounter.js",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/sheepcounter.js",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/Examples/sheepcounter.js",
       "git_blob_sha": "23407f2a6da14d3c4f29b68082eb6f5c17412f61",
       "current_tree_blob_sha": "23407f2a6da14d3c4f29b68082eb6f5c17412f61",
       "verified": true,
       "tree_reported_size_bytes": 26507,
       "language": "javascript",
       "role": "example-generator",
-      "notes": "Executable example for base-4 frequential and base-2 Octavian enumeration."
+      "notes": "Executable example for base-4 frequential and base-2 Octavian enumeration.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/Examples/sheepcounter.js"
     },
     {
       "id": "data:generator:datafiles-js",
@@ -341,14 +358,15 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataServer/src/datafiles.js",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/src/datafiles.js",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataServer/src/datafiles.js",
       "git_blob_sha": "d722aa83c1f3d7c12aa3211062431091a6b4f51c",
       "current_tree_blob_sha": "d722aa83c1f3d7c12aa3211062431091a6b4f51c",
       "verified": true,
       "tree_reported_size_bytes": 6467,
       "language": "javascript",
       "role": "inventory-generator",
-      "notes": "DataServer inventories and validates JSON files."
+      "notes": "DataServer inventories and validates JSON files.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/src/datafiles.js"
     },
     {
       "id": "data:generator:databases-js",
@@ -357,14 +375,15 @@
       "repository": "LaeGOS-Alpha",
       "branch": "main",
       "path": "LaeGOS-Skydrive/DataServer/src/databases.js",
-      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/src/databases.js",
+      "source_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataServer/src/databases.js",
       "git_blob_sha": "7362429c95f42ebc1cd46067d2ad959e5765bb03",
       "current_tree_blob_sha": "7362429c95f42ebc1cd46067d2ad959e5765bb03",
       "verified": true,
       "tree_reported_size_bytes": 5600,
       "language": "javascript",
       "role": "data-loader",
-      "notes": "DataServer canonical database registry and loader."
+      "notes": "DataServer canonical database registry and loader.",
+      "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/src/databases.js"
     },
     {
       "id": "data:generator:lane-generator",
@@ -373,14 +392,15 @@
       "repository": "LaeLane",
       "branch": "main",
       "path": "CanvasMode/generator.py",
-      "source_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/generator.py",
+      "source_url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/CanvasMode/generator.py",
       "git_blob_sha": "9e1cac94b9954b425a90087b991bb55fcbb71cd4",
       "current_tree_blob_sha": "9e1cac94b9954b425a90087b991bb55fcbb71cd4",
       "verified": true,
       "tree_reported_size_bytes": 3916,
       "language": "python",
       "role": "canonical-generator",
-      "notes": "Upstream LaeLane generator for radii and lane geometry."
+      "notes": "Upstream LaeLane generator for radii and lane geometry.",
+      "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/generator.py"
     },
     {
       "id": "data:generator:lane-sc5n-generator",
@@ -389,14 +409,15 @@
       "repository": "LaeLane",
       "branch": "main",
       "path": "LaneDatums/LaneCounterSC5N/generator.py",
-      "source_url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/LaneCounterSC5N/generator.py",
+      "source_url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/LaneDatums/LaneCounterSC5N/generator.py",
       "git_blob_sha": "891353810fdfd412c0c8e5649d0a62fd0908fb08",
       "current_tree_blob_sha": "891353810fdfd412c0c8e5649d0a62fd0908fb08",
       "verified": true,
       "tree_reported_size_bytes": 1102,
       "language": "python",
       "role": "canonical-generator",
-      "notes": "SC5N lane/canvas generator. Emits gosdb, gosdb-small and gosdb-mini outputs."
+      "notes": "SC5N lane/canvas generator. Emits gosdb, gosdb-small and gosdb-mini outputs.",
+      "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/LaneCounterSC5N/generator.py"
     }
   ]
 }
