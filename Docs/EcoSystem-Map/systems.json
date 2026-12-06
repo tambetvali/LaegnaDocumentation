@@ -1,0 +1,69 @@
+{
+  "catalogue_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "purpose": "Machine-readable cross-system catalogue for AI and human navigation.",
+  "identity_policy": "IDs are stable catalogue identities; URLs and titles are mutable locators/display names.",
+  "limitations": [
+    "94 GitHub repositories returned; inventory is not a deep audit of every repository.",
+    "Notion entries are a selected discovery set, not a complete workspace export.",
+    "Firecrawl mapped and scraped key Neocities pages; external applications were not all runtime-tested."
+  ],
+  "records": [
+    {
+      "id": "sys:github",
+      "name": "GitHub",
+      "url": "https://github.com/tambetvali/",
+      "role": "versioned code, tests, technical docs, data and publication sources",
+      "authority": "primary for repository contents/history"
+    },
+    {
+      "id": "sys:notion",
+      "name": "Notion",
+      "url": "https://assorted-canopy-961.notion.site/Laegna-1a575bfc115480a38129e9a9787ab565",
+      "role": "authored knowledge pages and nested study hierarchy",
+      "authority": "editable source for authored pages"
+    },
+    {
+      "id": "sys:notaku",
+      "name": "Notaku",
+      "url": "https://laegna.notaku.site/",
+      "role": "public presentation of selected Notion study pages",
+      "authority": "reader-facing projection; compare against Notion/export"
+    },
+    {
+      "id": "sys:neocities",
+      "name": "SpiReason Neocities",
+      "url": "https://spireason.neocities.org/",
+      "role": "public gateway, articles, applets, publications and outbound links",
+      "authority": "current public presentation and served downloads"
+    },
+    {
+      "id": "sys:pdfsources",
+      "name": "LaegnaPDFSources",
+      "url": "https://github.com/tambetvali/LaegnaPDFSources",
+      "role": "publication sources, exports and dated snapshots",
+      "authority": "build and historical provenance; not automatically latest"
+    },
+    {
+      "id": "sys:huggingface",
+      "name": "Hugging Face dataset",
+      "url": "https://huggingface.co/datasets/tvaeli/LaegnaSpi",
+      "role": "dataset and downloadable archive",
+      "authority": "verify dataset revision/card"
+    },
+    {
+      "id": "sys:drive",
+      "name": "Google Drive media archive",
+      "url": "https://drive.google.com/drive/folders/1j6a3WM0oaCTtg4nq4iX1_GUwtNgVGU2z",
+      "role": "AI video experiments and media archive",
+      "authority": "supplementary media"
+    },
+    {
+      "id": "sys:youtube",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@TambetV%C3%A4li",
+      "role": "video and media context",
+      "authority": "supplementary media"
+    }
+  ]
+}
