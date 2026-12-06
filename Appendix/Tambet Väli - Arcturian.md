@@ -417,6 +417,7 @@ It is the journey from individual knowledge toward a wider understanding of exis
 
 ---
 
+![Tambet Arcturian Dance](Gfx/TambetArcturianDance.jpg)
 
 ---
 
