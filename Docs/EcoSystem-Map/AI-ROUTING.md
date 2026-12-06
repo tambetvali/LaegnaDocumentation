@@ -62,3 +62,26 @@ Keep each listed URL unless evidence confirms a move or outage. Do not infer fai
 
 ## Epistemic discipline
 Distinguish project convention, data fact, implemented behavior (tested/reproducible), mathematical result (proof), hypothesis/model, analogy/interpretation and empirical physical claim (operational definitions, units, measurements, comparison with established models). A glyph may have different meanings in different systems; name the representation and edition.
+
+
+## File-level source maps (catalogue v1.1)
+
+Use [repository-profiles.json](repository-profiles.json) for the role, branch head, tree SHA, file count, reading order and caveats of 18 important repositories. Use [technical-sources.json](technical-sources.json) for the exact 14 dataset files and 7 generator files, including blob SHAs verified against the current branch trees. Use [epistemic-map.json](epistemic-map.json) before making a claim about whether something is a definition, tested software behavior, proof, hypothesis, empirical science or interpretation. The narrative [REPOSITORY-GUIDE.md](REPOSITORY-GUIDE.md) explains the important source distinctions.
+
+### Most reliable technical route
+1. `LaeGOS-Alpha/README.md`
+2. `LaeGOS-Skydrive/DataCore/README.md`
+3. `AIExtensionGuide.md` — frozen decoder / additive extensions.
+4. `NumberSpace.md` and `NumberDatabase.md`.
+5. `DecoderReference.md` and `ExtensionsReference.md`.
+6. Exact JSON and generator paths in technical-sources.json.
+7. `DataServer/README.md` and test files for verification policy.
+
+### Lane route
+Compare `LaeGOS-Alpha/.../Examples/lanes.json` with `LaeLane/CanvasMode/lanedatabase/lanes.json`. These are different source snapshots and should remain distinct. The SC5N generator under `LaeLane/LaneDatums/LaneCounterSC5N/` emits another output family; do not assume every lane folder is the same schema.
+
+### Maturity route
+The current tree inspection found only README + LICENCE in LaegnaFS, LaegnaWebsite, LaegnaSpider and LaegnaAITrainer. These are planned architecture seeds, not implemented services. LaeGOS is documentation/planning; LaeGOS-Widgets is an early source-code repository on `master`, linked by its README to `https://laegna.pythonanywhere.com/`. The deployment was not runtime-tested.
+
+### Physics and philosophical route
+Read source definitions and derivations, then the relevant theorem/physics repository. Use epistemic-map.json to keep project interpretations and hypotheses from being reported as validated empirical claims.
