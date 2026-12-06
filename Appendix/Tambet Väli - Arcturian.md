@@ -2,6 +2,8 @@
 
 Well, this is still *my* mythos..
 
+![Tambet Cosmical](Gfx/TambetCosmical.jpg)
+
 # II. THE ARCTURIAN REALM — COSMIC INTELLIGENCE, THE ALIEN MIND AND THE BLUEPRINT OF CIVILIZATION
 
 ## The Search for a Greater Perspective
