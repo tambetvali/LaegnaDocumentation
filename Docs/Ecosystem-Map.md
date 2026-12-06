@@ -117,3 +117,8 @@ This is a focused map of the mathematical/data/lane/physics spine, not an exhaus
 This file remains the focused technical map of Laegna's mathematics, canonical data, lanes and physics-oriented work. For the broader catalogue connecting all GitHub repositories, Notion/Notaku sources, SpiReason publications, Neocities pages and external applications, continue to [EcoSystem-Map/README.md](EcoSystem-Map/README.md).
 
 The new directory includes machine-readable JSON listings, AI search-routing guidance, stable identifier and provenance rules, and an open verification queue. It complements rather than replaces this technical map.
+
+
+## File-level source catalogue (2026-12-06, v1.1)
+
+The [EcoSystem-Map directory](EcoSystem-Map/README.md) now includes 18 detailed repository profiles, 14 exact dataset source records, 7 generator records and 12 epistemic classifications. See [REPOSITORY-GUIDE.md](EcoSystem-Map/REPOSITORY-GUIDE.md) for reading routes and [AI-ROUTING.md](EcoSystem-Map/AI-ROUTING.md) for source precedence. The exact dataset/generator blob SHAs were checked against current branch trees; all 21 matched. LaeGOS-Alpha's local lane snapshot remains distinct from LaeLane's larger upstream data.
