@@ -1,0 +1,87 @@
+{
+  "catalogue_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
+  "limitations": [
+    "94 GitHub repositories returned; inventory is not a deep audit.",
+    "Notion entries are selected discovery results, not full workspace export.",
+    "Firecrawl mapped/scraped key Neocities pages; apps not all runtime-tested."
+  ],
+  "source": {
+    "system": "Firecrawl map and scrape"
+  },
+  "records": [
+    {
+      "id": "site:spireason:home",
+      "url": "https://spireason.neocities.org/",
+      "role": "public gateway",
+      "priority": "critical"
+    },
+    {
+      "id": "site:spireason:books",
+      "url": "https://spireason.neocities.org/books",
+      "role": "publication index",
+      "priority": "critical"
+    },
+    {
+      "id": "site:spireason:repos",
+      "url": "https://spireason.neocities.org/repos",
+      "role": "curated GitHub directory",
+      "priority": "high"
+    },
+    {
+      "id": "site:spireason:apps",
+      "url": "https://spireason.neocities.org/apples",
+      "role": "app directory",
+      "priority": "high"
+    },
+    {
+      "id": "site:spireason:universe",
+      "url": "https://spireason.neocities.org/Additional/webpages",
+      "role": "external project/app directory",
+      "priority": "high"
+    },
+    {
+      "id": "site:spireason:collaborate",
+      "url": "https://spireason.neocities.org/collaborate",
+      "role": "collaboration/licensing",
+      "priority": "high"
+    },
+    {
+      "id": "site:spireason:chat",
+      "url": "https://spireason.neocities.org/Additional/bots",
+      "role": "chat portal",
+      "priority": "medium"
+    },
+    {
+      "id": "site:spireason:alphabet",
+      "url": "https://spireason.neocities.org/Atlas/LaegnaBaseAlphabet/",
+      "role": "alphabet reference",
+      "priority": "high"
+    },
+    {
+      "id": "site:spireason:numbers",
+      "url": "https://spireason.neocities.org/Playground/SheepCounter1/manual",
+      "role": "number manual",
+      "priority": "high"
+    },
+    {
+      "id": "site:spireason:octaves",
+      "url": "https://spireason.neocities.org/Playground/OctaveCounter/manual",
+      "role": "calculator manual",
+      "priority": "medium"
+    },
+    {
+      "id": "site:spireason:atom",
+      "url": "https://spireason.neocities.org/atom",
+      "role": "updates/feeds",
+      "priority": "medium"
+    },
+    {
+      "id": "site:spireason:sitemap",
+      "url": "https://spireason.neocities.org/sitemap.xml",
+      "role": "machine URL discovery",
+      "priority": "high"
+    }
+  ]
+}
