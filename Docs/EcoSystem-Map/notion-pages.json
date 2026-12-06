@@ -19,7 +19,11 @@
       "role": "study-book-root",
       "fetched_at": "2026-06-23",
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": "2026-06-23",
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1ad75bfc115480f99312f8a4834456f9",
@@ -29,7 +33,11 @@
       "role": "study-book-book-2",
       "fetched_at": "2025-03-13",
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": "2025-03-13",
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1af75bfc1154808b8192fdc3d082e2f0",
@@ -39,7 +47,11 @@
       "role": "study-book-book-3",
       "fetched_at": "2025-03-07",
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": "2025-03-07",
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b375bfc115480258fe8f0420236e8cf",
@@ -49,7 +61,11 @@
       "role": "related",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b475bfc115480f8977dc8ad09db5d23",
@@ -59,7 +75,11 @@
       "role": "programming",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b975bfc115480ecbeffe1de6f35b314",
@@ -69,7 +89,11 @@
       "role": "AI research",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b275bfc115480a0ad78ec86acc60adb",
@@ -79,7 +103,11 @@
       "role": "orientation",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1af75bfc115480c8bb7dd524eb3b43b",
@@ -89,7 +117,11 @@
       "role": "conceptual",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b475bfc1154803ebdd9c3e675514412",
@@ -99,7 +131,11 @@
       "role": "AI tooling",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b975bfc11548073b246dd4d3d737fdd",
@@ -109,7 +145,11 @@
       "role": "AI data",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1bb75bfc115480cc86e2df274df0e009",
@@ -119,7 +159,11 @@
       "role": "programming concept",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b975bfc115480cf87a3f5b47f9b6e74",
@@ -129,7 +173,11 @@
       "role": "conceptual",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1bb75bfc115480f6a351f98c3bb0d282",
@@ -139,7 +187,11 @@
       "role": "data/examples",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1af75bfc115480b4a226c1abfec227e3",
@@ -149,7 +201,11 @@
       "role": "conceptual",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b975bfc115480bca891fa644e4c55aa",
@@ -159,7 +215,11 @@
       "role": "AI orientation",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b475bfc115480ca9f4cc0b4ceeacd45",
@@ -169,7 +229,11 @@
       "role": "AI tooling",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1a875bfc115480a9982feceeb5ea330e",
@@ -179,7 +243,11 @@
       "role": "art/myth",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1bb75bfc1154805eb9a0f275301be187",
@@ -189,7 +257,11 @@
       "role": "programming",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b475bfc1154804a8887c550b14b436b",
@@ -199,7 +271,11 @@
       "role": "programming",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     },
     {
       "id": "notion:page:1b975bfc115480e49c5fd4573d71ad3a",
@@ -209,7 +285,11 @@
       "role": "conceptual",
       "fetched_at": null,
       "revision_id": null,
-      "verification": "connector search result or direct fetch; no shared revision ID recorded"
+      "verification": "connector search result or direct fetch; no shared revision ID recorded",
+      "source_revision": {
+        "page_last_edited_at": null,
+        "revision_id": null
+      }
     }
   ]
 }
