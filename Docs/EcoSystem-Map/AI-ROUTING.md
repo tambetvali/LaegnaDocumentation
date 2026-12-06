@@ -12,11 +12,11 @@
 | Physics model or physical claim | LaegnaPhysics; LaGOS-Physics-Laegna | Theorem/data repositories and independent science references |
 | Laegna programming language | Notion programming pages | Language/parser/driver repositories and executable tests |
 | Calculator, visualizer, app behavior | Relevant source repository | Neocities manual and deployed app |
-| AI, training, RAG, knowledge portal | LaegnaAIBasics; LaegnaPracticalAI; LaegnaAITraining | Distinguish AI learning material, document-collection workflow guides, training education and actual service implementations; then inspect LaegnaAITrainer/Spider/FS/Website and HF dataset |
-| Books, essays, PDF edition | Neocities `/books` | LaegnaPDFSources and dated source exports |
+| AI, training, RAG, knowledge portal | LaegnaAIBasics; LaegnaPracticalAI; LaegnaAITraining; LaegnaAIExperiments | Distinguish AI learning material, document-collection workflow guides, draft experiments, training education and actual service implementations; then inspect LaegnaAITrainer/Spider/FS/Website and HF dataset |
+| Books, essays, PDF edition | Neocities `/books` | LaegnaPDFSources and dated source exports; use SpireasonWebsite31122025 only as a historical snapshot unless live parity is checked |
 | SpiBody practice | SpiBody repo | SpiZenTao and public intro pages |
 | I Ching / Dao / Vi Ching | LaeChing repo | Source tradition, Laegna adaptation and app |
-| History or older wording | LaegnaPDFSources; dated website snapshots; Obsidian export | Git history and current live page |
+| History or older wording | LaegnaPDFSources; SpireasonWebsite31122025; ObsidianLaegna31122025 | Git history, exact Notion page IDs and current live page; exports are snapshots, not automatic mirrors |
 | Find a deployed app | applications.json; Neocities `/apples`; `/Additional/webpages` | Linked source repo/export, if any |
 | Where to search generally | This README and JSON indexes | Ecosystem audit and project-specific README |
 
