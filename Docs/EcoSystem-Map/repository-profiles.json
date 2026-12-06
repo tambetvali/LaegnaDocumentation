@@ -24,43 +24,53 @@
       "important_paths": [
         {
           "path": "LaeGOS-Skydrive/DataCore/README.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/README.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataCore/AIExtensionGuide.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/AIExtensionGuide.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/AIExtensionGuide.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/AIExtensionGuide.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataCore/NumberSpace.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/NumberSpace.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/NumberSpace.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/NumberSpace.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataCore/NumberDatabase.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/NumberDatabase.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/NumberDatabase.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/NumberDatabase.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataCore/DecoderReference.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/DecoderReference.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/DecoderReference.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/DecoderReference.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataCore/ExtensionsReference.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/ExtensionsReference.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/ExtensionsReference.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/ExtensionsReference.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataCore/LaneDatabase.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/LaneDatabase.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataCore/LaneDatabase.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/LaneDatabase.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataServer/README.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataServer/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/README.md"
         },
         {
           "path": "LaeGOS-Skydrive/DataServer/test/compatibility.test.js",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/test/compatibility.test.js"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataServer/test/compatibility.test.js",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/test/compatibility.test.js"
         },
         {
           "path": "LaeGOS-Skydrive/DataServer/test/python/test_canonical_python.py",
-          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/test/python/test_canonical_python.py"
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea/LaeGOS-Skydrive/DataServer/test/python/test_canonical_python.py",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/test/python/test_canonical_python.py"
         }
       ],
       "maturity_notes": "Canonical source for generated number rows; decoder contract is frozen, extensions additive. README documents npm test and DataServer tests. README reports 22 JS and 20 Python checks; no CI status checks were returned in this audit.",
@@ -87,39 +97,48 @@
       "important_paths": [
         {
           "path": "LaneDatums/README.md",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/README.md"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/LaneDatums/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/README.md"
         },
         {
           "path": "CanvasMode/README.md",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/README.md"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/CanvasMode/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/README.md"
         },
         {
           "path": "CanvasMode/lanedatabase/README.md",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/README.md"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/CanvasMode/lanedatabase/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/README.md"
         },
         {
           "path": "CanvasMode/generator.py",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/generator.py"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/CanvasMode/generator.py",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/generator.py"
         },
         {
           "path": "LaneDatums/LaneCounterSC5N/generator.py",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/LaneCounterSC5N/generator.py"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/LaneDatums/LaneCounterSC5N/generator.py",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/LaneCounterSC5N/generator.py"
         },
         {
           "path": "CanvasMode/lanedatabase/lanes.json",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/lanes.json"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/CanvasMode/lanedatabase/lanes.json",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/lanes.json"
         },
         {
           "path": "Abstract/README.md",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/Abstract/README.md"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/Abstract/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/Abstract/README.md"
         },
         {
           "path": "NumberSystems/README.md",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/NumberSystems/README.md"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/NumberSystems/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/NumberSystems/README.md"
         },
         {
           "path": "DevelopmentPlan/README.md",
-          "url": "https://github.com/tambetvali/LaeLane/blob/main/DevelopmentPlan/README.md"
+          "url": "https://github.com/tambetvali/LaeLane/blob/23ec515a051ee64557b33961c30ca65c13b357ef/DevelopmentPlan/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeLane/blob/main/DevelopmentPlan/README.md"
         }
       ],
       "maturity_notes": "25,178 tracked files, overwhelmingly CanvasMode generated data. Distinguish upstream lanes from the smaller LaeGOS-Alpha local snapshot. Root README contains historical and future Red/REBOL plans; do not treat them as current implementation. CanvasMode/lanedatabase README describes an R/T skeleton with missing T folders; it is not the same thing as the generated SC5N lanes.json. Python generators are present.",
@@ -147,35 +166,43 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/README.md"
         },
         {
           "path": "NumberSystems/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/NumberSystems/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/NumberSystems/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/NumberSystems/README.md"
         },
         {
           "path": "18Anfinity/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/18Anfinity/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/18Anfinity/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/18Anfinity/README.md"
         },
         {
           "path": "18Anfinity/ThreeFoLd/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/18Anfinity/ThreeFoLd/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/18Anfinity/ThreeFoLd/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/18Anfinity/ThreeFoLd/README.md"
         },
         {
           "path": "PlusMinus/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/PlusMinus/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/PlusMinus/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/PlusMinus/README.md"
         },
         {
           "path": "LogicStates/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/LogicStates/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/LogicStates/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/LogicStates/README.md"
         },
         {
           "path": "MathOps/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/MathOps/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/MathOps/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/MathOps/README.md"
         },
         {
           "path": "ScopesZXY/README.md",
-          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/ScopesZXY/README.md"
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/c55c6d16824baf0c73223815e70e5848b3aa18e9/ScopesZXY/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/ScopesZXY/README.md"
         }
       ],
       "maturity_notes": "54 tracked files. README says it does not yet contain a final complete font. It points to the Base Alphabet Notion/Notaku page and describes those as identical; exact parity should still be checked against dated exports.",
@@ -202,39 +229,48 @@
       "important_paths": [
         {
           "path": "connections.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/connections.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/connections.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/connections.md"
         },
         {
           "path": "LaegnaTheorems/README.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/README.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/LaegnaTheorems/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/README.md"
         },
         {
           "path": "LaegnaTheorems/connections.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/connections.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/LaegnaTheorems/connections.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/connections.md"
         },
         {
           "path": "LaegnaTheorems/InfinityAndZero/README.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/InfinityAndZero/README.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/LaegnaTheorems/InfinityAndZero/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/InfinityAndZero/README.md"
         },
         {
           "path": "LaegnaTheorems/PhysicalWorld/README.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/PhysicalWorld/README.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/LaegnaTheorems/PhysicalWorld/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/PhysicalWorld/README.md"
         },
         {
           "path": "SpireasonTheorems/README.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/SpireasonTheorems/README.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/SpireasonTheorems/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/SpireasonTheorems/README.md"
         },
         {
           "path": "SpireasonTheorems/connections.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/SpireasonTheorems/connections.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/SpireasonTheorems/connections.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/SpireasonTheorems/connections.md"
         },
         {
           "path": "Mathematecs/connections.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/Mathematecs/connections.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/Mathematecs/connections.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/Mathematecs/connections.md"
         },
         {
           "path": "ProgrammingNonTheorems/connections.md",
-          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/ProgrammingNonTheorems/connections.md"
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56/ProgrammingNonTheorems/connections.md",
+          "branch_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/ProgrammingNonTheorems/connections.md"
         }
       ],
       "maturity_notes": "86 tracked files. The repository's connections.md explicitly says its map is a reading guide, not a claim that different branches prove one another. Keep formal proof, conjecture, model and philosophical theorem labels distinct.",
@@ -261,19 +297,23 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/4f8e093d3badbc3c19bf9b429ca412ce215f029d/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/README.md"
         },
         {
           "path": "ProgrammingMatters/README.md",
-          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/ProgrammingMatters/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/4f8e093d3badbc3c19bf9b429ca412ce215f029d/ProgrammingMatters/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/ProgrammingMatters/README.md"
         },
         {
           "path": "ProgrammingMatters/AlgorithmConsciousness/README.md",
-          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/ProgrammingMatters/AlgorithmConsciousness/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/4f8e093d3badbc3c19bf9b429ca412ce215f029d/ProgrammingMatters/AlgorithmConsciousness/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/ProgrammingMatters/AlgorithmConsciousness/README.md"
         },
         {
           "path": "PhysicsMattersAndSurrealism/README.md",
-          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/PhysicsMattersAndSurrealism/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/4f8e093d3badbc3c19bf9b429ca412ce215f029d/PhysicsMattersAndSurrealism/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/PhysicsMattersAndSurrealism/README.md"
         }
       ],
       "maturity_notes": "72 tracked files. Root README uses strong claims and interpretive projections (for example c equivalent to 2); treat these as proposed models, not established physics. Require dimensional analysis and comparison with standard physics before presenting as physical fact.",
@@ -301,15 +341,18 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/da63813922b1dfcc84b1aa65b7276fe72e7b4836/README.md",
+          "branch_url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/README.md"
         },
         {
           "path": "Lagenesis/README.md",
-          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/Lagenesis/README.md"
+          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/da63813922b1dfcc84b1aa65b7276fe72e7b4836/Lagenesis/README.md",
+          "branch_url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/Lagenesis/README.md"
         },
         {
           "path": "Gfx/",
-          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/Gfx/"
+          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/da63813922b1dfcc84b1aa65b7276fe72e7b4836/Gfx/",
+          "branch_url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/Gfx/"
         }
       ],
       "maturity_notes": "17 tracked files. Root README explicitly describes some correspondences as emotional/symbolic; keep them separate from neutral physical definitions and empirical claims.",
@@ -337,31 +380,38 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/README.md"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/README.md",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/README.md"
         },
         {
           "path": "Rooted/Central/README.md",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/README.md"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/Rooted/Central/README.md",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/README.md"
         },
         {
           "path": "Rooted/Central/holisticbody.md",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/holisticbody.md"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/Rooted/Central/holisticbody.md",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/holisticbody.md"
         },
         {
           "path": "Rooted/Central/healthandrecoveryai.md",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/healthandrecoveryai.md"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/Rooted/Central/healthandrecoveryai.md",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/healthandrecoveryai.md"
         },
         {
           "path": "Rooted/Central/spibodyai.md",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/spibodyai.md"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/Rooted/Central/spibodyai.md",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/spibodyai.md"
         },
         {
           "path": "notes/README.md",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/notes/README.md"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/notes/README.md",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/notes/README.md"
         },
         {
           "path": "tradition/",
-          "url": "https://github.com/tambetvali/SpiBody/blob/main/tradition/"
+          "url": "https://github.com/tambetvali/SpiBody/blob/84dce0fddda238a7be52f2c0e292baa477e9c895/tradition/",
+          "branch_url": "https://github.com/tambetvali/SpiBody/blob/main/tradition/"
         }
       ],
       "maturity_notes": "220 tracked files. README distinguishes central texts and later SpiBody 2 material. Treat practices as experiential/philosophical material; do not convert symbolic mappings into clinical claims.",
@@ -388,31 +438,38 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/README.md"
         },
         {
           "path": "Agnostic/collections.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/collections.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/Agnostic/collections.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/collections.md"
         },
         {
           "path": "Agnostic/agnosticformat.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/agnosticformat.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/Agnostic/agnosticformat.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/agnosticformat.md"
         },
         {
           "path": "Agnostic/QnA.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/QnA.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/Agnostic/QnA.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/QnA.md"
         },
         {
           "path": "IntelligentGUI/README.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/IntelligentGUI/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/IntelligentGUI/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/IntelligentGUI/README.md"
         },
         {
           "path": "IntelligentMistune/README.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/IntelligentMistune/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/IntelligentMistune/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/IntelligentMistune/README.md"
         },
         {
           "path": "Training/LitGPT.md",
-          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Training/LitGPT.md"
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/3255784724a6c306020ff2d695cbb2bd5b49da02/Training/LitGPT.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Training/LitGPT.md"
         }
       ],
       "maturity_notes": "26 tracked files. README says practical fine-tuning experience is limited and frames many pieces as educational/introductory. Do not mistake the repository for a complete trainer implementation.",
@@ -439,27 +496,33 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/87c255711b007b609d31904186c717cea88810fc/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/README.md"
         },
         {
           "path": "chapters.md",
-          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/chapters.md"
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/87c255711b007b609d31904186c717cea88810fc/chapters.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/chapters.md"
         },
         {
           "path": "roadmap.md",
-          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/roadmap.md"
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/87c255711b007b609d31904186c717cea88810fc/roadmap.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/roadmap.md"
         },
         {
           "path": "Intro/README.md",
-          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/Intro/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/87c255711b007b609d31904186c717cea88810fc/Intro/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/Intro/README.md"
         },
         {
           "path": "LabDepth.ai/README.md",
-          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/LabDepth.ai/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/87c255711b007b609d31904186c717cea88810fc/LabDepth.ai/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/LabDepth.ai/README.md"
         },
         {
           "path": "NewIdeas/",
-          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/NewIdeas/"
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/87c255711b007b609d31904186c717cea88810fc/NewIdeas/",
+          "branch_url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/NewIdeas/"
         }
       ],
       "maturity_notes": "77 tracked files. Mixed authored and AI-expanded material; check the exact article's authoring and evidence. Not the same role as LaegnaAITraining or LaegnaAITrainer.",
@@ -487,7 +550,8 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaFS/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaFS/blob/db8b4b3d589202951ab72912f438a66f5ba957e1/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaFS/blob/main/README.md"
         }
       ],
       "maturity_notes": "2 tracked files. README describes planned filesystem mapping and anytree usage. This is a design seed, not a working filesystem implementation.",
@@ -514,7 +578,8 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaWebsite/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaWebsite/blob/7ba33858fb489a8713d8e756f3a620504b8c4d1a/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaWebsite/blob/main/README.md"
         }
       ],
       "maturity_notes": "2 tracked files. README is an architecture description; no website implementation files are present in this repository snapshot.",
@@ -542,7 +607,8 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaSpider/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaSpider/blob/365a2a0ad9256f1f4518384a92005f7c8de6d346/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaSpider/blob/main/README.md"
         }
       ],
       "maturity_notes": "2 tracked files. Most features are described as later/future; no spider code is present in this repository snapshot.",
@@ -570,7 +636,8 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaAITrainer/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaAITrainer/blob/4eda5f4d60cc519c8b3716c7b1b82b4e3bb752f5/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaAITrainer/blob/main/README.md"
         }
       ],
       "maturity_notes": "2 tracked files. README is a future-oriented design; no trainer code is present in this repository snapshot.",
@@ -598,15 +665,18 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaeGOS/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS/blob/f59c7250dc03e951c5d9b4b7b416ec843ffe2532/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS/blob/main/README.md"
         },
         {
           "path": "History/README.md",
-          "url": "https://github.com/tambetvali/LaeGOS/blob/main/History/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS/blob/f59c7250dc03e951c5d9b4b7b416ec843ffe2532/History/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS/blob/main/History/README.md"
         },
         {
           "path": "Specifications/",
-          "url": "https://github.com/tambetvali/LaeGOS/blob/main/Specifications/"
+          "url": "https://github.com/tambetvali/LaeGOS/blob/f59c7250dc03e951c5d9b4b7b416ec843ffe2532/Specifications/",
+          "branch_url": "https://github.com/tambetvali/LaeGOS/blob/main/Specifications/"
         }
       ],
       "maturity_notes": "11 tracked files. Root README says development is currently starting. This repository is documentation/planning, not the primary source-code repository.",
@@ -633,27 +703,33 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/debc870a5488f3a8493f6832efe30d2d48f09faf/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/README.md"
         },
         {
           "path": "login/README.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/login/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/debc870a5488f3a8493f6832efe30d2d48f09faf/login/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/login/README.md"
         },
         {
           "path": "static/js/README.md",
-          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/static/js/README.md"
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/debc870a5488f3a8493f6832efe30d2d48f09faf/static/js/README.md",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/static/js/README.md"
         },
         {
           "path": "templates/",
-          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/templates/"
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/debc870a5488f3a8493f6832efe30d2d48f09faf/templates/",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/templates/"
         },
         {
           "path": "static/",
-          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/static/"
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/debc870a5488f3a8493f6832efe30d2d48f09faf/static/",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/static/"
         },
         {
           "path": "login/",
-          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/login/"
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/debc870a5488f3a8493f6832efe30d2d48f09faf/login/",
+          "branch_url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/login/"
         }
       ],
       "maturity_notes": "19 tracked files. README says development is starting. GitHub metadata has no recognized SPDX license (Other/NOASSERTION); inspect LICENCE.md before reuse. Deployment not runtime-tested in this audit.",
@@ -681,11 +757,13 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/0bf91554d288e728b663d749c1d7e24e5e4a6f06/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/main/README.md"
         },
         {
           "path": "Chapters/README.md",
-          "url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/main/Chapters/README.md"
+          "url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/0bf91554d288e728b663d749c1d7e24e5e4a6f06/Chapters/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/main/Chapters/README.md"
         }
       ],
       "maturity_notes": "9 tracked files. Conceptual exposition; do not use as the source for exact generated rows.",
@@ -712,27 +790,33 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/875ea802f5d5b90d35572c57e0f615f57743a198/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/README.md"
         },
         {
           "path": "SpiReasonSonnetEditionDraft/README.md",
-          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/875ea802f5d5b90d35572c57e0f615f57743a198/SpiReasonSonnetEditionDraft/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/README.md"
         },
         {
           "path": "SpiReasonSonnetEditionDraft/SpiReasonStudiesSources/README.md",
-          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonStudiesSources/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/875ea802f5d5b90d35572c57e0f615f57743a198/SpiReasonSonnetEditionDraft/SpiReasonStudiesSources/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonStudiesSources/README.md"
         },
         {
           "path": "SpiReasonSonnetEditionDraft/PROJECT.md",
-          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/PROJECT.md"
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/875ea802f5d5b90d35572c57e0f615f57743a198/SpiReasonSonnetEditionDraft/PROJECT.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/PROJECT.md"
         },
         {
           "path": "SpiReasonSonnetEditionDraft/Laegna_Notaku_Site_Obsidian_Tree.md",
-          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Laegna_Notaku_Site_Obsidian_Tree.md"
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/875ea802f5d5b90d35572c57e0f615f57743a198/SpiReasonSonnetEditionDraft/Laegna_Notaku_Site_Obsidian_Tree.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Laegna_Notaku_Site_Obsidian_Tree.md"
         },
         {
           "path": "PDFDocs/README.md",
-          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/PDFDocs/README.md"
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/875ea802f5d5b90d35572c57e0f615f57743a198/PDFDocs/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/PDFDocs/README.md"
         }
       ],
       "maturity_notes": "103 tracked files. Primary archive for editorial provenance and historical snapshots; a PDF may not be the latest editable source. Preserve the two different study-book/publication numbering schemes.",
@@ -760,27 +844,33 @@
       "important_paths": [
         {
           "path": "README.md",
-          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/README.md"
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/82818cfd45b1e1a19e93752ab2fc687e443043dd/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/README.md"
         },
         {
           "path": "Docs/README.md",
-          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/README.md"
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/82818cfd45b1e1a19e93752ab2fc687e443043dd/Docs/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/README.md"
         },
         {
           "path": "Docs/Ecosystem-Map.md",
-          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/Ecosystem-Map.md"
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/82818cfd45b1e1a19e93752ab2fc687e443043dd/Docs/Ecosystem-Map.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/Ecosystem-Map.md"
         },
         {
           "path": "Docs/EcoSystem-Map/README.md",
-          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/EcoSystem-Map/README.md"
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/82818cfd45b1e1a19e93752ab2fc687e443043dd/Docs/EcoSystem-Map/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/EcoSystem-Map/README.md"
         },
         {
           "path": "Docs/OpenCode-LaGOS/README.md",
-          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/OpenCode-LaGOS/README.md"
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/82818cfd45b1e1a19e93752ab2fc687e443043dd/Docs/OpenCode-LaGOS/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/OpenCode-LaGOS/README.md"
         },
         {
           "path": "BusinessHeadlines/README.md",
-          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/BusinessHeadlines/README.md"
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/82818cfd45b1e1a19e93752ab2fc687e443043dd/BusinessHeadlines/README.md",
+          "branch_url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/BusinessHeadlines/README.md"
         }
       ],
       "maturity_notes": "121 tracked files. This is the official user-owned documentation repository. Do not put assistant-private operational records here.",
