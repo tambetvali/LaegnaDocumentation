@@ -110,3 +110,10 @@ For example, the canonical SC5N file supports the statement “at `R=1`, glyph `
 - [LaegnaDocumentation](https://github.com/tambetvali/LaegnaDocumentation) — ecosystem-level orientation and cross-repository navigation.
 
 This is a focused map of the mathematical/data/lane/physics spine, not an exhaustive catalogue of all public repositories or all SpiReason branches.
+
+
+## Cross-system catalogue
+
+This file remains the focused technical map of Laegna's mathematics, canonical data, lanes and physics-oriented work. For the broader catalogue connecting all GitHub repositories, Notion/Notaku sources, SpiReason publications, Neocities pages and external applications, continue to [EcoSystem-Map/README.md](EcoSystem-Map/README.md).
+
+The new directory includes machine-readable JSON listings, AI search-routing guidance, stable identifier and provenance rules, and an open verification queue. It complements rather than replaces this technical map.
