@@ -29,3 +29,13 @@ These are unresolved checks, not presumed failures.
 - [ ] Verify Atom/RSS endpoints for low-cost change detection.
 - [ ] Decide whether public `/repos` should stay curated or link to this 94-repository inventory.
 - [ ] Add automated JSON syntax, unique-ID and internal-link validation.
+
+
+## File-level source map follow-up
+- [ ] Execute LaeGOS-Alpha npm/Node/Python tests in a safe environment and record actual output; current README documents 22 JS + 20 Python checks, but the inspected commit returned no GitHub status checks.
+- [ ] Verify whether LaeGOS-Widgets' `LICENCE.md` grants the intended reuse; GitHub API metadata reports Other/NOASSERTION.
+- [ ] Runtime-test `https://laegna.pythonanywhere.com/` and map its current build to a source commit; repository README links the deployment but does not establish deployment parity.
+- [ ] Compare Notion/Notaku Base Alphabet page against repository README and dated LaegnaPDFSources export; repository README claims equivalence, but revision parity has not been independently established.
+- [ ] Classify the remaining 76 repositories beyond the 18 curated profiles; do not bulk infer maturity from names/descriptions.
+- [ ] Verify app-to-repository mappings one at a time. Keep candidate name matches separate from confirmed source links.
+- [ ] For LaeLane's 25,178-file tree, identify a small authoritative subset of generated datasets and generators; avoid indexing every per-number generated JSON as an independent conceptual source.
