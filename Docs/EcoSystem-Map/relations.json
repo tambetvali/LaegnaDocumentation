@@ -704,71 +704,107 @@
       "evidence": "Exact source path LaneDatums/LaneCounterSC5N/generator.py; blob SHA verified against current LaeLane tree."
     },
     {
-      "from": "epistemic:canonical-number-enumeration",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Canonical Laegna number enumeration; validation=software_behavior."
-    },
-    {
-      "from": "epistemic:laegna-number-symbols",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Laegna symbolic number systems; validation=project_definition."
-    },
-    {
-      "from": "epistemic:octave-selector",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Laegna octave selector; validation=project_definition."
-    },
-    {
-      "from": "epistemic:lane-coordinate-system",
-      "type": "classifies",
-      "evidence": "Workbench domain record: SC5N lane coordinate system; validation=project_definition."
-    },
-    {
-      "from": "epistemic:physical-alphabet",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Laegna physical alphabet and scale associations; validation=project_interpretation."
-    },
-    {
-      "from": "epistemic:scale-model-hypotheses",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Exploratory scale models; validation=hypothesis."
-    },
-    {
-      "from": "epistemic:music-acoustics",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Laegna acoustics and musical systems; validation=mixed_reference."
-    },
-    {
-      "from": "epistemic:symbolic-body-mappings",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Body and contemplative symbolic mappings; validation=philosophical_interpretation."
-    },
-    {
-      "from": "epistemic:sheepcounter-demonstration",
-      "type": "classifies",
-      "evidence": "Workbench domain record: SheepCounter Laegna enumeration example; validation=software_example."
-    },
-    {
-      "from": "epistemic:colour-symbol-lookup",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Colour coding lookup; validation=presentation_metadata."
-    },
-    {
-      "from": "epistemic:shape-symbol-lookup",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Shape coding lookup; validation=presentation_metadata."
-    },
-    {
-      "from": "epistemic:generator-contract",
-      "type": "classifies",
-      "evidence": "Workbench domain record: Canonical generator contract; validation=software_architecture."
-    },
-    {
       "from": "app:laegos:pythonanywhere",
       "type": "source_repository",
       "to": "gh:repo:1271184548",
       "evidence": "LaeGOS-Widgets README explicitly identifies the PythonAnywhere URL as its deployment.",
       "confidence": "confirmed_by_repository_readme"
+    },
+    {
+      "from": "epistemic:canonical-number-enumeration",
+      "type": "classifies",
+      "to": "data:dataset:numbers",
+      "evidence": "Workbench domain record: software_behavior; validation=generator_reproducibility_documented."
+    },
+    {
+      "from": "epistemic:canonical-number-enumeration",
+      "type": "classifies",
+      "to": "data:generator:decoder-python",
+      "evidence": "Workbench domain record: software_behavior; validation=generator_reproducibility_documented."
+    },
+    {
+      "from": "epistemic:laegna-number-symbols",
+      "type": "classifies",
+      "to": "data:dataset:laegna-rfx",
+      "evidence": "Workbench domain record: project_definition; validation=source_imported_not_independently_proved."
+    },
+    {
+      "from": "epistemic:octave-selector",
+      "type": "classifies",
+      "to": "data:dataset:octaves",
+      "evidence": "Workbench domain record: project_definition; validation=source_imported_not_independently_proved."
+    },
+    {
+      "from": "epistemic:octave-selector",
+      "type": "classifies",
+      "to": "data:generator:extensions-python",
+      "evidence": "Workbench domain record: project_definition; validation=source_imported_not_independently_proved."
+    },
+    {
+      "from": "epistemic:lane-coordinate-system",
+      "type": "classifies",
+      "to": "data:dataset:lanes-local",
+      "evidence": "Workbench domain record: project_definition; validation=source_imported_not_independently_proved."
+    },
+    {
+      "from": "epistemic:lane-coordinate-system",
+      "type": "classifies",
+      "to": "data:generator:extensions-python",
+      "evidence": "Workbench domain record: project_definition; validation=source_imported_not_independently_proved."
+    },
+    {
+      "from": "epistemic:physical-alphabet",
+      "type": "classifies",
+      "to": "data:dataset:physecs-rfx",
+      "evidence": "Workbench domain record: project_interpretation; validation=symbolic_correspondence_not_physical_validation."
+    },
+    {
+      "from": "epistemic:scale-model-hypotheses",
+      "type": "classifies",
+      "to": "data:dataset:physecs-rfx",
+      "evidence": "Workbench domain record: hypothesis; validation=not_independently_validated."
+    },
+    {
+      "from": "epistemic:music-acoustics",
+      "type": "classifies",
+      "to": "data:dataset:lacustics-rfx",
+      "evidence": "Workbench domain record: mixed_reference; validation=source_imported_not_independently_validated."
+    },
+    {
+      "from": "epistemic:symbolic-body-mappings",
+      "type": "classifies",
+      "to": "data:dataset:laebuddhism-rfx",
+      "evidence": "Workbench domain record: philosophical_interpretation; validation=interpretive_reference_only."
+    },
+    {
+      "from": "epistemic:sheepcounter-demonstration",
+      "type": "classifies",
+      "to": "data:generator:sheepcounter-js",
+      "evidence": "Workbench domain record: software_example; validation=source_imported_not_executed_in_this_database."
+    },
+    {
+      "from": "epistemic:colour-symbol-lookup",
+      "type": "classifies",
+      "to": "data:dataset:colors",
+      "evidence": "Workbench domain record: presentation_metadata; validation=source_imported."
+    },
+    {
+      "from": "epistemic:shape-symbol-lookup",
+      "type": "classifies",
+      "to": "data:dataset:shapes",
+      "evidence": "Workbench domain record: presentation_metadata; validation=source_imported."
+    },
+    {
+      "from": "epistemic:generator-contract",
+      "type": "classifies",
+      "to": "data:dataset:numbers",
+      "evidence": "Workbench domain record: software_architecture; validation=documented_by_source_tests."
+    },
+    {
+      "from": "epistemic:generator-contract",
+      "type": "classifies",
+      "to": "data:generator:extensions-python",
+      "evidence": "Workbench domain record: software_architecture; validation=documented_by_source_tests."
     }
   ]
 }
