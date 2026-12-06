@@ -1066,7 +1066,7 @@ It is the possibility of integrating intellectual independence with interpersona
 
 # PART V — THE MATERIAL SELF
 
-![Tambet Material](TambetMaterial.png)
+![Tambet Material](Gfx/TambetMaterial.png)
 
 ## 9. The body, mathematics and programming
 
