@@ -19,14 +19,14 @@ Do not conflate:
 
 The LaeLane root README contains historical/future plans about Red and REBOL. Current checked-in generators are Python. A future language plan is not evidence that the present data pipeline has been ported.
 
-## Notation and theory sources
+## Notation and theory sources\n\n- **LaeArve**: broad research and source-collection hub for Laegna mathematics, infinity, programming and AI-oriented study materials. Its README2 describes an iterative modular philosophy and warns that some code/examples may be illustrative or non-working; inspect the exact subproject before treating it as implementation.\n- **SimplyAboutInfinities**: version-2 conceptual infinity collection. Its README separates the visionary storyworld, conceptual foundation and goal-reasoning engine; `Axiomatic.md` and `SimulationMode/README.md` define project-specific units and simulation data. These are not automatically formal proofs or physical validation.\n- **LaeMath**: mathematical vocabulary and documentation for scale, octaves, log–linear–exponential transformations and harmonic projections. `MathFuncs/Docs/Canonical-Data-and-Math.md` explicitly points to LaeGOS-Alpha as the checked implementation/data-contract anchor; the calculator guide links external demos whose build provenance is not established.\n
 
 - **LaegnaBaseAlphabet**: letters, symbolic meanings, number systems, and graphics. The repository itself says a final font is not yet included. Compare its Notion/Notaku source and dated PDFSources snapshot for exact text parity.
 - **LaegnaNumberSystems**: concise exposition and chapters. Use it for orientation, then use Alpha DataCore for exact machine-readable definitions.
 - **LaeSpiEssentialTheorems**: use root `connections.md` before navigating. It explicitly treats connections as a reading map, not cross-proof. Separate Laegna mathematical/physical branches from SpiReason philosophical branches.
 - **LaegnaPhysics** and **LaGOS-Physics-Laegna**: exploratory interpretation/model branches. Their prose can be useful for understanding the author's proposal, but is not independent empirical validation. Preserve units, assumptions, derivations and comparisons as separate evidence.
 
-## SpiReason, body and AI material
+## SpiReason, body and AI material\n\n- **LaegnaPracticalAI**: practical guide to document collections and document-driven AI workflows. Treat it as educational workflow material, not proof of a complete hosted AI service. Provider feature descriptions can become stale.\n
 
 - **SpiBody**: start at `Rooted/Central/README.md`; core texts first, then notes/tradition. Treat it as experiential practice and philosophy, not clinical evidence.
 - **LaegnaAITraining**: educational material on Q&A cards, document collections and fine-tuning patterns. The README acknowledges limited fine-tuning experience.
@@ -39,7 +39,7 @@ The following repositories currently contain only README plus licence (two track
 
 **LaeGOS** contains 11 files and says development is starting; it is primarily documentation/tasks/specification. **LaeGOS-Widgets** contains 19 files on default branch `master`, describes itself as starting development, and is the source repository for the PythonAnywhere LaeGOS deployment according to its README. Its GitHub license metadata is Other/NOASSERTION; inspect LICENCE.md before reuse. The deployment was not runtime-tested.
 
-## Epistemic discipline
+The current detailed profile set covers 22 of the 94 inventoried repositories. Root tree hashes and complete file counts are intentionally left unset for the four newly profiled repositories where the connector did not expose a complete tree; the recorded file paths and blob SHAs are pinned to inspected commits.\n\n## Epistemic discipline
 
 The separate [epistemic-map.json](epistemic-map.json) and [technical-sources.json](technical-sources.json) connect source files to their role:
 - generated data + generator reproducibility = software behavior;
