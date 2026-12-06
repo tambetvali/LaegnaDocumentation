@@ -28,3 +28,14 @@ Optional relation object: `{ "from": "pub:...", "type": "compiled_from", "to": "
 Fetch current file and retain blob SHA; make minimal changes; validate JSON syntax and unique IDs; check internal references; use null/unknown rather than guesses; update version/date; fetch committed files again and verify.
 
 Initial release 1.0.0 · 2026-12-06 · 94 GitHub repositories · 20 selected Notion pages · 5 publications · 53 app links · 12 website pages.
+
+
+## File-level source extensions (v1.1)
+- `repository-profiles.json`: curated repository role, branch head commit SHA, tree SHA, file count, important paths and maturity caveats.
+- `technical-sources.json`: exact dataset/generator paths, blob SHAs, current-tree match and generator relationships.
+- `epistemic-map.json`: domain records connecting a source to the epistemic class and validation state.
+- `relations.json`: graph edges joining these new records to repositories, files, generators, applications and epistemic records.
+
+A branch commit SHA and its root tree SHA are different Git objects; record both separately. A file blob SHA is the best exact content identity. A tree match proves the file blob at that path matches the recorded SHA at the inspected tree; it does not prove that the file's claims are true or that a test was executed.
+
+Maturity is not a single scalar: distinguish source presence, documentation completeness, tests described, tests executed, CI status, deployment existence and runtime verification.
