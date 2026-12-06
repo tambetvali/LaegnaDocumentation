@@ -1,5 +1,5 @@
 {
-  "catalogue_version": "1.1.0",
+  "catalogue_version": "1.2.0",
   "generated_at": "2026-12-06",
   "identity_policy": "Stable IDs identify records; URLs/titles are mutable locators/display labels.",
   "limitations": [
@@ -757,6 +757,11 @@
           "repository_id": "gh:repo:1061644542",
           "confidence": "candidate_name_or_description_match",
           "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        },
+        {
+          "repository_id": "gh:repo:963440711",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "LaegnaAIBasics repository description points to this Docu Deploy AI app; this establishes a public association, not that the repository contains the deployed build or its source."
         }
       ]
     },
@@ -879,4 +884,4 @@
       "continuity": "Keep URL unless evidence confirms move or outage; source repo default branch is master."
     }
   ]
-}
+}\n
