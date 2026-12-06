@@ -746,3 +746,116 @@ This book distinguishes four kinds of statement:
 - **Psychological and spiritual interpretation:** possible meanings of these traditions for human identity and experience.
 
 The existence of a literary or spiritual tradition is evidence that people have developed and shared that tradition. It is not, by itself, evidence that the extraterrestrial events described in it occurred.
+
+---
+
+***The following is just another way to represent similar data as in the first box in the beginning.***
+
+```
+ARCTURUS — THE STAR, THE SKY AND THE HUMAN IMAGINATION
+│
+├─ 1. PHYSICAL STAR — ARCTURUS (α BOÖTIS)
+│  ├─ Orange giant, spectral type K1.5 III
+│  ├─ Distance: ~36.7 light-years
+│  ├─ Age: ~7.1 billion years (uncertain)
+│  ├─ Older than the Sun, but NOT older than the Milky Way
+│  ├─ Stellar archaeology: spectra, metallicity, motion, Galactic history
+│  ├─ Arcturus moving group / stream: possible ancient accreted ancestry
+│  └─ Twilight and seasonal visibility: heliacal rising/setting, sky calendars
+│
+├─ 2. ANCIENT SKY — ARCTURUS AS A CELESTIAL MARKER
+│  ├─ Greek Arktouros = "Bear Guardian" / "Watcher of the Bear"
+│  ├─ Constellation Boötes, near Ursa Major and the Plough
+│  ├─ Hesiod and Homer: seasonal and agricultural references
+│  ├─ Heliacal and evening appearances mark changing seasons
+│  └─ A bright star linking astronomy, timekeeping and mythology
+│
+├─ 3. ARTHUR — THE KING IN THE STARS
+│  ├─ Arthur and Arcturus: historical literary association
+│  ├─ "Arthur's Plough" — medieval celestial tradition
+│  ├─ John Lydgate, Troy Book (1412–1420)
+│  ├─ Michael Wild, "King Arthur in the Sky" (2003/2005)
+│  ├─ Round Table: northern celestial circle / cosmic order
+│  ├─ Pole Star: central orientation and the returning king
+│  ├─ Merlin: wisdom, knowledge and transformation
+│  ├─ Avalon: hidden land, renewal and return
+│  ├─ Raven and Wild Hunt: mortality, transition and the unknown
+│  └─ Important distinction: literary connection ≠ proven name origin
+│
+├─ 4. SCIENCE FICTION — ARCTURUS AS AN IMAGINED WORLD
+│  └─ David Lindsay, A Voyage to Arcturus (1920)
+│     ├─ Maskull's journey to Tormance, a fictional planet
+│     ├─ Consciousness, perception, identity and morality
+│     ├─ Suffering, transformation and the nature of reality
+│     └─ Philosophical fiction, not a report of extraterrestrial contact
+│
+├─ 5. SPIRITUAL COSMOLOGY — ARCTURIAN NARRATIVES
+│  ├─ José Argüelles, The Arcturus Probe (1996)
+│  │  ├─ Arcturus, Maya, cosmic time and the Timeship
+│  │  ├─ Mars / Velatropa 24.4, Atlantis and Elysium
+│  │  ├─ Galactic navigation and cosmic intervention narratives
+│  │  └─ Mythic cosmology, not verified astronomical history
+│  ├─ Norma J. Milanovich et al., We, the Arcturians (1990)
+│  │  └─ Channeling and claimed extraterrestrial communication
+│  └─ George LoBuono, Alien Mind (2010)
+│     └─ Speculative extraterrestrial cognition and society
+│
+├─ 6. MAYAN TIME — THE DREAMSPELL CONNECTION
+│  ├─ José Argüelles: The Mayan Factor and Dreamspell
+│  ├─ 13 tones, 20 solar seals and the 13-Moon calendar
+│  ├─ Maya as Navigators of Time in Argüelles' cosmology
+│  ├─ Arcturus connected with cosmic time and galactic cycles
+│  └─ Dreamspell is a modern system, distinct from historical Maya calendars
+│
+├─ 7. OTHER STAR PEOPLES — A SHARED STARCOSMOLOGY
+│  ├─ PLEIADES (M45)
+│  │  ├─ Pleiadian contact narratives
+│  │  ├─ Barbara Marciniak, Bringers of the Dawn (1992)
+│  │  └─ Belonging, kinship, creativity and spiritual development
+│  ├─ LYRA / VEGA
+│  │  ├─ Lyra as an imagined ancestral origin
+│  │  ├─ Vega as its prominent stellar reference
+│  │  └─ Lyssa Royal & Keith Priest, The Prism of Lyra (1989)
+│  ├─ ANDROMEDA
+│  │  ├─ Andromedan contact narratives, including Alex Collier
+│  │  └─ Perspective, distance, freedom and observation
+│  ├─ SIRIUS
+│  │  ├─ Ancient knowledge, teachers and spiritual authority
+│  │  └─ Water and wisdom symbolism
+│  ├─ ORION
+│  │  ├─ Conflict, duality, power and transformation
+│  │  └─ Technological and warrior archetypes
+│  ├─ ZETA RETICULI
+│  │  └─ UFO and abduction narratives
+│  └─ Shared motifs
+│     ├─ Galactic councils, federations and alliances
+│     ├─ Ancient migrations between stellar civilizations
+│     ├─ Arcturian–Pleiadian–Sirian–Andromedan connections
+│     └─ A modern spiritual mythology, not established galactic history
+│
+├─ 8. PSYCHOLOGY — THE INNER MEANING OF THE STARS
+│  ├─ Starseed identity: belonging, origin and personal meaning
+│  ├─ Dreams, visions, intuition and symbolic identification
+│  ├─ Arcturus: intelligence, guidance, observation and ancient wisdom
+│  ├─ Arthur: restoration, responsibility and the returning king
+│  ├─ Pleiades: kinship; Lyra: ancestry; Sirius: teacher
+│  ├─ Andromeda: observer; Orion: conflict and transformation
+│  ├─ Archetypes, projection, collective imagination and transcendence
+│  └─ Integration: curiosity, compassion, responsibility and groundedness
+│
+└─ 9. THE HUMAN NAVIGATOR — BRINGING THE DIMENSIONS TOGETHER
+   ├─ Astronomy: the actual star and its physical history
+   ├─ History: how human cultures observed and named the sky
+   ├─ Myth: Arthur, the Plough, the Bear Guardian and the returning king
+   ├─ Fiction: imagined worlds and philosophical journeys
+   ├─ Spirituality: starseeds, cosmic origins and contact narratives
+   └─ Psychology: how celestial symbols become part of human identity
+      └─ One subject, several levels of interpretation:
+         PHYSICAL REALITY ↔ CULTURAL MEMORY ↔ INNER EXPERIENCE
+
+CENTRAL PRINCIPLE:
+The physical Arcturus is a real star. Its historical, literary,
+psychological and spiritual meanings are different human ways of
+relating to it. Their parallels can be explored without confusing
+symbolic significance with scientific proof.
+```
