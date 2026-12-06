@@ -356,6 +356,13 @@ That distinction actually makes the interpretation more interesting: a symbolic 
 
 ---
 
+My own clarification:
+> [Mayan Pages](https://www.astrodreamadvisor.com/Mayan-Pages.html)
+>
+> [Find Your Sign Page](https://www.astrodreamadvisor.com/free_mayan_readings.html) - click on Dreamspell Calculator.
+
+---
+
 # PART II — ARCTURUS AND THE COSMIC ARCHETYPE
 
 ![Tambet Cosmical](Gfx/TambetCosmical.jpg)
