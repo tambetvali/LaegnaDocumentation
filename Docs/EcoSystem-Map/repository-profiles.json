@@ -1,0 +1,791 @@
+{
+  "catalogue_version": "1.1.0",
+  "generated_at": "2026-12-06",
+  "selection": "18 repositories with source roles or architectural significance; not the full 94-repository inventory.",
+  "status_semantics": "maturity is a qualitative reading of repository files and README, not a test result. Runtime and CI states are separately stated.",
+  "records": [
+    {
+      "id": "gh:repo:1434176214",
+      "name": "LaeGOS-Alpha",
+      "repository_url": "https://github.com/tambetvali/LaeGOS-Alpha",
+      "default_branch": "main",
+      "repository_id": 1434176214,
+      "branch_head_commit_sha": "90eebd06a3fa9bcf57eeb2169ae4aaa7913b4eea",
+      "branch_tree_sha": "652b443ee9474019a3419c3ce52168bef67785a0",
+      "tracked_file_count": 362,
+      "readme_blob_sha": "dd8c35b7aeeed4f04f16a1f58d439525c4c4934b",
+      "classification": "implementation",
+      "role": "reference_implementation",
+      "confidence": "high",
+      "summary": "A tested, reproducible number-system implementation: canonical JSON, Python generators, JavaScript DataCore, Node DataServer, multi-language ports and compatibility tests.",
+      "search_order": [
+        "Start with root README, then DataCore README, AIExtensionGuide, NumberSpace, NumberDatabase, DecoderReference, ExtensionsReference, LaneDatabase, DataFiles, DataServer README and tests."
+      ],
+      "important_paths": [
+        {
+          "path": "LaeGOS-Skydrive/DataCore/README.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/README.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataCore/AIExtensionGuide.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/AIExtensionGuide.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataCore/NumberSpace.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/NumberSpace.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataCore/NumberDatabase.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/NumberDatabase.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataCore/DecoderReference.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/DecoderReference.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataCore/ExtensionsReference.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/ExtensionsReference.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataCore/LaneDatabase.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataCore/LaneDatabase.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataServer/README.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/README.md"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataServer/test/compatibility.test.js",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/test/compatibility.test.js"
+        },
+        {
+          "path": "LaeGOS-Skydrive/DataServer/test/python/test_canonical_python.py",
+          "url": "https://github.com/tambetvali/LaeGOS-Alpha/blob/main/LaeGOS-Skydrive/DataServer/test/python/test_canonical_python.py"
+        }
+      ],
+      "maturity_notes": "Canonical source for generated number rows; decoder contract is frozen, extensions additive. README documents npm test and DataServer tests. README reports 22 JS and 20 Python checks; no CI status checks were returned in this audit.",
+      "evidence_note": "README blob SHA dd8c35b7aeeed4f04f16a1f58d439525c4c4934b; 362 tracked files; tree complete.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1264910606",
+      "name": "LaeLane",
+      "repository_url": "https://github.com/tambetvali/LaeLane",
+      "default_branch": "main",
+      "repository_id": 1264910606,
+      "branch_head_commit_sha": "23ec515a051ee64557b33961c30ca65c13b357ef",
+      "branch_tree_sha": "5f6a905d24119d33816ecd9eff9d9051197cdba9",
+      "tracked_file_count": 25178,
+      "readme_blob_sha": "c11d56a21c88d5a000a1d811ec5b72896e383bb4",
+      "classification": "geometry_and_lane_source",
+      "role": "data_and_geometry_repository",
+      "confidence": "high",
+      "summary": "Upstream lane geometry, SC5/SC5N variants, generated coordinate data, combinatorics, abstract math and historical development plans.",
+      "search_order": [
+        "Start with LaneDatums/README, CanvasMode/README, CanvasMode/lanedatabase/README, CanvasMode/generator.py and LaneDatums/LaneCounterSC5N/generator.py. Use Abstract and NumberSystems for conceptual explanations."
+      ],
+      "important_paths": [
+        {
+          "path": "LaneDatums/README.md",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/README.md"
+        },
+        {
+          "path": "CanvasMode/README.md",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/README.md"
+        },
+        {
+          "path": "CanvasMode/lanedatabase/README.md",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/README.md"
+        },
+        {
+          "path": "CanvasMode/generator.py",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/generator.py"
+        },
+        {
+          "path": "LaneDatums/LaneCounterSC5N/generator.py",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/LaneDatums/LaneCounterSC5N/generator.py"
+        },
+        {
+          "path": "CanvasMode/lanedatabase/lanes.json",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/CanvasMode/lanedatabase/lanes.json"
+        },
+        {
+          "path": "Abstract/README.md",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/Abstract/README.md"
+        },
+        {
+          "path": "NumberSystems/README.md",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/NumberSystems/README.md"
+        },
+        {
+          "path": "DevelopmentPlan/README.md",
+          "url": "https://github.com/tambetvali/LaeLane/blob/main/DevelopmentPlan/README.md"
+        }
+      ],
+      "maturity_notes": "25,178 tracked files, overwhelmingly CanvasMode generated data. Distinguish upstream lanes from the smaller LaeGOS-Alpha local snapshot. Root README contains historical and future Red/REBOL plans; do not treat them as current implementation. CanvasMode/lanedatabase README describes an R/T skeleton with missing T folders; it is not the same thing as the generated SC5N lanes.json. Python generators are present.",
+      "evidence_note": "README blob SHA c11d56a21c88d5a000a1d811ec5b72896e383bb4; recursive tree complete.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1305014551",
+      "name": "LaegnaBaseAlphabet",
+      "repository_url": "https://github.com/tambetvali/LaegnaBaseAlphabet",
+      "default_branch": "main",
+      "repository_id": 1305014551,
+      "branch_head_commit_sha": "c55c6d16824baf0c73223815e70e5848b3aa18e9",
+      "branch_tree_sha": "1afb58fcad2b41e8ca91cab0694c9a8d4d8f4ee4",
+      "tracked_file_count": 54,
+      "readme_blob_sha": "94938017cbf9c45150253fa5adb96ab4f8b78543",
+      "classification": "foundational_notation",
+      "role": "conceptual_symbolic_reference",
+      "confidence": "high",
+      "summary": "Repository for Laegna letters, their meanings, number-system groupings and symbol/logic artwork.",
+      "search_order": [
+        "Start with root README and NumberSystems/README",
+        " then inspect 18Anfinity, ThreeFoLd, PlusMinus, LogicStates, MathOps, ScopesZXY and associated graphics."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/README.md"
+        },
+        {
+          "path": "NumberSystems/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/NumberSystems/README.md"
+        },
+        {
+          "path": "18Anfinity/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/18Anfinity/README.md"
+        },
+        {
+          "path": "18Anfinity/ThreeFoLd/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/18Anfinity/ThreeFoLd/README.md"
+        },
+        {
+          "path": "PlusMinus/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/PlusMinus/README.md"
+        },
+        {
+          "path": "LogicStates/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/LogicStates/README.md"
+        },
+        {
+          "path": "MathOps/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/MathOps/README.md"
+        },
+        {
+          "path": "ScopesZXY/README.md",
+          "url": "https://github.com/tambetvali/LaegnaBaseAlphabet/blob/main/ScopesZXY/README.md"
+        }
+      ],
+      "maturity_notes": "54 tracked files. README says it does not yet contain a final complete font. It points to the Base Alphabet Notion/Notaku page and describes those as identical; exact parity should still be checked against dated exports.",
+      "evidence_note": "README blob SHA 94938017cbf9c45150253fa5adb96ab4f8b78543.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1034504279",
+      "name": "LaeSpiEssentialTheorems",
+      "repository_url": "https://github.com/tambetvali/LaeSpiEssentialTheorems",
+      "default_branch": "main",
+      "repository_id": 1034504279,
+      "branch_head_commit_sha": "e7a4fb0ae26963ffd040d2ea5bac436e3a17cc56",
+      "branch_tree_sha": "13a0669bf183d4958a6cb8fd2eaded4143a528fa",
+      "tracked_file_count": 86,
+      "readme_blob_sha": "72bfc2720b84889186f2304f3690f0d5e881c9bc",
+      "classification": "theorem_and_reasoning_map",
+      "role": "mixed_mathematical_and_philosophical_theorem_collection",
+      "confidence": "high",
+      "summary": "Theorem-family collection spanning Laegna mathematical/physical models and SpiReason perception, attention, intention, ethics and contemplative reasoning.",
+      "search_order": [
+        "Read root README and connections.md first. Then LaegnaTheorems/connections.md, InfinityAndZero/connections.md, PhysicalWorld/connections.md, or SpireasonTheorems/connections.md. Use primary theorem files, not only summaries."
+      ],
+      "important_paths": [
+        {
+          "path": "connections.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/connections.md"
+        },
+        {
+          "path": "LaegnaTheorems/README.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/README.md"
+        },
+        {
+          "path": "LaegnaTheorems/connections.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/connections.md"
+        },
+        {
+          "path": "LaegnaTheorems/InfinityAndZero/README.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/InfinityAndZero/README.md"
+        },
+        {
+          "path": "LaegnaTheorems/PhysicalWorld/README.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/LaegnaTheorems/PhysicalWorld/README.md"
+        },
+        {
+          "path": "SpireasonTheorems/README.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/SpireasonTheorems/README.md"
+        },
+        {
+          "path": "SpireasonTheorems/connections.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/SpireasonTheorems/connections.md"
+        },
+        {
+          "path": "Mathematecs/connections.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/Mathematecs/connections.md"
+        },
+        {
+          "path": "ProgrammingNonTheorems/connections.md",
+          "url": "https://github.com/tambetvali/LaeSpiEssentialTheorems/blob/main/ProgrammingNonTheorems/connections.md"
+        }
+      ],
+      "maturity_notes": "86 tracked files. The repository's connections.md explicitly says its map is a reading guide, not a claim that different branches prove one another. Keep formal proof, conjecture, model and philosophical theorem labels distinct.",
+      "evidence_note": "README blob SHA 72bfc2720b84889186f2304f3690f0d5e881c9bc; connections.md SHA 6c8bcc5f5a4f05be3bc42f72a4d977c595eda740.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1317358231",
+      "name": "LaegnaPhysics",
+      "repository_url": "https://github.com/tambetvali/LaegnaPhysics",
+      "default_branch": "main",
+      "repository_id": 1317358231,
+      "branch_head_commit_sha": "4f8e093d3badbc3c19bf9b429ca412ce215f029d",
+      "branch_tree_sha": "30a9e71b3aa6fbe4b8ec0fd385c750dc410fed44",
+      "tracked_file_count": 72,
+      "readme_blob_sha": "4afe8b011d39a415aa192b724afc27daa75e573a",
+      "classification": "physics_interpretation",
+      "role": "exploratory_physics_and_programming_notes",
+      "confidence": "medium",
+      "summary": "Laegna-oriented interpretations of relativity, quantum scale, infinity, horizons and physical correspondences.",
+      "search_order": [
+        "Start with root README, then ProgrammingMatters/README and PhysicsMattersAndSurrealism/README. Follow source links back to math definitions and theorem repositories."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/README.md"
+        },
+        {
+          "path": "ProgrammingMatters/README.md",
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/ProgrammingMatters/README.md"
+        },
+        {
+          "path": "ProgrammingMatters/AlgorithmConsciousness/README.md",
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/ProgrammingMatters/AlgorithmConsciousness/README.md"
+        },
+        {
+          "path": "PhysicsMattersAndSurrealism/README.md",
+          "url": "https://github.com/tambetvali/LaegnaPhysics/blob/main/PhysicsMattersAndSurrealism/README.md"
+        }
+      ],
+      "maturity_notes": "72 tracked files. Root README uses strong claims and interpretive projections (for example c equivalent to 2); treat these as proposed models, not established physics. Require dimensional analysis and comparison with standard physics before presenting as physical fact.",
+      "evidence_note": "README blob SHA 4afe8b011d39a415aa192b724afc27daa75e573a.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1420736186",
+      "name": "LaGOS-Physics-Laegna",
+      "repository_url": "https://github.com/tambetvali/LaGOS-Physics-Laegna",
+      "default_branch": "main",
+      "repository_id": 1420736186,
+      "branch_head_commit_sha": "da63813922b1dfcc84b1aa65b7276fe72e7b4836",
+      "branch_tree_sha": "2e4413cda4d5f71e9e885f8504f10a2fca128425",
+      "tracked_file_count": 17,
+      "readme_blob_sha": "5c77aaacfafab77b5c113c21181505ef5a6178fa",
+      "classification": "physics_model_branch",
+      "role": "symbolic_physics_model",
+      "confidence": "medium",
+      "summary": "A LaGOS-oriented second physics branch linking symbolic number systems, physical-scale models and LaeChing interpretations.",
+      "search_order": [
+        "Start with root README and Lagenesis/README",
+        " compare with LaegnaPhysics and LaeGOS-Alpha DataRfx/physecs.json."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/README.md"
+        },
+        {
+          "path": "Lagenesis/README.md",
+          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/Lagenesis/README.md"
+        },
+        {
+          "path": "Gfx/",
+          "url": "https://github.com/tambetvali/LaGOS-Physics-Laegna/blob/main/Gfx/"
+        }
+      ],
+      "maturity_notes": "17 tracked files. Root README explicitly describes some correspondences as emotional/symbolic; keep them separate from neutral physical definitions and empirical claims.",
+      "evidence_note": "README blob SHA 5c77aaacfafab77b5c113c21181505ef5a6178fa.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1018027176",
+      "name": "SpiBody",
+      "repository_url": "https://github.com/tambetvali/SpiBody",
+      "default_branch": "main",
+      "repository_id": 1018027176,
+      "branch_head_commit_sha": "84dce0fddda238a7be52f2c0e292baa477e9c895",
+      "branch_tree_sha": "6c81fbb6865dda7d90749da9b6aec33629f93bac",
+      "tracked_file_count": 220,
+      "readme_blob_sha": "9740283cef5372c8de938ea18730d62bd5ccec2d",
+      "classification": "body_and_practice",
+      "role": "experiential_body_practice_and_essays",
+      "confidence": "high",
+      "summary": "Body-mind and somatic practice texts, central essays, journals, traditions, and applied experiential guidance.",
+      "search_order": [
+        "Start with root README, then Rooted/Central/README and the six core texts. Use notes and tradition folders for supporting essays",
+        " references for source authors and books."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/README.md"
+        },
+        {
+          "path": "Rooted/Central/README.md",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/README.md"
+        },
+        {
+          "path": "Rooted/Central/holisticbody.md",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/holisticbody.md"
+        },
+        {
+          "path": "Rooted/Central/healthandrecoveryai.md",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/healthandrecoveryai.md"
+        },
+        {
+          "path": "Rooted/Central/spibodyai.md",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/Rooted/Central/spibodyai.md"
+        },
+        {
+          "path": "notes/README.md",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/notes/README.md"
+        },
+        {
+          "path": "tradition/",
+          "url": "https://github.com/tambetvali/SpiBody/blob/main/tradition/"
+        }
+      ],
+      "maturity_notes": "220 tracked files. README distinguishes central texts and later SpiBody 2 material. Treat practices as experiential/philosophical material; do not convert symbolic mappings into clinical claims.",
+      "evidence_note": "README blob SHA 9740283cef5372c8de938ea18730d62bd5ccec2d.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1130289522",
+      "name": "LaegnaAITraining",
+      "repository_url": "https://github.com/tambetvali/LaegnaAITraining",
+      "default_branch": "main",
+      "repository_id": 1130289522,
+      "branch_head_commit_sha": "3255784724a6c306020ff2d695cbb2bd5b49da02",
+      "branch_tree_sha": "b71909391b65615a5583f17b257b1e491358fbb9",
+      "tracked_file_count": 26,
+      "readme_blob_sha": "e54f0a63ecb4899d0c7b058400ab3e6085c569f1",
+      "classification": "AI_training_education",
+      "role": "conceptual_and_practical_training_guides",
+      "confidence": "medium",
+      "summary": "Introductory materials on dataset creation, fine-tuning patterns, Q&A cards, agnostic document collections and training workflows.",
+      "search_order": [
+        "Start with README, Agnostic/collections.md, Agnostic/agnosticformat.md, Agnostic/QnA.md, IntelligentGUI/README and Training/LitGPT.md."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/README.md"
+        },
+        {
+          "path": "Agnostic/collections.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/collections.md"
+        },
+        {
+          "path": "Agnostic/agnosticformat.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/agnosticformat.md"
+        },
+        {
+          "path": "Agnostic/QnA.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Agnostic/QnA.md"
+        },
+        {
+          "path": "IntelligentGUI/README.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/IntelligentGUI/README.md"
+        },
+        {
+          "path": "IntelligentMistune/README.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/IntelligentMistune/README.md"
+        },
+        {
+          "path": "Training/LitGPT.md",
+          "url": "https://github.com/tambetvali/LaegnaAITraining/blob/main/Training/LitGPT.md"
+        }
+      ],
+      "maturity_notes": "26 tracked files. README says practical fine-tuning experience is limited and frames many pieces as educational/introductory. Do not mistake the repository for a complete trainer implementation.",
+      "evidence_note": "README blob SHA e54f0a63ecb4899d0c7b058400ab3e6085c569f1.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:963440711",
+      "name": "LaegnaAIBasics",
+      "repository_url": "https://github.com/tambetvali/LaegnaAIBasics",
+      "default_branch": "main",
+      "repository_id": 963440711,
+      "branch_head_commit_sha": "87c255711b007b609d31904186c717cea88810fc",
+      "branch_tree_sha": "c486684c1fb772b3bad57672f6c87531f2a019ff",
+      "tracked_file_count": 77,
+      "readme_blob_sha": "45222fed13e2b8bf045e88686a004e053259ffe6",
+      "classification": "AI_knowledge",
+      "role": "AI_learning_and_experiments",
+      "confidence": "medium",
+      "summary": "AI and deep-learning learning material, experiments, explanatory articles and small code explorations.",
+      "search_order": [
+        "Start with README, chapters.md, roadmap.md, Intro, LabDepth.ai, NewIdeas and Rooted folders."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/README.md"
+        },
+        {
+          "path": "chapters.md",
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/chapters.md"
+        },
+        {
+          "path": "roadmap.md",
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/roadmap.md"
+        },
+        {
+          "path": "Intro/README.md",
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/Intro/README.md"
+        },
+        {
+          "path": "LabDepth.ai/README.md",
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/LabDepth.ai/README.md"
+        },
+        {
+          "path": "NewIdeas/",
+          "url": "https://github.com/tambetvali/LaegnaAIBasics/blob/main/NewIdeas/"
+        }
+      ],
+      "maturity_notes": "77 tracked files. Mixed authored and AI-expanded material; check the exact article's authoring and evidence. Not the same role as LaegnaAITraining or LaegnaAITrainer.",
+      "evidence_note": "README blob SHA 45222fed13e2b8bf045e88686a004e053259ffe6.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:968144502",
+      "name": "LaegnaFS",
+      "repository_url": "https://github.com/tambetvali/LaegnaFS",
+      "default_branch": "main",
+      "repository_id": 968144502,
+      "branch_head_commit_sha": "db8b4b3d589202951ab72912f438a66f5ba957e1",
+      "branch_tree_sha": "cb350f96e7f536e26106f856e1f25f680eb4026e",
+      "tracked_file_count": 2,
+      "readme_blob_sha": "60bf094368c72e89060023c33f0f99f29a136d30",
+      "classification": "planned_knowledge_infrastructure",
+      "role": "planned_component",
+      "confidence": "low",
+      "summary": "Concept for mapping a source filesystem into a structured document tree and virtual/derived views.",
+      "search_order": [
+        "Only root README and licence exist. Read README for intended layers and dependencies",
+        " do not assume there is an implemented filesystem mapper."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaFS/blob/main/README.md"
+        }
+      ],
+      "maturity_notes": "2 tracked files. README describes planned filesystem mapping and anytree usage. This is a design seed, not a working filesystem implementation.",
+      "evidence_note": "README blob SHA 60bf094368c72e89060023c33f0f99f29a136d30.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:968144605",
+      "name": "LaegnaWebsite",
+      "repository_url": "https://github.com/tambetvali/LaegnaWebsite",
+      "default_branch": "main",
+      "repository_id": 968144605,
+      "branch_head_commit_sha": "7ba33858fb489a8713d8e756f3a620504b8c4d1a",
+      "branch_tree_sha": "c7f35f76a54cc3392d05f86109bdc6dfccbfb75b",
+      "tracked_file_count": 2,
+      "readme_blob_sha": "4d27ae658ff6c4749e50fea986e726fa6306d3be",
+      "classification": "planned_knowledge_infrastructure",
+      "role": "planned_component",
+      "confidence": "low",
+      "summary": "Concept for server/client rendering of a mapped filesystem, menu, index, tools and content pane.",
+      "search_order": [
+        "Only root README and licence exist. Follow dependencies LaegnaFS and MDCode, but verify whether those components are implemented elsewhere."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaWebsite/blob/main/README.md"
+        }
+      ],
+      "maturity_notes": "2 tracked files. README is an architecture description; no website implementation files are present in this repository snapshot.",
+      "evidence_note": "README blob SHA 4d27ae658ff6c4749e50fea986e726fa6306d3be.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:968144556",
+      "name": "LaegnaSpider",
+      "repository_url": "https://github.com/tambetvali/LaegnaSpider",
+      "default_branch": "main",
+      "repository_id": 968144556,
+      "branch_head_commit_sha": "365a2a0ad9256f1f4518384a92005f7c8de6d346",
+      "branch_tree_sha": "484efd9b70ffab423d69407032b5eba2b64755e1",
+      "tracked_file_count": 2,
+      "readme_blob_sha": "2a6631b9088fa04beaaa8907abcced84f8109d9e",
+      "classification": "planned_knowledge_infrastructure",
+      "role": "planned_component",
+      "confidence": "low",
+      "summary": "Concept for collecting website, Notion, user documents and dataset sources into a structured corpus for RAG/training.",
+      "search_order": [
+        "Only root README and licence exist. Read README for proposed source types and pipeline",
+        " then check whether an implementation lives in another repo or provider project."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaSpider/blob/main/README.md"
+        }
+      ],
+      "maturity_notes": "2 tracked files. Most features are described as later/future; no spider code is present in this repository snapshot.",
+      "evidence_note": "README blob SHA 2a6631b9088fa04beaaa8907abcced84f8109d9e.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:968144387",
+      "name": "LaegnaAITrainer",
+      "repository_url": "https://github.com/tambetvali/LaegnaAITrainer",
+      "default_branch": "main",
+      "repository_id": 968144387,
+      "branch_head_commit_sha": "4eda5f4d60cc519c8b3716c7b1b82b4e3bb752f5",
+      "branch_tree_sha": "8eccdee6e5980b62965e752c0bd446e365cafd1a",
+      "tracked_file_count": 2,
+      "readme_blob_sha": "56371b0ecbf963140c98db94f62ed7ee6b7f59c5",
+      "classification": "planned_knowledge_infrastructure",
+      "role": "planned_component",
+      "confidence": "low",
+      "summary": "Concept for generating Q&A/fine-tuning datasets and invoking LitGPT or other training backends.",
+      "search_order": [
+        "Only root README and licence exist. Read README",
+        " compare actual training work in LaegnaAITraining and external tools."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaAITrainer/blob/main/README.md"
+        }
+      ],
+      "maturity_notes": "2 tracked files. README is a future-oriented design; no trainer code is present in this repository snapshot.",
+      "evidence_note": "README blob SHA 56371b0ecbf963140c98db94f62ed7ee6b7f59c5.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1271070196",
+      "name": "LaeGOS",
+      "repository_url": "https://github.com/tambetvali/LaeGOS",
+      "default_branch": "main",
+      "repository_id": 1271070196,
+      "branch_head_commit_sha": "f59c7250dc03e951c5d9b4b7b416ec843ffe2532",
+      "branch_tree_sha": "ae662c70242d2f1c431182f8d582a5257b13f56a",
+      "tracked_file_count": 11,
+      "readme_blob_sha": "58ce31d9ca6ced05b97dbcc192dc606e59e4f14d",
+      "classification": "calculator_OS_documentation",
+      "role": "planning_and_specification",
+      "confidence": "low",
+      "summary": "Documentation, tasks and AI/human theory for the Laegna calculator operating system.",
+      "search_order": [
+        "Start with README, History and Specifications. For canonical data and reproducible implementation use LaeGOS-Alpha",
+        " for the deployed calculator source use LaeGOS-Widgets."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaeGOS/blob/main/README.md"
+        },
+        {
+          "path": "History/README.md",
+          "url": "https://github.com/tambetvali/LaeGOS/blob/main/History/README.md"
+        },
+        {
+          "path": "Specifications/",
+          "url": "https://github.com/tambetvali/LaeGOS/blob/main/Specifications/"
+        }
+      ],
+      "maturity_notes": "11 tracked files. Root README says development is currently starting. This repository is documentation/planning, not the primary source-code repository.",
+      "evidence_note": "README blob SHA 58ce31d9ca6ced05b97dbcc192dc606e59e4f14d.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1271184548",
+      "name": "LaeGOS-Widgets",
+      "repository_url": "https://github.com/tambetvali/LaeGOS-Widgets",
+      "default_branch": "master",
+      "repository_id": 1271184548,
+      "branch_head_commit_sha": "debc870a5488f3a8493f6832efe30d2d48f09faf",
+      "branch_tree_sha": "746242d258d1601170ce3e633f6d7736dbee2150",
+      "tracked_file_count": 19,
+      "readme_blob_sha": "15e2f6606b963e0f9357902f7df9c15e27fb0bb5",
+      "classification": "calculator_OS_source",
+      "role": "early_source_code",
+      "confidence": "medium",
+      "summary": "Actual source-code listing for the LaeGOS PythonAnywhere calculator and widgets.",
+      "search_order": [
+        "Default branch is master, not main. Start with README, inspect login/, static/, templates/ and LICENCE.md. Public deployment URL in README: https://laegna.pythonanywhere.com/"
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/README.md"
+        },
+        {
+          "path": "login/README.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/login/README.md"
+        },
+        {
+          "path": "static/js/README.md",
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/static/js/README.md"
+        },
+        {
+          "path": "templates/",
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/templates/"
+        },
+        {
+          "path": "static/",
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/static/"
+        },
+        {
+          "path": "login/",
+          "url": "https://github.com/tambetvali/LaeGOS-Widgets/blob/master/login/"
+        }
+      ],
+      "maturity_notes": "19 tracked files. README says development is starting. GitHub metadata has no recognized SPDX license (Other/NOASSERTION); inspect LICENCE.md before reuse. Deployment not runtime-tested in this audit.",
+      "evidence_note": "README blob SHA 15e2f6606b963e0f9357902f7df9c15e27fb0bb5; default branch master.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1424107979",
+      "name": "LaegnaNumberSystems",
+      "repository_url": "https://github.com/tambetvali/LaegnaNumberSystems",
+      "default_branch": "main",
+      "repository_id": 1424107979,
+      "branch_head_commit_sha": "0bf91554d288e728b663d749c1d7e24e5e4a6f06",
+      "branch_tree_sha": "09844b8ebab6dd80f20273ece99c4dd480e545d1",
+      "tracked_file_count": 9,
+      "readme_blob_sha": "3fae771938ec3468e023f2dca2801d62121a14f3",
+      "classification": "math_exposition",
+      "role": "introductory_number_systems",
+      "confidence": "medium",
+      "summary": "General overview, explanatory chapters and experiments about Laegna number systems.",
+      "search_order": [
+        "Start with README and Chapters/README",
+        " follow formal number definitions to LaeGOS-Alpha DataCore and LaegnaBaseAlphabet."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/main/README.md"
+        },
+        {
+          "path": "Chapters/README.md",
+          "url": "https://github.com/tambetvali/LaegnaNumberSystems/blob/main/Chapters/README.md"
+        }
+      ],
+      "maturity_notes": "9 tracked files. Conceptual exposition; do not use as the source for exact generated rows.",
+      "evidence_note": "README blob SHA 3fae771938ec3468e023f2dca2801d62121a14f3.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:1323903756",
+      "name": "LaegnaPDFSources",
+      "repository_url": "https://github.com/tambetvali/LaegnaPDFSources",
+      "default_branch": "main",
+      "repository_id": 1323903756,
+      "branch_head_commit_sha": "875ea802f5d5b90d35572c57e0f615f57743a198",
+      "branch_tree_sha": "cd91115fd1d202a6beac3f593f769910a40af579",
+      "tracked_file_count": 103,
+      "readme_blob_sha": "701346f4d23b1f74228ed461734303f143601591",
+      "classification": "publication_source_archive",
+      "role": "historical_and_publication_sources",
+      "confidence": "high",
+      "summary": "Source archive for early Laegna/SpiReason texts, Studies books, Kybalion editions, PDF/ODT materials and dated Notion/Notaku snapshots.",
+      "search_order": [
+        "Start with README, SpiReasonSonnetEditionDraft/README, SpiReasonStudiesSources/README, ChatGPTKybalion/README, PROJECT.md and Laegna_Notaku_Site_Obsidian_Tree.md."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/README.md"
+        },
+        {
+          "path": "SpiReasonSonnetEditionDraft/README.md",
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/README.md"
+        },
+        {
+          "path": "SpiReasonSonnetEditionDraft/SpiReasonStudiesSources/README.md",
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonStudiesSources/README.md"
+        },
+        {
+          "path": "SpiReasonSonnetEditionDraft/PROJECT.md",
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/PROJECT.md"
+        },
+        {
+          "path": "SpiReasonSonnetEditionDraft/Laegna_Notaku_Site_Obsidian_Tree.md",
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Laegna_Notaku_Site_Obsidian_Tree.md"
+        },
+        {
+          "path": "PDFDocs/README.md",
+          "url": "https://github.com/tambetvali/LaegnaPDFSources/blob/main/PDFDocs/README.md"
+        }
+      ],
+      "maturity_notes": "103 tracked files. Primary archive for editorial provenance and historical snapshots; a PDF may not be the latest editable source. Preserve the two different study-book/publication numbering schemes.",
+      "evidence_note": "README blob SHA 701346f4d23b1f74228ed461734303f143601591.",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "id": "gh:repo:968186038",
+      "name": "LaegnaDocumentation",
+      "repository_url": "https://github.com/tambetvali/LaegnaDocumentation",
+      "default_branch": "main",
+      "repository_id": 968186038,
+      "branch_head_commit_sha": "82818cfd45b1e1a19e93752ab2fc687e443043dd",
+      "branch_tree_sha": "6a2ae5bf3b3526606576a4e610284e2b5dc04a65",
+      "tracked_file_count": 121,
+      "readme_blob_sha": "ecc01602f27beb23ab07ac7e3a3a9fe0e6949ab2",
+      "classification": "ecosystem_documentation",
+      "role": "documentation_and_catalogue",
+      "confidence": "high",
+      "summary": "Cross-project documentation, AI orientation, reports, open work, and ecosystem navigation.",
+      "search_order": [
+        "Start with README and Docs/README",
+        " then this EcoSystem-Map, Docs/Ecosystem-Map.md, OpenCode-LaGOS and project reports."
+      ],
+      "important_paths": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/README.md"
+        },
+        {
+          "path": "Docs/README.md",
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/README.md"
+        },
+        {
+          "path": "Docs/Ecosystem-Map.md",
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/Ecosystem-Map.md"
+        },
+        {
+          "path": "Docs/EcoSystem-Map/README.md",
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/EcoSystem-Map/README.md"
+        },
+        {
+          "path": "Docs/OpenCode-LaGOS/README.md",
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/Docs/OpenCode-LaGOS/README.md"
+        },
+        {
+          "path": "BusinessHeadlines/README.md",
+          "url": "https://github.com/tambetvali/LaegnaDocumentation/blob/main/BusinessHeadlines/README.md"
+        }
+      ],
+      "maturity_notes": "121 tracked files. This is the official user-owned documentation repository. Do not put assistant-private operational records here.",
+      "evidence_note": "README blob SHA ecc01602f27beb23ab07ac7e3a3a9fe0e6949ab2.",
+      "observed_at": "2026-12-06"
+    }
+  ]
+}
