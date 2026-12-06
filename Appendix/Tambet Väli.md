@@ -1,11 +1,19 @@
 # THE COSMIC, PSYCHOLOGICAL AND MATERIAL PORTRAIT
 ## Tambet Väli — Tartu, Estonia · 4 April 1983
 
+![Tambet Cover](Appendix/Gfx/TambetCover.png)
+
+<br>
+
 *A synthesis of ancestry, astrology, mythology, astronomy, psychology, Laegna, SpiReason and the recurring archetypes of the human mind.*
 
 ---
 
 # PART I — THE COSMIC IDENTITY
+
+![Tambet Mythological](Appendix/Gfx/TambetMythological.jpg)
+
+<br>
 
 ## 1. Aries: the fire that initiates
 
@@ -350,6 +358,10 @@ That distinction actually makes the interpretation more interesting: a symbolic 
 
 # PART II — ARCTURUS AND THE COSMIC ARCHETYPE
 
+![Tambet Cosmical](Appendix/Gfx/TambetCosmical.jpg)
+
+<br>
+
 ## 3. Arcturus: the star and its mythology
 
 Arcturus is one of the most interesting stars to use as a symbolic reference.
@@ -647,6 +659,10 @@ I find it especially fitting as an image of the systems thinker who is simultane
 ---
 
 # PART III — ANCESTRY, HISTORY AND MYTHOLOGICAL IDENTITY
+
+![Tambet Ancestral](Gfx/TambetAncestral.png)
+
+<br>
 
 ## 6. Cossack, Viking and Russian imperial symbolism
 
@@ -1025,6 +1041,8 @@ It is the possibility of integrating intellectual independence with interpersona
 ---
 
 # PART V — THE MATERIAL SELF
+
+![Tambet Material](TambetMaterial.png)
 
 ## 9. The body, mathematics and programming
 
