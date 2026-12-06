@@ -1,6 +1,6 @@
 # Laegna–SpiReason Ecosystem Map
 
-Version 1.1.0 · 2026-12-06
+Version 1.2.0 · 2026-12-06
 
 This directory extends [../Ecosystem-Map.md](../Ecosystem-Map.md) into a cross-system catalogue linking repositories, Notion pages, publications, website pages, apps and platforms through stable IDs.
 
@@ -17,7 +17,7 @@ This directory extends [../Ecosystem-Map.md](../Ecosystem-Map.md) into a cross-s
 - [website-pages.json](website-pages.json): key Neocities pages.
 - [systems.json](systems.json): platform roles and source authority.
 - [relations.json](relations.json): explicit relationship graph connecting records by stable ID
-- [repository-profiles.json](repository-profiles.json): detailed profiles for 18 important repositories
+- [repository-profiles.json](repository-profiles.json): detailed profiles for 22 important repositories
 - [technical-sources.json](technical-sources.json): exact 14 datasets and 7 generator files with blob SHA checks
 - [epistemic-map.json](epistemic-map.json): 12 source-backed epistemic classifications
 - [REPOSITORY-GUIDE.md](REPOSITORY-GUIDE.md): human/AI guide to important repository paths
@@ -25,10 +25,10 @@ This directory extends [../Ecosystem-Map.md](../Ecosystem-Map.md) into a cross-s
 ## Identity and continuity
 Use `id`, not title or URL, as identity. GitHub IDs are `gh:repo:<numeric-id>`; Notion IDs are `notion:page:<page-id>`; catalogue objects use `pub:`, `app:`, `site:`, `sys:`. URLs may move. Preserve old records and link confirmed replacements instead of deleting history.
 
-**Continuity assumption:** retain listed links unless evidence shows a move or outage. Do not mark an app broken because of its provider name. Some hosted deployments depend on an account/project, so retain source repositories or exports wherever available.
+**Continuity assumption:** retain listed links unless evidence shows a move or outage. Do not mark an app broken because of its provider name. Some hosted deployments depend on an account/project, so retain source repositories or exports wherever available. The current app index has 17 candidate app-to-repository links; candidates are not confirmed source mappings.
 
 GitHub is authoritative for repo contents/code/tests; Notion for authored pages; Notaku is the public presentation; Neocities for public navigation and served files; PDFs for exact reading copies; external apps for current demonstrations only.
 
-Coverage: 94 repositories, 20 selected Notion pages, 5 publications, 54 app links and 12 key website pages. The deeper layer adds 18 repository profiles, 14 dataset records, 7 generator records, 12 epistemic classifications and 131 graph relationships. All 21 dataset/generator file blob SHAs match their current branch trees. Inventory does not mean every repository was deeply inspected or every app runtime-tested.
+Coverage: 94 repositories, 20 selected Notion pages, 5 publications, 54 app links and 12 key website pages. The deeper layer adds 22 repository profiles, 14 dataset records, 7 generator records, 12 epistemic classifications and 135 graph relationships. All 21 dataset/generator file blob SHAs match their current branch trees. Inventory does not mean every repository was deeply inspected or every app runtime-tested.
 
 See [../Ecosystem-Audit-2026-12-06.md](../Ecosystem-Audit-2026-12-06.md) and [../Publication-Architecture-and-Roadmap.md](../Publication-Architecture-and-Roadmap.md).
