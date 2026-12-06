@@ -17,7 +17,16 @@
       "url": "https://spireason.neocities.org/Assets/SpiReason_First_Edition.pdf",
       "landing_page": "https://spireason.neocities.org/books",
       "reported_pages": 470,
-      "status": "substantial working release; editorially unfinished"
+      "status": "substantial working release; editorially unfinished",
+      "source_revision": {
+        "build_commit": null,
+        "build_date": null,
+        "source_archive_id": "gh:repo:1323903756"
+      },
+      "related_ids": [
+        "gh:repo:1323903756",
+        "site:spireason:books"
+      ]
     },
     {
       "id": "pub:spireason:studies-prototype",
@@ -25,28 +34,64 @@
       "url": "https://spireason.neocities.org/Assets/SpiReason_Studies_CoPilot_Proto.pdf",
       "landing_page": "https://spireason.neocities.org/books",
       "reported_pages": 194,
-      "status": "editorial compilation prototype; distinct from separate 21-page cover/design preview"
+      "status": "editorial compilation prototype; distinct from separate 21-page cover/design preview",
+      "source_revision": {
+        "build_commit": null,
+        "build_date": null,
+        "source_archive_id": "gh:repo:1323903756"
+      },
+      "related_ids": [
+        "gh:repo:1323903756",
+        "site:spireason:books"
+      ]
     },
     {
       "id": "pub:spireason:kybalion-en",
       "title": "SpiReason Edition of Hermetic Studies / Kybalion (English)",
       "url": "https://spireason.neocities.org/Assets/SpiReason-Kybalion-CoPilot.pdf",
       "landing_page": "https://spireason.neocities.org/books",
-      "status": "early prototype"
+      "status": "early prototype",
+      "source_revision": {
+        "build_commit": null,
+        "build_date": null,
+        "source_archive_id": "gh:repo:1323903756"
+      },
+      "related_ids": [
+        "gh:repo:1323903756",
+        "site:spireason:books"
+      ]
     },
     {
       "id": "pub:spireason:kybalion-et",
       "title": "Kybalion — SpiReason edition with Laegna interpretations (Estonian)",
       "url": "https://spireason.neocities.org/Assets/SpiReason-Kybalion-CoPilot-EST.pdf",
       "landing_page": "https://spireason.neocities.org/books",
-      "status": "listed public PDF; editorial status not independently assessed"
+      "status": "listed public PDF; editorial status not independently assessed",
+      "source_revision": {
+        "build_commit": null,
+        "build_date": null,
+        "source_archive_id": "gh:repo:1323903756"
+      },
+      "related_ids": [
+        "gh:repo:1323903756",
+        "site:spireason:books"
+      ]
     },
     {
       "id": "pub:spireason:kybalion-ru",
       "title": "Кибалион — SpiReason edition with Laegna interpretations (Russian)",
       "url": "https://spireason.neocities.org/Assets/SpiReason-Kybalion-CoPilot-RUS.pdf",
       "landing_page": "https://spireason.neocities.org/books",
-      "status": "listed public PDF; editorial status not independently assessed"
+      "status": "listed public PDF; editorial status not independently assessed",
+      "source_revision": {
+        "build_commit": null,
+        "build_date": null,
+        "source_archive_id": "gh:repo:1323903756"
+      },
+      "related_ids": [
+        "gh:repo:1323903756",
+        "site:spireason:books"
+      ]
     }
   ]
 }
