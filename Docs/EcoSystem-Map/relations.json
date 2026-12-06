@@ -1,5 +1,5 @@
 {
-  "catalogue_version": "1.2.0",
+  "catalogue_version": "1.3.0",
   "generated_at": "2026-12-06",
   "description": "Explicit cross-system relationships between catalogue records. Relationships are evidence-scoped and do not imply byte-identical copies or complete implementation.",
   "records": [
@@ -830,6 +830,25 @@
       "to": "gh:repo:963440711",
       "evidence": "LaegnaAIBasics repository description links to https://docu-deploy-ai.lovable.app/; no deployment provenance or source export has been verified.",
       "confidence": "candidate"
+    },
+    {
+      "from": "site:spireason:home",
+      "type": "possible_source_repository",
+      "to": "gh:repo:1125879772",
+      "evidence": "SpireasonWebsite31122025 README says the repository is the source for spireason.neocities.org and contains a static mirror; because it is a dated snapshot and current deployment parity is unverified, this remains a candidate.",
+      "confidence": "candidate"
+    },
+    {
+      "from": "gh:repo:1125898002",
+      "type": "documents",
+      "to": "notion:page:1a575bfc115480a38129e9a9787ab565",
+      "evidence": "ObsidianLaegna31122025 README describes a static Notion export and identifies the Laegna root page/file. Content parity with current Notion/Notaku is not asserted."
+    },
+    {
+      "from": "gh:repo:1132655480",
+      "type": "documents",
+      "to": "gh:repo:1130289522",
+      "evidence": "LaegnaAIExperiments README describes itself as a draft-level, less-static appendix to LaegnaAITraining."
     }
   ]
 }
