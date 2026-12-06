@@ -21,10 +21,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1131048996"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1131048996",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:city-mapper",
@@ -50,10 +56,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1159281464"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1159281464",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:symbol-nexus",
@@ -79,10 +91,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1159284044"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1159284044",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:spiritual-code",
@@ -192,10 +210,16 @@
       "host_provider": "gamma.site",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1018027176"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1018027176",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:deep-learning",
@@ -207,10 +231,16 @@
       "host_provider": "gamma.site",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:963440711"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:963440711",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:yin-yang",
@@ -236,10 +266,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1305014551"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1305014551",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:letters-alt",
@@ -279,10 +315,16 @@
       "host_provider": "bolt.host",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1264910606"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1264910606",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:infinity",
@@ -294,10 +336,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1250066684"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1250066684",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:core",
@@ -393,10 +441,16 @@
       "host_provider": "neocities.org",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1282814034"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1282814034",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:home:geosis",
@@ -408,10 +462,16 @@
       "host_provider": "neocities.org",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:home",
-        "gh:repo:1284802290"
+        "site:spireason:home"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1284802290",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:apples:nexus",
@@ -493,10 +553,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:apps",
-        "gh:repo:1413124171"
+        "site:spireason:apps"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1413124171",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:apples:staging",
@@ -606,10 +672,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:universe",
-        "gh:repo:1061643383"
+        "site:spireason:universe"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1061643383",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:universe:soma",
@@ -621,10 +693,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:universe",
-        "gh:repo:1061644175"
+        "site:spireason:universe"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1061644175",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:universe:blink",
@@ -650,10 +728,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:universe",
-        "gh:repo:1061644403"
+        "site:spireason:universe"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1061644403",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:universe:docu",
@@ -665,10 +749,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:universe",
-        "gh:repo:1061644542"
+        "site:spireason:universe"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1061644542",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:universe:barbarian",
@@ -764,10 +854,16 @@
       "host_provider": "lovable.app",
       "continuity": "Retain unless evidence confirms move or outage. Provider name alone is not evidence of failure; hosted deployments may depend on originating project/account. Preserve source/export where available.",
       "related_ids": [
-        "site:spireason:universe",
-        "gh:repo:1061644702"
+        "site:spireason:universe"
       ],
-      "deployment_revision": null
+      "deployment_revision": null,
+      "candidate_source_repositories": [
+        {
+          "repository_id": "gh:repo:1061644702",
+          "confidence": "candidate_name_or_description_match",
+          "evidence": "Earlier mapping based on app/repository name or description alignment only; not yet confirmed by source provenance."
+        }
+      ]
     },
     {
       "id": "app:laegos:pythonanywhere",
