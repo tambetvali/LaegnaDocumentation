@@ -36,6 +36,6 @@ These are unresolved checks, not presumed failures.
 - [ ] Verify whether LaeGOS-Widgets' `LICENCE.md` grants the intended reuse; GitHub API metadata reports Other/NOASSERTION.
 - [ ] Runtime-test `https://laegna.pythonanywhere.com/` and map its current build to a source commit; repository README links the deployment but does not establish deployment parity.
 - [ ] Compare Notion/Notaku Base Alphabet page against repository README and dated LaegnaPDFSources export; repository README claims equivalence, but revision parity has not been independently established.
-- [ ] Classify the remaining 76 repositories beyond the 18 curated profiles; do not bulk infer maturity from names/descriptions.
-- [ ] Verify app-to-repository mappings one at a time. Keep candidate name matches separate from confirmed source links.
+- [ ] Classify the remaining 72 repositories beyond the 22 curated profiles; do not bulk infer maturity from names/descriptions.
+- [ ] Verify app-to-repository mappings one at a time. Keep candidate name matches separate from confirmed source links; Docu Deploy AI now has a second candidate association from LaegnaAIBasics, not a confirmed build source.\n- [ ] Capture full tree SHAs and tracked-file counts for LaeArve, LaeMath, LaegnaPracticalAI and SimplyAboutInfinities when tree metadata is available; current profiles deliberately leave these fields null.
 - [ ] For LaeLane's 25,178-file tree, identify a small authoritative subset of generated datasets and generators; avoid indexing every per-number generated JSON as an independent conceptual source.
