@@ -521,7 +521,7 @@ The Pleiadian image often emphasises collective identity, emotional connection, 
 
 ## 15. Lyra and Vega — The imagined ancestral origin
 
-![Vega in Lyra](VegaLyra.jpg)
+![Vega in Lyra](ArcturusGallery/VegaLyra.jpg)
 
 <br>
 
