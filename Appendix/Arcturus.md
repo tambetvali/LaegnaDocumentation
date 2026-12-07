@@ -793,7 +793,7 @@ The existence of a literary or spiritual tradition is evidence that people have 
 
 ---
 
-![Arcturus Reimagined](ArcturusReimagined.jpg)
+![Arcturus Reimagined](ArcturusGallery/ArcturusReimagined.jpg)
 
 <br>
 
