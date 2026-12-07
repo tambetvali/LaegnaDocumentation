@@ -1,4 +1,4 @@
-![Far From Earth](ArcturusGallery/FarFromEarth.jpg)
+![The Night Sky](ArcturusGallery/TheNightSky.jpg)
 
 <br>
 
@@ -150,6 +150,10 @@ The task is not to collapse these dimensions into one explanation, but to unders
 # Part I — The physical star
 
 ## 1. Arcturus in the night sky
+
+![Far From Earth](ArcturusGallery/FarFromEarth.jpg)
+
+<br>
 
 Arcturus, also designated Alpha Boötis, is the brightest star in the constellation Boötes and one of the brightest stars visible from Earth.
 
@@ -495,6 +499,10 @@ Arcturus can therefore represent not an externally guaranteed identity, but a qu
 
 ---
 
+![LyraAndromedaPleyades](LyraAndromedaPleyades.jpg)
+
+<br>
+
 # Part V — Other star peoples and cosmic places
 
 ## 14. The Pleiades — The cluster of kinship and spiritual connection
@@ -512,6 +520,10 @@ The Pleiadian image often emphasises collective identity, emotional connection, 
 **Symbolic question:** What does it mean to belong to a larger family, and how can connection coexist with individuality?
 
 ## 15. Lyra and Vega — The imagined ancestral origin
+
+![Vega in Lyra](VegaLyra.jpg)
+
+<br>
 
 Lyra is a constellation, not a single star system. Its brightest star is Vega, a nearby and prominent main-sequence star approximately 25 light-years away.
 
@@ -546,6 +558,10 @@ The psychological image is that of the distant observer: an intelligence that ca
 **Symbolic question:** Can distance create perspective, or does it risk becoming detachment?
 
 ## 17. Sirius, Orion and other recurring destinations
+
+![Sirius Orion](ArcturusGallery/SiriusOrion.jpg)
+
+<br>
 
 Several other stellar regions recur in extraterrestrial and spiritual literature.
 
@@ -584,6 +600,10 @@ In that sense, modern starseed cosmology resembles a mythology of a cosmic civil
 It is worth studying as a cultural phenomenon, while keeping its claims separate from established astronomy.
 
 ---
+
+![Ultimate Supermap](ArcturusGallery/UltimateSupermap.jpg)
+
+<br>
 
 # Part VI — A comparative synthesis
 
