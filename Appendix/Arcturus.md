@@ -793,7 +793,9 @@ The existence of a literary or spiritual tradition is evidence that people have 
 
 ---
 
-***The following is just another way to represent similar data as in the first box in the beginning.***
+![Arcturus Reimagined](ArcturusReimagined.jpg)
+
+<br>
 
 ```
 ARCTURUS — THE STAR, THE SKY AND THE HUMAN IMAGINATION
