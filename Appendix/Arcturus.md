@@ -38,7 +38,11 @@ Within the symbolic realm of **Arcturus**, they can be interpreted as representa
 
 In a Laegna-oriented interpretation, the music may be viewed as expressing movement through layered domains of perception: from the material toward the symbolic, from the symbolic toward abstraction, and from abstraction back toward lived experience. The result is not a statement about Arcturus itself, but an artistic atmosphere that complements the ideas discussed throughout this appendix.
 
+![Blend music into the article.](Gfx/BlendMusicArticleArcturus.png)
+
 <br>
+
+---
 
 ```
 ╔═════════════════════════════════════════════════════════════════════════════╗
