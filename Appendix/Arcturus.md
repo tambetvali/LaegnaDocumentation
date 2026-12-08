@@ -1,5 +1,43 @@
 ![The Night Sky](ArcturusGallery/TheNightSky.jpg)
 
+***The following music is not made by me or related to me, but fits the content here:***
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<a href="https://www.youtube.com/watch?v=W503lY7Clsg">
+<img src="https://img.youtube.com/vi/W503lY7Clsg/hqdefault.jpg" width="100%">
+</a>
+
+<br>
+
+### https://www.youtube.com/watch?v=W503lY7Clsg
+
+</td>
+
+<td align="center" width="50%">
+
+<a href="https://www.youtube.com/watch?v=RQG9NGCiAZw">
+<img src="https://img.youtube.com/vi/RQG9NGCiAZw/hqdefault.jpg" width="100%">
+</a>
+
+
+
+<br>
+
+### https://www.youtube.com/watch?v=RQG9NGCiAZw
+
+</td>
+</tr>
+</table>
+
+These two musical pieces evoke themes that resonate strongly with the symbolic landscape explored in this text. They combine a sense of distance, destiny, mystery, and movement through vast spaces, creating an atmosphere that feels simultaneously celestial and introspective.
+
+Within the symbolic realm of **Arcturus**, they can be interpreted as representations of the journey between known and unknown domains. The listener is carried beyond ordinary perception toward a frontier where myth, astronomy, consciousness, and imagination intersect. Their emotional tone mirrors the recurring themes of navigation, guidance, transcendence, and contact with realities larger than the individual observer.
+
+In a Laegna-oriented interpretation, the music may be viewed as expressing movement through layered domains of perception: from the material toward the symbolic, from the symbolic toward abstraction, and from abstraction back toward lived experience. The result is not a statement about Arcturus itself, but an artistic atmosphere that complements the ideas discussed throughout this appendix.
+
 <br>
 
 ```
