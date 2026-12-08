@@ -541,7 +541,7 @@ Arcturus can therefore represent not an externally guaranteed identity, but a qu
 
 ---
 
-![LyraAndromedaPleyades](LyraAndromedaPleyades.jpg)
+![LyraAndromedaPleyades](ArcturusGallery/LyraAndromedaPleyades.jpg)
 
 <br>
 
