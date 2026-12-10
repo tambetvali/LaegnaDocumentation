@@ -1,5 +1,7 @@
 ***This is created by ChatGPT.***
 
+[Original](Docs/LaegnaVisualAuditoryThinking.md) and [Study](Docs/LaegnaVisualAuditoryThinking-Study-ChatGPT.md).
+
 ---
 
 Laegna – Cognitive Neutrality and Equal Epistemic Respect
