@@ -1,3 +1,9 @@
+![2026-12-14-SpiReason](Gfx/2026-12-14-SpiReason.png)
+
+<br>
+
+---
+
 ***Report by CoPilot:***
 
 # SpiReason Home Page Analysis
